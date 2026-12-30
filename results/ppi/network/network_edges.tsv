@@ -1,0 +1,94 @@
+source_gene	target_gene	interaction_type	evidence_source	evidence_class	evidence_classes	mixed_evidence	sign	sign_conflict	n_records	record_ids	datasets	confidence_score	weight	distance
+SYN001	SYN001	physical	simulated binding assay	experimental	experimental	False	0	False	1	108	control	0.91	0.91	1.098901099
+SYN001	SYN002	pathway;coexpression	simulated curated database;simulated correlation	database	database;correlation	True	0	False	2	1;110	control	0.652	0.652	1.533742331
+SYN001	SYN003	physical	simulated binding assay	experimental	experimental	False	0	False	1	2	control	0.93	0.93	1.075268817
+SYN001	SYN004	predicted	simulated prediction	predicted	predicted	False	0	False	1	3	control	0.578	0.578	1.730103806
+SYN001	SYN005	physical	simulated affinity assay	experimental	experimental	False	0	False	1	4	control	0.882	0.882	1.133786848
+SYN001	SYN006	pathway	simulated curated database	database	database	False	0	False	1	5	control	0.656	0.656	1.524390244
+SYN001	SYN007	physical	simulated binding assay;simulated affinity assay	experimental	experimental	False	0	False	2	7;8	control	0.718	0.718	1.39275766
+SYN001	SYN008	physical	simulated affinity assay	experimental	experimental	False	0	False	1	9	control	0.649	0.649	1.540832049
+SYN001	SYN009	predicted	simulated prediction	predicted	predicted	False	0	False	1	10	control	0.419	0.419	2.386634845
+SYN001	SYN011	physical	simulated binding assay	experimental	experimental	False	0	False	1	11	control	0.749	0.749	1.335113485
+SYN001	SYN015	physical	simulated binding assay	experimental	experimental	False	0	False	1	12	control	0.736	0.736	1.358695652
+SYN001	SYN016	physical	simulated binding assay	experimental	experimental	False	0	False	1	13	control	0.817	0.817	1.223990208
+SYN001	SYN017	pathway	simulated curated database	database	database	False	0	False	1	14	control	0.867	0.867	1.153402537
+SYN001	SYN018	pathway	simulated curated database	database	database	False	0	False	1	15	control	0.632	0.632	1.582278481
+SYN001	SYN019	physical	simulated binding assay	experimental	experimental	False	0	False	1	16	control	0.915	0.915	1.092896175
+SYN001	SYN046	pathway	simulated curated database	database	database	False	0	False	1	17	control	0.894	0.894	1.118568233
+SYN002	SYN015	pathway	simulated curated database	database	database	False	0	False	1	18	control	0.769	0.769	1.300390117
+SYN002	SYN040	coexpression	simulated correlation	correlation	correlation	False	0	False	1	109	control	0.88	0.88	1.136363636
+SYN003	SYN008	pathway	simulated curated database	database	database	False	0	False	1	19	control	0.954	0.954	1.048218029
+SYN003	SYN015	predicted	simulated prediction	predicted	predicted	False	0	False	1	20	control	0.608	0.608	1.644736842
+SYN004	SYN012	predicted;physical	simulated prediction;simulated binding assay	experimental	experimental;predicted	False	0	False	2	21;22	control	0.959	0.959	1.042752868
+SYN004	SYN014	pathway	simulated curated database	database	database	False	0	False	1	23	control	0.76	0.76	1.315789474
+SYN004	SYN015	predicted	simulated prediction	predicted	predicted	False	0	False	1	24	control	0.486	0.486	2.057613169
+SYN004	SYN018	physical	simulated affinity assay	experimental	experimental	False	0	False	1	25	control	0.768	0.768	1.302083333
+SYN004	SYN022	physical	simulated binding assay	experimental	experimental	False	0	False	1	26	control	0.725	0.725	1.379310345
+SYN006	SYN015	predicted	simulated prediction	predicted	predicted	False	0	False	1	27	control	0.519	0.519	1.926782274
+SYN007	SYN050	pathway	simulated curated database	database	database	False	0	False	1	28	control	0.691	0.691	1.447178003
+SYN008	SYN011	physical	simulated binding assay	experimental	experimental	False	0	False	1	29	control	0.704	0.704	1.420454545
+SYN009	SYN011	predicted	simulated prediction	predicted	predicted	False	0	False	1	30	control	0.606	0.606	1.650165017
+SYN009	SYN014	pathway	simulated curated database	database	database	False	0	False	1	31	control	0.863	0.863	1.158748552
+SYN009	SYN018	predicted	simulated prediction	predicted	predicted	False	0	False	1	32	control	0.931	0.931	1.074113856
+SYN010	SYN011	physical	simulated affinity assay	experimental	experimental	False	0	False	1	33	control	0.766	0.766	1.305483029
+SYN010	SYN014	physical	simulated binding assay	experimental	experimental	False	0	False	1	34	control	0.96	0.96	1.041666667
+SYN011	SYN051	physical	simulated binding assay	experimental	experimental	False	0	False	1	35	control	0.704	0.704	1.420454545
+SYN013	SYN017	physical	simulated affinity assay	experimental	experimental	False	0	False	1	36	control	0.73	0.73	1.369863014
+SYN016	SYN018	predicted	simulated prediction	predicted	predicted	False	0	False	1	37	control	0.883	0.883	1.132502831
+SYN017	SYN018	predicted	simulated prediction	predicted	predicted	False	0	False	1	38	control	0.567	0.567	1.76366843
+SYN018	SYN021	physical;pathway	simulated affinity assay;simulated curated database	experimental	experimental;database	False	0	False	2	39;40	control	0.647	0.647	1.545595054
+SYN019	SYN021	physical	simulated binding assay	experimental	experimental	False	0	False	1	41	control	0.904	0.904	1.10619469
+SYN019	SYN022	pathway	simulated curated database	database	database	False	0	False	1	42	control	0.843	0.843	1.18623962
+SYN019	SYN023	physical	simulated affinity assay	experimental	experimental	False	0	False	1	43	control	0.81	0.81	1.234567901
+SYN019	SYN024	physical;predicted	simulated binding assay;simulated prediction	experimental	experimental;predicted	False	0	False	2	44;45	control	0.729	0.729	1.371742112
+SYN019	SYN025	physical	simulated affinity assay	experimental	experimental	False	0	False	1	46	control	0.875	0.875	1.142857143
+SYN019	SYN026	predicted;pathway	simulated prediction;simulated curated database	database	database;predicted	False	0	False	2	47;48	control	0.83	0.83	1.204819277
+SYN019	SYN027	physical	simulated binding assay;simulated affinity assay	experimental	experimental	False	0	False	2	49;50	control	0.966	0.966	1.035196687
+SYN019	SYN028	physical	simulated affinity assay	experimental	experimental	False	0	False	1	51	control	0.985	0.985	1.015228426
+SYN019	SYN029	pathway	simulated curated database	database	database	False	0	False	1	52	control	0.734	0.734	1.36239782
+SYN019	SYN030	predicted	simulated prediction	predicted	predicted	False	0	False	1	53	control	0.513	0.513	1.949317739
+SYN019	SYN032	pathway	simulated curated database	database	database	False	0	False	1	54	control	0.614	0.614	1.628664495
+SYN019	SYN034	physical	simulated binding assay	experimental	experimental	False	0	False	1	55	control	0.787	0.787	1.27064803
+SYN020	SYN027	predicted	simulated prediction	predicted	predicted	False	0	False	1	56	control	0.477	0.477	2.096436059
+SYN020	SYN031	predicted	simulated prediction	predicted	predicted	False	0	False	1	57	control	0.545	0.545	1.834862385
+SYN021	SYN027	predicted	simulated prediction	predicted	predicted	False	0	False	1	58	control	0.902	0.902	1.10864745
+SYN022	SYN026	pathway	simulated curated database	database	database	False	0	False	1	59	control	0.983	0.983	1.017293998
+SYN023	SYN026	pathway	simulated curated database	database	database	False	0	False	1	60	control	0.791	0.791	1.264222503
+SYN025	SYN028	pathway	simulated curated database	database	database	False	0	False	1	61	control	0.671	0.671	1.490312966
+SYN025	SYN043	physical	simulated affinity assay	experimental	experimental	False	0	False	1	62	control	0.896	0.896	1.116071429
+SYN026	SYN029	predicted	simulated prediction	predicted	predicted	False	0	False	1	63	control	0.754	0.754	1.326259947
+SYN028	SYN033	physical	simulated affinity assay	experimental	experimental	False	0	False	1	64	control	0.611	0.611	1.636661211
+SYN030	SYN031	predicted	simulated prediction	predicted	predicted	False	0	False	1	65	control	0.675	0.675	1.481481481
+SYN030	SYN032	physical	simulated affinity assay	experimental	experimental	False	0	False	1	66	control	0.909	0.909	1.100110011
+SYN030	SYN033	predicted	simulated prediction	predicted	predicted	False	0	False	1	67	control	0.437	0.437	2.288329519
+SYN031	SYN032	pathway	simulated curated database	database	database	False	0	False	1	68	control	0.742	0.742	1.347708895
+SYN031	SYN041	physical	simulated affinity assay	experimental	experimental	False	0	False	1	69	control	0.659	0.659	1.517450683
+SYN034	SYN035	physical	simulated affinity assay	experimental	experimental	False	0	False	1	70	control	0.884	0.884	1.131221719
+SYN034	SYN036	physical;pathway	simulated binding assay;simulated curated database	experimental	experimental;database	False	0	False	2	71;72	control	0.938	0.938	1.066098081
+SYN034	SYN038	physical	simulated affinity assay	experimental	experimental	False	0	False	1	73	control	0.654	0.654	1.529051988
+SYN034	SYN039	pathway	simulated curated database	database	database	False	0	False	1	74	control	0.65	0.65	1.538461538
+SYN034	SYN040	physical;predicted	simulated binding assay;simulated prediction	experimental	experimental;predicted	False	0	False	2	75;76	control	0.865	0.865	1.156069364
+SYN034	SYN042	physical	simulated binding assay	experimental	experimental	False	0	False	1	77	control	0.717	0.717	1.394700139
+SYN034	SYN043	physical	simulated binding assay	experimental	experimental	False	0	False	1	78	control	0.782	0.782	1.278772379
+SYN034	SYN044	physical	simulated affinity assay	experimental	experimental	False	0	False	1	79	control	0.951	0.951	1.051524711
+SYN034	SYN046	physical	simulated binding assay;simulated affinity assay	experimental	experimental	False	0	False	2	80;81	control	0.637	0.637	1.569858713
+SYN035	SYN056	pathway	simulated curated database	database	database	False	0	False	1	82	control	0.728	0.728	1.373626374
+SYN036	SYN037	physical	simulated affinity assay;simulated binding assay	experimental	experimental	False	0	False	2	83;84	control	0.769	0.769	1.300390117
+SYN036	SYN042	physical	simulated affinity assay	experimental	experimental	False	0	False	1	85	control	0.694	0.694	1.44092219
+SYN037	SYN042	predicted	simulated prediction	predicted	predicted	False	0	False	1	86	control	0.486	0.486	2.057613169
+SYN037	SYN044	predicted;pathway	simulated prediction;simulated curated database	database	database;predicted	False	0	False	2	87;88	control	0.934	0.934	1.070663812
+SYN037	SYN045	pathway	simulated curated database	database	database	False	0	False	1	89	control	0.845	0.845	1.183431953
+SYN038	SYN042	predicted	simulated prediction	predicted	predicted	False	0	False	1	90	control	0.409	0.409	2.444987775
+SYN039	SYN043	physical	simulated affinity assay	experimental	experimental	False	0	False	1	91	control	0.645	0.645	1.550387597
+SYN039	SYN051	physical	simulated affinity assay;simulated binding assay	experimental	experimental	False	0	False	2	92;93	control	0.85	0.85	1.176470588
+SYN041	SYN042	predicted;physical	simulated prediction;simulated binding assay	experimental	experimental;predicted	False	0	False	2	94;95	control	0.657	0.657	1.522070015
+SYN046	SYN047	pathway	simulated curated database	database	database	False	0	False	1	96	control	0.712	0.712	1.404494382
+SYN046	SYN048	physical	simulated binding assay	experimental	experimental	False	0	False	1	97	control	0.786	0.786	1.272264631
+SYN046	SYN049	pathway	simulated curated database	database	database	False	0	False	1	98	control	0.928	0.928	1.077586207
+SYN046	SYN050	physical	simulated affinity assay	experimental	experimental	False	0	False	1	99	control	0.642	0.642	1.557632399
+SYN046	SYN052	physical;predicted	simulated affinity assay;simulated prediction	experimental	experimental;predicted	False	0	False	2	100;101	control	0.778	0.778	1.285347044
+SYN046	SYN053	pathway	simulated curated database	database	database	False	0	False	1	102	control	0.894	0.894	1.118568233
+SYN046	SYN054	physical	simulated binding assay	experimental	experimental	False	0	False	1	103	control	0.78	0.78	1.282051282
+SYN046	SYN056	physical	simulated binding assay	experimental	experimental	False	0	False	1	104	control	0.917	0.917	1.090512541
+SYN050	SYN055	physical	simulated binding assay	experimental	experimental	False	0	False	1	105	control	0.83	0.83	1.204819277
+SYN051	SYN056	predicted;pathway	simulated prediction;simulated curated database	database	database;predicted	False	0	False	2	106;107	control	0.912	0.912	1.096491228

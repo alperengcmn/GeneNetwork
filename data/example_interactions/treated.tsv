@@ -1,0 +1,99 @@
+source_gene	target_gene	interaction_type	confidence_score	evidence_source	evidence_class	direction
+SYN001	SYN004	physical	0.783	simulated affinity assay	experimental	undirected
+SYN001	SYN005	physical	0.894	simulated binding assay	experimental	undirected
+SYN001	SYN005	pathway	0.983	simulated curated database	database	undirected
+SYN001	SYN006	physical	0.921	simulated affinity assay	experimental	undirected
+SYN001	SYN007	physical	0.868	simulated affinity assay	experimental	undirected
+SYN001	SYN008	predicted	0.702	simulated prediction	predicted	undirected
+SYN001	SYN009	predicted	0.968	simulated prediction	predicted	undirected
+SYN001	SYN009	physical	0.794	simulated binding assay	experimental	undirected
+SYN001	SYN011	pathway	0.800	simulated curated database	database	undirected
+SYN001	SYN016	physical	0.854	simulated binding assay	experimental	undirected
+SYN001	SYN017	predicted	0.912	simulated prediction	predicted	undirected
+SYN001	SYN046	physical	0.720	simulated affinity assay	experimental	undirected
+SYN002	SYN015	physical	0.734	simulated binding assay	experimental	undirected
+SYN003	SYN015	predicted	0.728	simulated prediction	predicted	undirected
+SYN003	SYN042	predicted	0.830	simulated prediction	predicted	undirected
+SYN004	SYN012	predicted	0.393	simulated prediction	predicted	undirected
+SYN004	SYN012	physical	0.602	simulated binding assay	experimental	undirected
+SYN004	SYN015	physical	0.759	simulated affinity assay	experimental	undirected
+SYN004	SYN018	predicted	0.739	simulated prediction	predicted	undirected
+SYN004	SYN022	predicted	0.755	simulated prediction	predicted	undirected
+SYN004	SYN053	physical	0.689	simulated binding assay	experimental	undirected
+SYN004	SYN053	predicted	0.558	simulated prediction	predicted	undirected
+SYN005	SYN045	predicted	0.960	simulated prediction	predicted	undirected
+SYN006	SYN015	predicted	0.816	simulated prediction	predicted	undirected
+SYN006	SYN016	pathway	0.774	simulated curated database	database	undirected
+SYN006	SYN036	predicted	0.540	simulated prediction	predicted	undirected
+SYN007	SYN050	physical	0.640	simulated affinity assay	experimental	undirected
+SYN009	SYN011	physical	0.683	simulated affinity assay	experimental	undirected
+SYN009	SYN014	predicted	0.494	simulated prediction	predicted	undirected
+SYN009	SYN018	pathway	0.665	simulated curated database	database	undirected
+SYN010	SYN011	predicted	0.735	simulated prediction	predicted	undirected
+SYN010	SYN011	physical	0.851	simulated binding assay	experimental	undirected
+SYN010	SYN014	pathway	0.956	simulated curated database	database	undirected
+SYN011	SYN016	predicted	0.794	simulated prediction	predicted	undirected
+SYN011	SYN036	predicted	0.505	simulated prediction	predicted	undirected
+SYN011	SYN051	physical	0.887	simulated binding assay	experimental	undirected
+SYN012	SYN040	pathway	0.666	simulated curated database	database	undirected
+SYN013	SYN017	physical	0.773	simulated affinity assay	experimental	undirected
+SYN013	SYN033	predicted	0.786	simulated prediction	predicted	undirected
+SYN015	SYN035	physical	0.912	simulated binding assay	experimental	undirected
+SYN016	SYN018	pathway	0.926	simulated curated database	database	undirected
+SYN016	SYN032	pathway	0.912	simulated curated database	database	undirected
+SYN017	SYN018	pathway	0.924	simulated curated database	database	undirected
+SYN017	SYN031	predicted	0.686	simulated prediction	predicted	undirected
+SYN018	SYN021	predicted	0.749	simulated prediction	predicted	undirected
+SYN018	SYN021	physical	0.955	simulated affinity assay	experimental	undirected
+SYN018	SYN026	physical	0.818	simulated affinity assay	experimental	undirected
+SYN019	SYN021	physical	0.642	simulated binding assay	experimental	undirected
+SYN019	SYN022	predicted	0.745	simulated prediction	predicted	undirected
+SYN019	SYN023	physical	0.770	simulated affinity assay	experimental	undirected
+SYN019	SYN025	physical	0.633	simulated binding assay	experimental	undirected
+SYN019	SYN025	pathway	0.640	simulated curated database	database	undirected
+SYN019	SYN027	physical	0.778	simulated binding assay	experimental	undirected
+SYN019	SYN030	physical	0.762	simulated binding assay	experimental	undirected
+SYN019	SYN032	physical	0.638	simulated binding assay	experimental	undirected
+SYN019	SYN040	pathway	0.659	simulated curated database	database	undirected
+SYN019	SYN040	predicted	0.751	simulated prediction	predicted	undirected
+SYN020	SYN027	physical	0.941	simulated binding assay	experimental	undirected
+SYN020	SYN027	predicted	0.705	simulated prediction	predicted	undirected
+SYN020	SYN031	physical	0.649	simulated affinity assay	experimental	undirected
+SYN021	SYN027	physical	0.773	simulated affinity assay	experimental	undirected
+SYN022	SYN049	physical	0.958	simulated binding assay	experimental	undirected
+SYN023	SYN026	predicted	0.832	simulated prediction	predicted	undirected
+SYN023	SYN035	physical	0.781	simulated binding assay	experimental	undirected
+SYN023	SYN035	pathway	0.942	simulated curated database	database	undirected
+SYN025	SYN027	predicted	0.637	simulated prediction	predicted	undirected
+SYN025	SYN027	physical	0.737	simulated binding assay	experimental	undirected
+SYN025	SYN028	physical	0.671	simulated binding assay	experimental	undirected
+SYN025	SYN028	physical	0.850	simulated affinity assay	experimental	undirected
+SYN025	SYN043	physical	0.766	simulated affinity assay	experimental	undirected
+SYN026	SYN030	physical	0.604	simulated affinity assay	experimental	undirected
+SYN029	SYN044	pathway	0.903	simulated curated database	database	undirected
+SYN029	SYN044	physical	0.770	simulated affinity assay	experimental	undirected
+SYN030	SYN032	physical	0.964	simulated affinity assay	experimental	undirected
+SYN030	SYN032	predicted	0.399	simulated prediction	predicted	undirected
+SYN031	SYN032	physical	0.825	simulated binding assay	experimental	undirected
+SYN031	SYN041	pathway	0.767	simulated curated database	database	undirected
+SYN034	SYN036	pathway	0.691	simulated curated database	database	undirected
+SYN034	SYN038	physical	0.806	simulated affinity assay	experimental	undirected
+SYN034	SYN039	pathway	0.806	simulated curated database	database	undirected
+SYN034	SYN040	pathway	0.681	simulated curated database	database	undirected
+SYN034	SYN041	predicted	0.454	simulated prediction	predicted	undirected
+SYN034	SYN043	pathway	0.972	simulated curated database	database	undirected
+SYN034	SYN044	physical	0.601	simulated affinity assay	experimental	undirected
+SYN034	SYN046	pathway	0.724	simulated curated database	database	undirected
+SYN034	SYN046	predicted	0.940	simulated prediction	predicted	undirected
+SYN035	SYN038	pathway	0.758	simulated curated database	database	undirected
+SYN035	SYN047	predicted	0.740	simulated prediction	predicted	undirected
+SYN036	SYN037	pathway	0.939	simulated curated database	database	undirected
+SYN036	SYN042	predicted	0.724	simulated prediction	predicted	undirected
+SYN037	SYN042	pathway	0.606	simulated curated database	database	undirected
+SYN037	SYN044	pathway	0.909	simulated curated database	database	undirected
+SYN039	SYN043	physical	0.740	simulated binding assay	experimental	undirected
+SYN041	SYN042	physical	0.937	simulated binding assay	experimental	undirected
+SYN046	SYN047	physical	0.645	simulated binding assay	experimental	undirected
+SYN046	SYN050	pathway	0.750	simulated curated database	database	undirected
+SYN046	SYN052	pathway	0.601	simulated curated database	database	undirected
+SYN046	SYN053	physical	0.689	simulated binding assay	experimental	undirected

@@ -1,0 +1,3 @@
+# Settings of the example analyses in results/.
+output:
+  dpi: 160

@@ -1,0 +1,74 @@
+# GeneNetwork default configuration.
+# Copy this file, change what you need and pass it with --config.
+# Command line options override the file. Unknown keys are rejected.
+
+seed: 42
+threads: 1
+
+network:
+  network_type: auto            # auto, undirected, directed
+  kind: gene_interaction        # gene_interaction, ppi, regulatory, coexpression, custom
+  confidence: 0.0               # minimum confidence after scaling (0-1)
+  confidence_scale: 1.0         # upper bound of the input scores; 1000 for STRING
+  missing_confidence: exclude   # exclude, keep: records without a score when filtering
+  interaction_types: []         # keep only these types; empty keeps all
+  evidence_classes: []          # experimental, database, predicted, unspecified, correlation
+  identifier_case: preserve     # preserve, upper
+  aggregation: max              # max, mean, min, first, noisy_or
+  evidence_policy: priority     # priority, combine, error
+  weight_source: auto           # auto, weight, confidence, none
+  distance_transform: inverse   # inverse, one_minus, neg_log
+  self_loops: keep              # keep, remove
+  isolated_nodes: keep          # keep, remove
+  undirected_records: reciprocal  # reciprocal, exclude, error (directed networks only)
+
+statistics:
+  path_limit: 5000              # largest component size for exact path lengths
+
+centrality:
+  metrics: [all]
+  betweenness_samples: null     # number of source nodes for an estimate; null is exact
+  damping: 0.85
+
+hubs:
+  metrics: [degree, betweenness, eigenvector]
+  top_n: 10
+  top_fraction: null            # alternative to top_n
+  min_degree: 2
+
+communities:
+  algorithm: louvain            # louvain, leiden, greedy, components
+  resolution: 1.0
+  runs: 10
+
+coexpression:
+  method: pearson               # pearson, spearman, partial
+  threshold: 0.7
+  alpha: 0.05
+  correction: bh                # bh, by, holm, bonferroni, none
+  sign: both                    # both, positive, negative
+  missing: pairwise             # pairwise, drop_genes, error
+  min_samples: 5
+  top_variable: null
+  max_genes: 5000
+
+robustness:
+  strategies: [random_nodes, degree, betweenness, random_edges]
+  max_fraction: 1.0
+  steps: 20
+  replicates: 50
+  recalculate: true
+  betweenness_samples: null
+
+enrichment:
+  correction: bh
+  alpha: 0.05
+  min_term_size: 3
+  max_term_size: 500
+  scope: all                    # all, query
+  min_module_size: 3            # smaller modules are not tested
+
+output:
+  figure_formats: [png, svg]
+  dpi: 300
+  interactive: true

@@ -1,0 +1,2 @@
+severity	code	message	line	record_id	raw
+info	self_loop	TFD interacts with itself.	6	5	NA

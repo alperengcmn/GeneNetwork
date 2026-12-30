@@ -1,0 +1,1639 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d14" for="edge" attr.name="distance" attr.type="double" />
+  <key id="d13" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d12" for="edge" attr.name="confidence_score" attr.type="double" />
+  <key id="d11" for="edge" attr.name="datasets" attr.type="string" />
+  <key id="d10" for="edge" attr.name="record_ids" attr.type="string" />
+  <key id="d9" for="edge" attr.name="n_records" attr.type="long" />
+  <key id="d8" for="edge" attr.name="sign_conflict" attr.type="boolean" />
+  <key id="d7" for="edge" attr.name="sign" attr.type="long" />
+  <key id="d6" for="edge" attr.name="mixed_evidence" attr.type="boolean" />
+  <key id="d5" for="edge" attr.name="evidence_classes" attr.type="string" />
+  <key id="d4" for="edge" attr.name="evidence_class" attr.type="string" />
+  <key id="d3" for="edge" attr.name="evidence_source" attr.type="string" />
+  <key id="d2" for="edge" attr.name="interaction_type" attr.type="string" />
+  <key id="d1" for="node" attr.name="chromosome" attr.type="string" />
+  <key id="d0" for="node" attr.name="description" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SYN001">
+      <data key="d0">simulated gene 1</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN002">
+      <data key="d0">simulated gene 2</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN003">
+      <data key="d0">simulated gene 3</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN004">
+      <data key="d0">simulated gene 4</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN005">
+      <data key="d0">simulated gene 5</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN006">
+      <data key="d0">simulated gene 6</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN007">
+      <data key="d0">simulated gene 7</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN008">
+      <data key="d0">simulated gene 8</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN009">
+      <data key="d0">simulated gene 9</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN010">
+      <data key="d0">simulated gene 10</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN011">
+      <data key="d0">simulated gene 11</data>
+      <data key="d1">sim4</data>
+    </node>
+    <node id="SYN012">
+      <data key="d0">simulated gene 12</data>
+      <data key="d1">sim4</data>
+    </node>
+    <node id="SYN013">
+      <data key="d0">simulated gene 13</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN014">
+      <data key="d0">simulated gene 14</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN015">
+      <data key="d0">simulated gene 15</data>
+      <data key="d1">sim4</data>
+    </node>
+    <node id="SYN016">
+      <data key="d0">simulated gene 16</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN017">
+      <data key="d0">simulated gene 17</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN018">
+      <data key="d0">simulated gene 18</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN019">
+      <data key="d0">simulated gene 19</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN020">
+      <data key="d0">simulated gene 20</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN021">
+      <data key="d0">simulated gene 21</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN022">
+      <data key="d0">simulated gene 22</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN023">
+      <data key="d0">simulated gene 23</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN024">
+      <data key="d0">simulated gene 24</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN025">
+      <data key="d0">simulated gene 25</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN026">
+      <data key="d0">simulated gene 26</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN027">
+      <data key="d0">simulated gene 27</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN028">
+      <data key="d0">simulated gene 28</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN029">
+      <data key="d0">simulated gene 29</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN030">
+      <data key="d0">simulated gene 30</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN031">
+      <data key="d0">simulated gene 31</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN032">
+      <data key="d0">simulated gene 32</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN033">
+      <data key="d0">simulated gene 33</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN034">
+      <data key="d0">simulated gene 34</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN035">
+      <data key="d0">simulated gene 35</data>
+      <data key="d1">sim4</data>
+    </node>
+    <node id="SYN036">
+      <data key="d0">simulated gene 36</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN037">
+      <data key="d0">simulated gene 37</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN038">
+      <data key="d0">simulated gene 38</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN039">
+      <data key="d0">simulated gene 39</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN040">
+      <data key="d0">simulated gene 40</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN041">
+      <data key="d0">simulated gene 41</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN042">
+      <data key="d0">simulated gene 42</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN043">
+      <data key="d0">simulated gene 43</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN044">
+      <data key="d0">simulated gene 44</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN045">
+      <data key="d0">simulated gene 45</data>
+      <data key="d1">sim4</data>
+    </node>
+    <node id="SYN046">
+      <data key="d0">simulated gene 46</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN047">
+      <data key="d0">simulated gene 47</data>
+      <data key="d1">sim5</data>
+    </node>
+    <node id="SYN048">
+      <data key="d0">simulated gene 48</data>
+      <data key="d1">sim4</data>
+    </node>
+    <node id="SYN049">
+      <data key="d0">simulated gene 49</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN050">
+      <data key="d0">simulated gene 50</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN051">
+      <data key="d0">simulated gene 51</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN052">
+      <data key="d0">simulated gene 52</data>
+      <data key="d1">sim2</data>
+    </node>
+    <node id="SYN053">
+      <data key="d0">simulated gene 53</data>
+      <data key="d1">sim3</data>
+    </node>
+    <node id="SYN054">
+      <data key="d0">simulated gene 54</data>
+      <data key="d1">sim4</data>
+    </node>
+    <node id="SYN055">
+      <data key="d0">simulated gene 55</data>
+      <data key="d1">sim1</data>
+    </node>
+    <node id="SYN056">
+      <data key="d0">simulated gene 56</data>
+      <data key="d1">sim5</data>
+    </node>
+    <edge source="SYN001" target="SYN001">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">108</data>
+      <data key="d11">control</data>
+      <data key="d12">0.91</data>
+      <data key="d13">0.91</data>
+      <data key="d14">1.0989010989010988</data>
+    </edge>
+    <edge source="SYN001" target="SYN002">
+      <data key="d2">pathway;coexpression</data>
+      <data key="d3">simulated curated database;simulated correlation</data>
+      <data key="d4">database</data>
+      <data key="d5">database;correlation</data>
+      <data key="d6">True</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">1;110</data>
+      <data key="d11">control</data>
+      <data key="d12">0.652</data>
+      <data key="d13">0.652</data>
+      <data key="d14">1.5337423312883436</data>
+    </edge>
+    <edge source="SYN001" target="SYN003">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">2</data>
+      <data key="d11">control</data>
+      <data key="d12">0.93</data>
+      <data key="d13">0.93</data>
+      <data key="d14">1.075268817204301</data>
+    </edge>
+    <edge source="SYN001" target="SYN004">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">3</data>
+      <data key="d11">control</data>
+      <data key="d12">0.578</data>
+      <data key="d13">0.578</data>
+      <data key="d14">1.7301038062283738</data>
+    </edge>
+    <edge source="SYN001" target="SYN005">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">4</data>
+      <data key="d11">control</data>
+      <data key="d12">0.882</data>
+      <data key="d13">0.882</data>
+      <data key="d14">1.1337868480725624</data>
+    </edge>
+    <edge source="SYN001" target="SYN006">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">5</data>
+      <data key="d11">control</data>
+      <data key="d12">0.656</data>
+      <data key="d13">0.656</data>
+      <data key="d14">1.524390243902439</data>
+    </edge>
+    <edge source="SYN001" target="SYN007">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay;simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">7;8</data>
+      <data key="d11">control</data>
+      <data key="d12">0.718</data>
+      <data key="d13">0.718</data>
+      <data key="d14">1.392757660167131</data>
+    </edge>
+    <edge source="SYN001" target="SYN008">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">9</data>
+      <data key="d11">control</data>
+      <data key="d12">0.649</data>
+      <data key="d13">0.649</data>
+      <data key="d14">1.5408320493066254</data>
+    </edge>
+    <edge source="SYN001" target="SYN009">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">10</data>
+      <data key="d11">control</data>
+      <data key="d12">0.419</data>
+      <data key="d13">0.419</data>
+      <data key="d14">2.3866348448687353</data>
+    </edge>
+    <edge source="SYN001" target="SYN011">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">11</data>
+      <data key="d11">control</data>
+      <data key="d12">0.749</data>
+      <data key="d13">0.749</data>
+      <data key="d14">1.335113484646195</data>
+    </edge>
+    <edge source="SYN001" target="SYN015">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">12</data>
+      <data key="d11">control</data>
+      <data key="d12">0.736</data>
+      <data key="d13">0.736</data>
+      <data key="d14">1.358695652173913</data>
+    </edge>
+    <edge source="SYN001" target="SYN016">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">13</data>
+      <data key="d11">control</data>
+      <data key="d12">0.817</data>
+      <data key="d13">0.817</data>
+      <data key="d14">1.2239902080783354</data>
+    </edge>
+    <edge source="SYN001" target="SYN017">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">14</data>
+      <data key="d11">control</data>
+      <data key="d12">0.867</data>
+      <data key="d13">0.867</data>
+      <data key="d14">1.1534025374855825</data>
+    </edge>
+    <edge source="SYN001" target="SYN018">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">15</data>
+      <data key="d11">control</data>
+      <data key="d12">0.632</data>
+      <data key="d13">0.632</data>
+      <data key="d14">1.5822784810126582</data>
+    </edge>
+    <edge source="SYN001" target="SYN019">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">16</data>
+      <data key="d11">control</data>
+      <data key="d12">0.915</data>
+      <data key="d13">0.915</data>
+      <data key="d14">1.0928961748633879</data>
+    </edge>
+    <edge source="SYN001" target="SYN046">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">17</data>
+      <data key="d11">control</data>
+      <data key="d12">0.894</data>
+      <data key="d13">0.894</data>
+      <data key="d14">1.1185682326621924</data>
+    </edge>
+    <edge source="SYN002" target="SYN015">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">18</data>
+      <data key="d11">control</data>
+      <data key="d12">0.769</data>
+      <data key="d13">0.769</data>
+      <data key="d14">1.3003901170351104</data>
+    </edge>
+    <edge source="SYN002" target="SYN040">
+      <data key="d2">coexpression</data>
+      <data key="d3">simulated correlation</data>
+      <data key="d4">correlation</data>
+      <data key="d5">correlation</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">109</data>
+      <data key="d11">control</data>
+      <data key="d12">0.88</data>
+      <data key="d13">0.88</data>
+      <data key="d14">1.1363636363636365</data>
+    </edge>
+    <edge source="SYN003" target="SYN008">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">19</data>
+      <data key="d11">control</data>
+      <data key="d12">0.954</data>
+      <data key="d13">0.954</data>
+      <data key="d14">1.0482180293501049</data>
+    </edge>
+    <edge source="SYN003" target="SYN015">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">20</data>
+      <data key="d11">control</data>
+      <data key="d12">0.608</data>
+      <data key="d13">0.608</data>
+      <data key="d14">1.6447368421052633</data>
+    </edge>
+    <edge source="SYN004" target="SYN012">
+      <data key="d2">predicted;physical</data>
+      <data key="d3">simulated prediction;simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental;predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">21;22</data>
+      <data key="d11">control</data>
+      <data key="d12">0.959</data>
+      <data key="d13">0.959</data>
+      <data key="d14">1.0427528675703859</data>
+    </edge>
+    <edge source="SYN004" target="SYN014">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">23</data>
+      <data key="d11">control</data>
+      <data key="d12">0.76</data>
+      <data key="d13">0.76</data>
+      <data key="d14">1.3157894736842106</data>
+    </edge>
+    <edge source="SYN004" target="SYN015">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">24</data>
+      <data key="d11">control</data>
+      <data key="d12">0.486</data>
+      <data key="d13">0.486</data>
+      <data key="d14">2.05761316872428</data>
+    </edge>
+    <edge source="SYN004" target="SYN018">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">25</data>
+      <data key="d11">control</data>
+      <data key="d12">0.768</data>
+      <data key="d13">0.768</data>
+      <data key="d14">1.3020833333333333</data>
+    </edge>
+    <edge source="SYN004" target="SYN022">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">26</data>
+      <data key="d11">control</data>
+      <data key="d12">0.725</data>
+      <data key="d13">0.725</data>
+      <data key="d14">1.3793103448275863</data>
+    </edge>
+    <edge source="SYN006" target="SYN015">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">27</data>
+      <data key="d11">control</data>
+      <data key="d12">0.519</data>
+      <data key="d13">0.519</data>
+      <data key="d14">1.9267822736030829</data>
+    </edge>
+    <edge source="SYN007" target="SYN050">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">28</data>
+      <data key="d11">control</data>
+      <data key="d12">0.691</data>
+      <data key="d13">0.691</data>
+      <data key="d14">1.4471780028943562</data>
+    </edge>
+    <edge source="SYN008" target="SYN011">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">29</data>
+      <data key="d11">control</data>
+      <data key="d12">0.704</data>
+      <data key="d13">0.704</data>
+      <data key="d14">1.4204545454545456</data>
+    </edge>
+    <edge source="SYN009" target="SYN011">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">30</data>
+      <data key="d11">control</data>
+      <data key="d12">0.606</data>
+      <data key="d13">0.606</data>
+      <data key="d14">1.6501650165016502</data>
+    </edge>
+    <edge source="SYN009" target="SYN014">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">31</data>
+      <data key="d11">control</data>
+      <data key="d12">0.863</data>
+      <data key="d13">0.863</data>
+      <data key="d14">1.1587485515643106</data>
+    </edge>
+    <edge source="SYN009" target="SYN018">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">32</data>
+      <data key="d11">control</data>
+      <data key="d12">0.931</data>
+      <data key="d13">0.931</data>
+      <data key="d14">1.0741138560687433</data>
+    </edge>
+    <edge source="SYN010" target="SYN011">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">33</data>
+      <data key="d11">control</data>
+      <data key="d12">0.766</data>
+      <data key="d13">0.766</data>
+      <data key="d14">1.3054830287206267</data>
+    </edge>
+    <edge source="SYN010" target="SYN014">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">34</data>
+      <data key="d11">control</data>
+      <data key="d12">0.96</data>
+      <data key="d13">0.96</data>
+      <data key="d14">1.0416666666666667</data>
+    </edge>
+    <edge source="SYN011" target="SYN051">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">35</data>
+      <data key="d11">control</data>
+      <data key="d12">0.704</data>
+      <data key="d13">0.704</data>
+      <data key="d14">1.4204545454545456</data>
+    </edge>
+    <edge source="SYN013" target="SYN017">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">36</data>
+      <data key="d11">control</data>
+      <data key="d12">0.73</data>
+      <data key="d13">0.73</data>
+      <data key="d14">1.36986301369863</data>
+    </edge>
+    <edge source="SYN016" target="SYN018">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">37</data>
+      <data key="d11">control</data>
+      <data key="d12">0.883</data>
+      <data key="d13">0.883</data>
+      <data key="d14">1.1325028312570782</data>
+    </edge>
+    <edge source="SYN017" target="SYN018">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">38</data>
+      <data key="d11">control</data>
+      <data key="d12">0.567</data>
+      <data key="d13">0.567</data>
+      <data key="d14">1.7636684303350971</data>
+    </edge>
+    <edge source="SYN018" target="SYN021">
+      <data key="d2">physical;pathway</data>
+      <data key="d3">simulated affinity assay;simulated curated database</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental;database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">39;40</data>
+      <data key="d11">control</data>
+      <data key="d12">0.647</data>
+      <data key="d13">0.647</data>
+      <data key="d14">1.5455950540958268</data>
+    </edge>
+    <edge source="SYN019" target="SYN021">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">41</data>
+      <data key="d11">control</data>
+      <data key="d12">0.904</data>
+      <data key="d13">0.904</data>
+      <data key="d14">1.1061946902654867</data>
+    </edge>
+    <edge source="SYN019" target="SYN022">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">42</data>
+      <data key="d11">control</data>
+      <data key="d12">0.843</data>
+      <data key="d13">0.843</data>
+      <data key="d14">1.1862396204033214</data>
+    </edge>
+    <edge source="SYN019" target="SYN023">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">43</data>
+      <data key="d11">control</data>
+      <data key="d12">0.81</data>
+      <data key="d13">0.81</data>
+      <data key="d14">1.2345679012345678</data>
+    </edge>
+    <edge source="SYN019" target="SYN024">
+      <data key="d2">physical;predicted</data>
+      <data key="d3">simulated binding assay;simulated prediction</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental;predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">44;45</data>
+      <data key="d11">control</data>
+      <data key="d12">0.729</data>
+      <data key="d13">0.729</data>
+      <data key="d14">1.3717421124828533</data>
+    </edge>
+    <edge source="SYN019" target="SYN025">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">46</data>
+      <data key="d11">control</data>
+      <data key="d12">0.875</data>
+      <data key="d13">0.875</data>
+      <data key="d14">1.1428571428571428</data>
+    </edge>
+    <edge source="SYN019" target="SYN026">
+      <data key="d2">predicted;pathway</data>
+      <data key="d3">simulated prediction;simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database;predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">47;48</data>
+      <data key="d11">control</data>
+      <data key="d12">0.83</data>
+      <data key="d13">0.83</data>
+      <data key="d14">1.2048192771084338</data>
+    </edge>
+    <edge source="SYN019" target="SYN027">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay;simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">49;50</data>
+      <data key="d11">control</data>
+      <data key="d12">0.966</data>
+      <data key="d13">0.966</data>
+      <data key="d14">1.0351966873706004</data>
+    </edge>
+    <edge source="SYN019" target="SYN028">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">51</data>
+      <data key="d11">control</data>
+      <data key="d12">0.985</data>
+      <data key="d13">0.985</data>
+      <data key="d14">1.015228426395939</data>
+    </edge>
+    <edge source="SYN019" target="SYN029">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">52</data>
+      <data key="d11">control</data>
+      <data key="d12">0.734</data>
+      <data key="d13">0.734</data>
+      <data key="d14">1.3623978201634879</data>
+    </edge>
+    <edge source="SYN019" target="SYN030">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">53</data>
+      <data key="d11">control</data>
+      <data key="d12">0.513</data>
+      <data key="d13">0.513</data>
+      <data key="d14">1.949317738791423</data>
+    </edge>
+    <edge source="SYN019" target="SYN032">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">54</data>
+      <data key="d11">control</data>
+      <data key="d12">0.614</data>
+      <data key="d13">0.614</data>
+      <data key="d14">1.6286644951140066</data>
+    </edge>
+    <edge source="SYN019" target="SYN034">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">55</data>
+      <data key="d11">control</data>
+      <data key="d12">0.787</data>
+      <data key="d13">0.787</data>
+      <data key="d14">1.2706480304955527</data>
+    </edge>
+    <edge source="SYN020" target="SYN027">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">56</data>
+      <data key="d11">control</data>
+      <data key="d12">0.477</data>
+      <data key="d13">0.477</data>
+      <data key="d14">2.0964360587002098</data>
+    </edge>
+    <edge source="SYN020" target="SYN031">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">57</data>
+      <data key="d11">control</data>
+      <data key="d12">0.545</data>
+      <data key="d13">0.545</data>
+      <data key="d14">1.8348623853211008</data>
+    </edge>
+    <edge source="SYN021" target="SYN027">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">58</data>
+      <data key="d11">control</data>
+      <data key="d12">0.902</data>
+      <data key="d13">0.902</data>
+      <data key="d14">1.1086474501108647</data>
+    </edge>
+    <edge source="SYN022" target="SYN026">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">59</data>
+      <data key="d11">control</data>
+      <data key="d12">0.983</data>
+      <data key="d13">0.983</data>
+      <data key="d14">1.017293997965412</data>
+    </edge>
+    <edge source="SYN023" target="SYN026">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">60</data>
+      <data key="d11">control</data>
+      <data key="d12">0.791</data>
+      <data key="d13">0.791</data>
+      <data key="d14">1.2642225031605563</data>
+    </edge>
+    <edge source="SYN025" target="SYN028">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">61</data>
+      <data key="d11">control</data>
+      <data key="d12">0.671</data>
+      <data key="d13">0.671</data>
+      <data key="d14">1.4903129657228018</data>
+    </edge>
+    <edge source="SYN025" target="SYN043">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">62</data>
+      <data key="d11">control</data>
+      <data key="d12">0.896</data>
+      <data key="d13">0.896</data>
+      <data key="d14">1.1160714285714286</data>
+    </edge>
+    <edge source="SYN026" target="SYN029">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">63</data>
+      <data key="d11">control</data>
+      <data key="d12">0.754</data>
+      <data key="d13">0.754</data>
+      <data key="d14">1.3262599469496021</data>
+    </edge>
+    <edge source="SYN028" target="SYN033">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">64</data>
+      <data key="d11">control</data>
+      <data key="d12">0.611</data>
+      <data key="d13">0.611</data>
+      <data key="d14">1.6366612111292962</data>
+    </edge>
+    <edge source="SYN030" target="SYN031">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">65</data>
+      <data key="d11">control</data>
+      <data key="d12">0.675</data>
+      <data key="d13">0.675</data>
+      <data key="d14">1.4814814814814814</data>
+    </edge>
+    <edge source="SYN030" target="SYN032">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">66</data>
+      <data key="d11">control</data>
+      <data key="d12">0.909</data>
+      <data key="d13">0.909</data>
+      <data key="d14">1.1001100110011002</data>
+    </edge>
+    <edge source="SYN030" target="SYN033">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">67</data>
+      <data key="d11">control</data>
+      <data key="d12">0.437</data>
+      <data key="d13">0.437</data>
+      <data key="d14">2.288329519450801</data>
+    </edge>
+    <edge source="SYN031" target="SYN032">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">68</data>
+      <data key="d11">control</data>
+      <data key="d12">0.742</data>
+      <data key="d13">0.742</data>
+      <data key="d14">1.3477088948787062</data>
+    </edge>
+    <edge source="SYN031" target="SYN041">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">69</data>
+      <data key="d11">control</data>
+      <data key="d12">0.659</data>
+      <data key="d13">0.659</data>
+      <data key="d14">1.5174506828528072</data>
+    </edge>
+    <edge source="SYN034" target="SYN035">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">70</data>
+      <data key="d11">control</data>
+      <data key="d12">0.884</data>
+      <data key="d13">0.884</data>
+      <data key="d14">1.1312217194570136</data>
+    </edge>
+    <edge source="SYN034" target="SYN036">
+      <data key="d2">physical;pathway</data>
+      <data key="d3">simulated binding assay;simulated curated database</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental;database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">71;72</data>
+      <data key="d11">control</data>
+      <data key="d12">0.938</data>
+      <data key="d13">0.938</data>
+      <data key="d14">1.0660980810234542</data>
+    </edge>
+    <edge source="SYN034" target="SYN038">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">73</data>
+      <data key="d11">control</data>
+      <data key="d12">0.654</data>
+      <data key="d13">0.654</data>
+      <data key="d14">1.529051987767584</data>
+    </edge>
+    <edge source="SYN034" target="SYN039">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">74</data>
+      <data key="d11">control</data>
+      <data key="d12">0.65</data>
+      <data key="d13">0.65</data>
+      <data key="d14">1.5384615384615383</data>
+    </edge>
+    <edge source="SYN034" target="SYN040">
+      <data key="d2">physical;predicted</data>
+      <data key="d3">simulated binding assay;simulated prediction</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental;predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">75;76</data>
+      <data key="d11">control</data>
+      <data key="d12">0.865</data>
+      <data key="d13">0.865</data>
+      <data key="d14">1.1560693641618498</data>
+    </edge>
+    <edge source="SYN034" target="SYN042">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">77</data>
+      <data key="d11">control</data>
+      <data key="d12">0.717</data>
+      <data key="d13">0.717</data>
+      <data key="d14">1.394700139470014</data>
+    </edge>
+    <edge source="SYN034" target="SYN043">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">78</data>
+      <data key="d11">control</data>
+      <data key="d12">0.782</data>
+      <data key="d13">0.782</data>
+      <data key="d14">1.278772378516624</data>
+    </edge>
+    <edge source="SYN034" target="SYN044">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">79</data>
+      <data key="d11">control</data>
+      <data key="d12">0.951</data>
+      <data key="d13">0.951</data>
+      <data key="d14">1.0515247108307046</data>
+    </edge>
+    <edge source="SYN034" target="SYN046">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay;simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">80;81</data>
+      <data key="d11">control</data>
+      <data key="d12">0.637</data>
+      <data key="d13">0.637</data>
+      <data key="d14">1.5698587127158556</data>
+    </edge>
+    <edge source="SYN035" target="SYN056">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">82</data>
+      <data key="d11">control</data>
+      <data key="d12">0.728</data>
+      <data key="d13">0.728</data>
+      <data key="d14">1.3736263736263736</data>
+    </edge>
+    <edge source="SYN036" target="SYN037">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay;simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">83;84</data>
+      <data key="d11">control</data>
+      <data key="d12">0.769</data>
+      <data key="d13">0.769</data>
+      <data key="d14">1.3003901170351104</data>
+    </edge>
+    <edge source="SYN036" target="SYN042">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">85</data>
+      <data key="d11">control</data>
+      <data key="d12">0.694</data>
+      <data key="d13">0.694</data>
+      <data key="d14">1.4409221902017293</data>
+    </edge>
+    <edge source="SYN037" target="SYN042">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">86</data>
+      <data key="d11">control</data>
+      <data key="d12">0.486</data>
+      <data key="d13">0.486</data>
+      <data key="d14">2.05761316872428</data>
+    </edge>
+    <edge source="SYN037" target="SYN044">
+      <data key="d2">predicted;pathway</data>
+      <data key="d3">simulated prediction;simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database;predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">87;88</data>
+      <data key="d11">control</data>
+      <data key="d12">0.934</data>
+      <data key="d13">0.934</data>
+      <data key="d14">1.070663811563169</data>
+    </edge>
+    <edge source="SYN037" target="SYN045">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">89</data>
+      <data key="d11">control</data>
+      <data key="d12">0.845</data>
+      <data key="d13">0.845</data>
+      <data key="d14">1.183431952662722</data>
+    </edge>
+    <edge source="SYN038" target="SYN042">
+      <data key="d2">predicted</data>
+      <data key="d3">simulated prediction</data>
+      <data key="d4">predicted</data>
+      <data key="d5">predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">90</data>
+      <data key="d11">control</data>
+      <data key="d12">0.409</data>
+      <data key="d13">0.409</data>
+      <data key="d14">2.444987775061125</data>
+    </edge>
+    <edge source="SYN039" target="SYN043">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">91</data>
+      <data key="d11">control</data>
+      <data key="d12">0.645</data>
+      <data key="d13">0.645</data>
+      <data key="d14">1.5503875968992247</data>
+    </edge>
+    <edge source="SYN039" target="SYN051">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay;simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">92;93</data>
+      <data key="d11">control</data>
+      <data key="d12">0.85</data>
+      <data key="d13">0.85</data>
+      <data key="d14">1.1764705882352942</data>
+    </edge>
+    <edge source="SYN041" target="SYN042">
+      <data key="d2">predicted;physical</data>
+      <data key="d3">simulated prediction;simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental;predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">94;95</data>
+      <data key="d11">control</data>
+      <data key="d12">0.657</data>
+      <data key="d13">0.657</data>
+      <data key="d14">1.5220700152207</data>
+    </edge>
+    <edge source="SYN046" target="SYN047">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">96</data>
+      <data key="d11">control</data>
+      <data key="d12">0.712</data>
+      <data key="d13">0.712</data>
+      <data key="d14">1.404494382022472</data>
+    </edge>
+    <edge source="SYN046" target="SYN048">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">97</data>
+      <data key="d11">control</data>
+      <data key="d12">0.786</data>
+      <data key="d13">0.786</data>
+      <data key="d14">1.272264631043257</data>
+    </edge>
+    <edge source="SYN046" target="SYN049">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">98</data>
+      <data key="d11">control</data>
+      <data key="d12">0.928</data>
+      <data key="d13">0.928</data>
+      <data key="d14">1.0775862068965516</data>
+    </edge>
+    <edge source="SYN046" target="SYN050">
+      <data key="d2">physical</data>
+      <data key="d3">simulated affinity assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">99</data>
+      <data key="d11">control</data>
+      <data key="d12">0.642</data>
+      <data key="d13">0.642</data>
+      <data key="d14">1.557632398753894</data>
+    </edge>
+    <edge source="SYN046" target="SYN052">
+      <data key="d2">physical;predicted</data>
+      <data key="d3">simulated affinity assay;simulated prediction</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental;predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">100;101</data>
+      <data key="d11">control</data>
+      <data key="d12">0.778</data>
+      <data key="d13">0.778</data>
+      <data key="d14">1.2853470437017995</data>
+    </edge>
+    <edge source="SYN046" target="SYN053">
+      <data key="d2">pathway</data>
+      <data key="d3">simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">102</data>
+      <data key="d11">control</data>
+      <data key="d12">0.894</data>
+      <data key="d13">0.894</data>
+      <data key="d14">1.1185682326621924</data>
+    </edge>
+    <edge source="SYN046" target="SYN054">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">103</data>
+      <data key="d11">control</data>
+      <data key="d12">0.78</data>
+      <data key="d13">0.78</data>
+      <data key="d14">1.282051282051282</data>
+    </edge>
+    <edge source="SYN046" target="SYN056">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">104</data>
+      <data key="d11">control</data>
+      <data key="d12">0.917</data>
+      <data key="d13">0.917</data>
+      <data key="d14">1.0905125408942202</data>
+    </edge>
+    <edge source="SYN050" target="SYN055">
+      <data key="d2">physical</data>
+      <data key="d3">simulated binding assay</data>
+      <data key="d4">experimental</data>
+      <data key="d5">experimental</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">1</data>
+      <data key="d10">105</data>
+      <data key="d11">control</data>
+      <data key="d12">0.83</data>
+      <data key="d13">0.83</data>
+      <data key="d14">1.2048192771084338</data>
+    </edge>
+    <edge source="SYN051" target="SYN056">
+      <data key="d2">predicted;pathway</data>
+      <data key="d3">simulated prediction;simulated curated database</data>
+      <data key="d4">database</data>
+      <data key="d5">database;predicted</data>
+      <data key="d6">False</data>
+      <data key="d7">0</data>
+      <data key="d8">False</data>
+      <data key="d9">2</data>
+      <data key="d10">106;107</data>
+      <data key="d11">control</data>
+      <data key="d12">0.912</data>
+      <data key="d13">0.912</data>
+      <data key="d14">1.0964912280701753</data>
+    </edge>
+  </graph>
+</graphml>

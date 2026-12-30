@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use GeneNetwork, please cite it as below."
+type: software
+title: "GeneNetwork: gene interaction network and systems biology analysis toolkit"
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
+authors:
+  - family-names: "Göçmen"
+    given-names: "Alperen"
+    affiliation: "Uşak University, Department of Molecular Biology and Genetics"
+keywords:
+  - bioinformatics
+  - systems biology
+  - network analysis
+  - co-expression

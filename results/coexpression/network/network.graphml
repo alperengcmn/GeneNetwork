@@ -1,0 +1,2841 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d14" for="edge" attr.name="distance" attr.type="double" />
+  <key id="d13" for="edge" attr.name="n_samples" attr.type="long" />
+  <key id="d12" for="edge" attr.name="q_value" attr.type="double" />
+  <key id="d11" for="edge" attr.name="p_value" attr.type="double" />
+  <key id="d10" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d9" for="edge" attr.name="datasets" attr.type="string" />
+  <key id="d8" for="edge" attr.name="record_ids" attr.type="string" />
+  <key id="d7" for="edge" attr.name="n_records" attr.type="long" />
+  <key id="d6" for="edge" attr.name="sign_conflict" attr.type="boolean" />
+  <key id="d5" for="edge" attr.name="sign" attr.type="long" />
+  <key id="d4" for="edge" attr.name="mixed_evidence" attr.type="boolean" />
+  <key id="d3" for="edge" attr.name="evidence_classes" attr.type="string" />
+  <key id="d2" for="edge" attr.name="evidence_class" attr.type="string" />
+  <key id="d1" for="edge" attr.name="evidence_source" attr.type="string" />
+  <key id="d0" for="edge" attr.name="interaction_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="NOISE01" />
+    <node id="NOISE02" />
+    <node id="NOISE03" />
+    <node id="NOISE04" />
+    <node id="NOISE05" />
+    <node id="NOISE06" />
+    <node id="NOISE07" />
+    <node id="NOISE08" />
+    <node id="NOISE09" />
+    <node id="NOISE10" />
+    <node id="SYN001" />
+    <node id="SYN002" />
+    <node id="SYN003" />
+    <node id="SYN004" />
+    <node id="SYN005" />
+    <node id="SYN006" />
+    <node id="SYN007" />
+    <node id="SYN008" />
+    <node id="SYN009" />
+    <node id="SYN010" />
+    <node id="SYN019" />
+    <node id="SYN020" />
+    <node id="SYN021" />
+    <node id="SYN022" />
+    <node id="SYN023" />
+    <node id="SYN024" />
+    <node id="SYN025" />
+    <node id="SYN026" />
+    <node id="SYN027" />
+    <node id="SYN028" />
+    <node id="SYN034" />
+    <node id="SYN035" />
+    <node id="SYN036" />
+    <node id="SYN037" />
+    <node id="SYN038" />
+    <node id="SYN039" />
+    <node id="SYN040" />
+    <node id="SYN041" />
+    <node id="SYN042" />
+    <node id="SYN043" />
+    <node id="SYN046" />
+    <node id="SYN047" />
+    <node id="SYN048" />
+    <node id="SYN049" />
+    <node id="SYN050" />
+    <node id="SYN051" />
+    <node id="SYN052" />
+    <node id="SYN053" />
+    <node id="SYN054" />
+    <node id="SYN055" />
+    <edge source="SYN001" target="SYN003">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">148</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7566136846099344</data>
+      <data key="d11">2.046008872006687e-06</data>
+      <data key="d12">1.6934870731136428e-05</data>
+      <data key="d13">29</data>
+      <data key="d14">1.3216784474570287</data>
+    </edge>
+    <edge source="SYN001" target="SYN004">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">157</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.720711036976536</data>
+      <data key="d11">3.285655244450032e-06</data>
+      <data key="d12">2.5636482002874455e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.387518642971131</data>
+    </edge>
+    <edge source="SYN001" target="SYN005">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">146</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7329908814237099</data>
+      <data key="d11">1.8342844927837046e-06</data>
+      <data key="d12">1.5390400710000263e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3642734518847905</data>
+    </edge>
+    <edge source="SYN001" target="SYN006">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">153</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7248953643043654</data>
+      <data key="d11">2.703080250444794e-06</data>
+      <data key="d12">2.1619053969967768e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3795094426623</data>
+    </edge>
+    <edge source="SYN001" target="SYN007">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">158</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7184457172009073</data>
+      <data key="d11">3.6465873541001566e-06</data>
+      <data key="d12">2.8272591827675266e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3918936059582054</data>
+    </edge>
+    <edge source="SYN001" target="SYN008">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">161</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7090198311200747</data>
+      <data key="d11">5.567873360702457e-06</data>
+      <data key="d12">4.210274609173154e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.4103977859409786</data>
+    </edge>
+    <edge source="SYN001" target="SYN009">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">163</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7030272381461069</data>
+      <data key="d11">7.225794177095281e-06</data>
+      <data key="d12">5.430428139228048e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.422419994191142</data>
+    </edge>
+    <edge source="SYN002" target="SYN003">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">120</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7989457360875263</data>
+      <data key="d11">2.0373323814651264e-07</data>
+      <data key="d12">2.0797768060789836e-06</data>
+      <data key="d13">29</data>
+      <data key="d14">1.2516494610723448</data>
+    </edge>
+    <edge source="SYN002" target="SYN005">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">149</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7295498259527033</data>
+      <data key="d11">2.166540549225274e-06</data>
+      <data key="d12">1.7812162233563492e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3707082976740097</data>
+    </edge>
+    <edge source="SYN002" target="SYN009">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">160</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7127224953810838</data>
+      <data key="d11">4.7243882207005175e-06</data>
+      <data key="d12">3.6171097314738336e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.4030706291448154</data>
+    </edge>
+    <edge source="SYN003" target="SYN004">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">150</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7524825099296604</data>
+      <data key="d11">2.4997918258027993e-06</data>
+      <data key="d12">2.0414966577389526e-05</data>
+      <data key="d13">29</data>
+      <data key="d14">1.3289345424034862</data>
+    </edge>
+    <edge source="SYN003" target="SYN005">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">131</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7785833127783235</data>
+      <data key="d11">6.576661896980045e-07</data>
+      <data key="d12">6.149931926565309e-06</data>
+      <data key="d13">29</data>
+      <data key="d14">1.2843840647336322</data>
+    </edge>
+    <edge source="SYN003" target="SYN006">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">123</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7948821461281569</data>
+      <data key="d11">2.60084322276005e-07</data>
+      <data key="d12">2.5902706893341963e-06</data>
+      <data key="d13">29</data>
+      <data key="d14">1.2580481331364215</data>
+    </edge>
+    <edge source="SYN003" target="SYN008">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">114</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8091323533291199</data>
+      <data key="d11">1.0773668201686184e-07</data>
+      <data key="d12">1.1576968023741732e-06</data>
+      <data key="d13">29</data>
+      <data key="d14">1.2358917498300102</data>
+    </edge>
+    <edge source="SYN003" target="SYN009">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">80</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8388340546113289</data>
+      <data key="d11">1.3242412980883293e-08</data>
+      <data key="d12">2.0277444876977541e-07</data>
+      <data key="d13">29</data>
+      <data key="d14">1.192130904202914</data>
+    </edge>
+    <edge source="SYN003" target="SYN010">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">134</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7709755982809713</data>
+      <data key="d11">9.880009222414536e-07</data>
+      <data key="d12">8.999712979455889e-06</data>
+      <data key="d13">29</data>
+      <data key="d14">1.297057912377097</data>
+    </edge>
+    <edge source="SYN004" target="SYN005">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">125</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7678793292232634</data>
+      <data key="d11">2.9037328275753727e-07</data>
+      <data key="d12">2.8456581710238653e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.302287953253716</data>
+    </edge>
+    <edge source="SYN004" target="SYN006">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">51</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8398853207980004</data>
+      <data key="d11">1.8550882679055417e-09</data>
+      <data key="d12">4.41524349655622e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1906387398816185</data>
+    </edge>
+    <edge source="SYN004" target="SYN007">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">126</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7636451418419193</data>
+      <data key="d11">3.6920253635104194e-07</data>
+      <data key="d12">3.561205567165562e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3095087563681613</data>
+    </edge>
+    <edge source="SYN004" target="SYN010">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">130</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7596205768691492</data>
+      <data key="d11">4.6178917292885635e-07</data>
+      <data key="d12">4.3514748987526845e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3164466977995755</data>
+    </edge>
+    <edge source="SYN005" target="SYN006">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">116</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7806022330526128</data>
+      <data key="d11">1.3676987187157979e-07</data>
+      <data key="d12">1.4443370089886658e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2810621820660353</data>
+    </edge>
+    <edge source="SYN005" target="SYN007">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">136</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7441517133920734</data>
+      <data key="d11">1.0501313141899012e-06</data>
+      <data key="d12">9.458903381489918e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.34381199694037</data>
+    </edge>
+    <edge source="SYN005" target="SYN008">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">129</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7623815522557018</data>
+      <data key="d11">3.962588926679866e-07</data>
+      <data key="d12">3.762923593164989e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3116791677884163</data>
+    </edge>
+    <edge source="SYN005" target="SYN009">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">135</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7452642059655838</data>
+      <data key="d11">9.91805103858404e-07</data>
+      <data key="d12">8.999712979455889e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3418060226096244</data>
+    </edge>
+    <edge source="SYN005" target="SYN010">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">151</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7262338700199952</data>
+      <data key="d11">2.5375967922238025e-06</data>
+      <data key="d12">2.0586464042875217e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3769668990685704</data>
+    </edge>
+    <edge source="SYN006" target="SYN007">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">106</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.797692933643987</data>
+      <data key="d11">4.585283019935791e-08</data>
+      <data key="d12">5.299029905114475e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2536152168627626</data>
+    </edge>
+    <edge source="SYN006" target="SYN009">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">115</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7819792235554961</data>
+      <data key="d11">1.256949876927164e-07</data>
+      <data key="d12">1.3389248689006747e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2788063542829298</data>
+    </edge>
+    <edge source="SYN006" target="SYN010">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">159</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7152225552263536</data>
+      <data key="d11">4.222319332309276e-06</data>
+      <data key="d12">3.253044768603058e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.398166196930856</data>
+    </edge>
+    <edge source="SYN008" target="SYN009">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">142</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7362613935126768</data>
+      <data key="d11">1.5621764043148612e-06</data>
+      <data key="d12">1.3476521797786655e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.358213276984463</data>
+    </edge>
+    <edge source="SYN019" target="SYN020">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">156</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.747607904851076</data>
+      <data key="d11">3.1508610983029806e-06</data>
+      <data key="d12">2.4742338752699687e-05</data>
+      <data key="d13">29</data>
+      <data key="d14">1.337599553872027</data>
+    </edge>
+    <edge source="SYN019" target="SYN021">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">101</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8010371521559332</data>
+      <data key="d11">3.657929098010644e-08</data>
+      <data key="d12">4.4365971733297413e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2483815479826033</data>
+    </edge>
+    <edge source="SYN019" target="SYN022">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">66</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8257783583561673</data>
+      <data key="d11">5.956909609408433e-09</data>
+      <data key="d12">1.1056385259886863e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2109786964999256</data>
+    </edge>
+    <edge source="SYN019" target="SYN023">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">81</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8150276587209669</data>
+      <data key="d11">1.3546151314530946e-08</data>
+      <data key="d12">2.0486463407778282e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2269522258536754</data>
+    </edge>
+    <edge source="SYN019" target="SYN024">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">28</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8663275427273893</data>
+      <data key="d11">1.489768557482379e-10</data>
+      <data key="d12">6.5177374389854084e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1542978269532795</data>
+    </edge>
+    <edge source="SYN019" target="SYN025">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">42</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8557819817874086</data>
+      <data key="d11">4.3227569638801613e-10</data>
+      <data key="d12">1.2608041144650471e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1685219147888273</data>
+    </edge>
+    <edge source="SYN019" target="SYN026">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">37</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8599706989110204</data>
+      <data key="d11">2.860815383265022e-10</data>
+      <data key="d12">9.471618498647708e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1628303165053164</data>
+    </edge>
+    <edge source="SYN019" target="SYN027">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">52</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8397667871892791</data>
+      <data key="d11">1.8742258107830487e-09</data>
+      <data key="d12">4.41524349655622e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1908067992865323</data>
+    </edge>
+    <edge source="SYN019" target="SYN028">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">121</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7737950082493084</data>
+      <data key="d11">2.0584073420329237e-07</data>
+      <data key="d12">2.0839247884217616e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.292331934606912</data>
+    </edge>
+    <edge source="SYN020" target="SYN021">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">95</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8308640050512152</data>
+      <data key="d11">2.4169022831606777e-08</data>
+      <data key="d12">3.1165318914440317e-07</data>
+      <data key="d13">29</data>
+      <data key="d14">1.2035664006630775</data>
+    </edge>
+    <edge source="SYN020" target="SYN022">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">137</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7682845183185046</data>
+      <data key="d11">1.136814455206685e-06</data>
+      <data key="d12">1.016494677100868e-05</data>
+      <data key="d13">29</data>
+      <data key="d14">1.3016011336381426</data>
+    </edge>
+    <edge source="SYN020" target="SYN023">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">41</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8783453035221237</data>
+      <data key="d11">3.797041097808303e-10</data>
+      <data key="d12">1.1344817914183343e-08</data>
+      <data key="d13">29</data>
+      <data key="d14">1.138504408220829</data>
+    </edge>
+    <edge source="SYN020" target="SYN024">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">88</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8339729255876925</data>
+      <data key="d11">1.918510468825392e-08</data>
+      <data key="d12">2.670653777626256e-07</data>
+      <data key="d13">29</data>
+      <data key="d14">1.1990796934988146</data>
+    </edge>
+    <edge source="SYN020" target="SYN025">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">145</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7611961022657902</data>
+      <data key="d11">1.6308085329216222e-06</data>
+      <data key="d12">1.3777520364337842e-05</data>
+      <data key="d13">29</data>
+      <data key="d14">1.3137219134771996</data>
+    </edge>
+    <edge source="SYN020" target="SYN026">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">105</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8222464809893132</data>
+      <data key="d11">4.4777386484756825e-08</data>
+      <data key="d12">5.22402842322163e-07</data>
+      <data key="d13">29</data>
+      <data key="d14">1.216180334146054</data>
+    </edge>
+    <edge source="SYN020" target="SYN027">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">154</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7507340690161612</data>
+      <data key="d11">2.717823927653091e-06</data>
+      <data key="d12">2.1619053969967768e-05</data>
+      <data key="d13">29</data>
+      <data key="d14">1.3320295977915353</data>
+    </edge>
+    <edge source="SYN020" target="SYN028">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">141</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7650673979716061</data>
+      <data key="d11">1.3411692710382717e-06</data>
+      <data key="d12">1.1652002532070092e-05</data>
+      <data key="d13">29</data>
+      <data key="d14">1.3070743867158132</data>
+    </edge>
+    <edge source="SYN021" target="SYN022">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">78</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8163551586166549</data>
+      <data key="d11">1.2274761764195897e-08</data>
+      <data key="d12">1.903364957106326e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2249570416074034</data>
+    </edge>
+    <edge source="SYN021" target="SYN023">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">11</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8785706487514248</data>
+      <data key="d11">3.8399395987792577e-11</data>
+      <data key="d12">3.516541968015644e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1382123923911456</data>
+    </edge>
+    <edge source="SYN021" target="SYN024">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">50</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8410843628693925</data>
+      <data key="d11">1.671371734901775e-09</data>
+      <data key="d12">4.0948607505093484e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1889413763305035</data>
+    </edge>
+    <edge source="SYN021" target="SYN025">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">94</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8075286598443712</data>
+      <data key="d11">2.3302015621468567e-08</data>
+      <data key="d12">3.036698844287127e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2383461414146246</data>
+    </edge>
+    <edge source="SYN021" target="SYN026">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">21</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8715837115398066</data>
+      <data key="d11">8.466292108797105e-11</data>
+      <data key="d12">4.938670396798312e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1473367236674528</data>
+    </edge>
+    <edge source="SYN021" target="SYN027">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">22</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8703940630534021</data>
+      <data key="d11">9.642048223760642e-11</data>
+      <data key="d12">5.3254185497161265e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.148904895435444</data>
+    </edge>
+    <edge source="SYN021" target="SYN028">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">46</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8433386192534672</data>
+      <data key="d11">1.3705934430479283e-09</data>
+      <data key="d12">3.497868682778567e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1857633187547028</data>
+    </edge>
+    <edge source="SYN022" target="SYN023">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">7</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8973170963727225</data>
+      <data key="d11">3.533116947856323e-12</data>
+      <data key="d12">6.182954658748566e-10</data>
+      <data key="d13">32</data>
+      <data key="d14">1.114433241094323</data>
+    </edge>
+    <edge source="SYN022" target="SYN024">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">60</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8321322371430896</data>
+      <data key="d11">3.5693243849134594e-09</data>
+      <data key="d12">7.240292594862516e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.201732074980343</data>
+    </edge>
+    <edge source="SYN022" target="SYN025">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">26</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8682107160820501</data>
+      <data key="d11">1.2200932603762083e-10</data>
+      <data key="d12">5.714133001205305e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1517941226441797</data>
+    </edge>
+    <edge source="SYN022" target="SYN026">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">64</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8307476443229125</data>
+      <data key="d11">3.997919612375308e-09</data>
+      <data key="d12">7.652268008062113e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2037349811747393</data>
+    </edge>
+    <edge source="SYN022" target="SYN027">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">53</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8389709086580813</data>
+      <data key="d11">2.0075090989211922e-09</data>
+      <data key="d12">4.639997445619737e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1919364422295426</data>
+    </edge>
+    <edge source="SYN022" target="SYN028">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">62</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8311756326953915</data>
+      <data key="d11">3.860630980584236e-09</data>
+      <data key="d12">7.506782462247126e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2031151548044468</data>
+    </edge>
+    <edge source="SYN023" target="SYN024">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">5</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8996631953330846</data>
+      <data key="d11">2.538581443785445e-12</data>
+      <data key="d12">5.182937114395283e-10</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1115270750069612</data>
+    </edge>
+    <edge source="SYN023" target="SYN025">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">47</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8436750741615818</data>
+      <data key="d11">1.3302490668123657e-09</data>
+      <data key="d12">3.497868682778567e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1852904401540711</data>
+    </edge>
+    <edge source="SYN023" target="SYN026">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">29</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8656004726704747</data>
+      <data key="d11">1.6078785534406676e-10</data>
+      <data key="d12">6.591703739821093e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1552673913345815</data>
+    </edge>
+    <edge source="SYN023" target="SYN027">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">12</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8776973947311268</data>
+      <data key="d11">4.249856501366443e-11</data>
+      <data key="d12">3.516541968015644e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.139344842542616</data>
+    </edge>
+    <edge source="SYN023" target="SYN028">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">45</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8492472279420956</data>
+      <data key="d11">8.02648063776261e-10</data>
+      <data key="d12">2.1849863958353772e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.177513410815847</data>
+    </edge>
+    <edge source="SYN024" target="SYN025">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">56</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8376132510572565</data>
+      <data key="d11">2.2551963941829432e-09</data>
+      <data key="d12">4.933242112275188e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1938684097198498</data>
+    </edge>
+    <edge source="SYN024" target="SYN026">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">6</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8998835020074024</data>
+      <data key="d11">2.459964854731174e-12</data>
+      <data key="d12">5.182937114395283e-10</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1112549544127257</data>
+    </edge>
+    <edge source="SYN024" target="SYN027">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">38</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8588225001774336</data>
+      <data key="d11">3.2077394122143314e-10</data>
+      <data key="d12">1.0340738894638306e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1643849570701734</data>
+    </edge>
+    <edge source="SYN024" target="SYN028">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">13</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.878894379974458</data>
+      <data key="d11">3.6975042857088134e-11</data>
+      <data key="d12">3.516541968015644e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1377931441876572</data>
+    </edge>
+    <edge source="SYN025" target="SYN026">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">43</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8540041644775977</data>
+      <data key="d11">5.130515717830113e-10</data>
+      <data key="d12">1.4616004079864857e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1709544772673437</data>
+    </edge>
+    <edge source="SYN025" target="SYN027">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">68</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8236550724997899</data>
+      <data key="d11">7.036804972743821e-09</data>
+      <data key="d12">1.2676597193545854e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2141004570821181</data>
+    </edge>
+    <edge source="SYN025" target="SYN028">
+      <data key="d0">negative_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">104</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.79850573879183</data>
+      <data key="d11">4.341933885283872e-08</data>
+      <data key="d12">5.114297124493022e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.252339152268384</data>
+    </edge>
+    <edge source="SYN026" target="SYN027">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">8</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8874167683875668</data>
+      <data key="d11">1.3126936399517702e-11</data>
+      <data key="d12">2.010062136176148e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.126866243261322</data>
+    </edge>
+    <edge source="SYN026" target="SYN028">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">57</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8371581030528245</data>
+      <data key="d11">2.3443386604433986e-09</data>
+      <data key="d12">5.038271682531865e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1945174947878396</data>
+    </edge>
+    <edge source="SYN027" target="SYN028">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">70</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8184705845333219</data>
+      <data key="d11">1.0473555432089693e-08</data>
+      <data key="d12">1.752525253315954e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2217910073948266</data>
+    </edge>
+    <edge source="SYN034" target="SYN035">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">40</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8575171514966162</data>
+      <data key="d11">3.649106579791439e-10</data>
+      <data key="d12">1.1175388900611282e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1661574328335123</data>
+    </edge>
+    <edge source="SYN034" target="SYN036">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">100</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8013349168760479</data>
+      <data key="d11">3.584335909306475e-08</data>
+      <data key="d12">4.3908114889004324e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2479176670579077</data>
+    </edge>
+    <edge source="SYN034" target="SYN037">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">117</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7793686066132133</data>
+      <data key="d11">1.4744305982137077e-07</data>
+      <data key="d12">1.543741438300677e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2830899160097708</data>
+    </edge>
+    <edge source="SYN034" target="SYN038">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">1</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.9052699563910905</data>
+      <data key="d11">1.1135357803953384e-12</data>
+      <data key="d12">4.292867763329178e-10</data>
+      <data key="d13">32</data>
+      <data key="d14">1.104642866959328</data>
+    </edge>
+    <edge source="SYN034" target="SYN039">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">2</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.9074944018986032</data>
+      <data key="d11">7.916303404817332e-13</data>
+      <data key="d12">4.292867763329178e-10</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1019351721706077</data>
+    </edge>
+    <edge source="SYN034" target="SYN040">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">76</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8179358264057035</data>
+      <data key="d11">1.0904343080053355e-08</data>
+      <data key="d12">1.7576079306664947e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2225898019339123</data>
+    </edge>
+    <edge source="SYN034" target="SYN041">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">23</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8700596443469173</data>
+      <data key="d11">9.998745032120076e-11</data>
+      <data key="d12">5.3254185497161265e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1493464919300083</data>
+    </edge>
+    <edge source="SYN034" target="SYN042">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">14</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8796381590725053</data>
+      <data key="d11">3.3885661295593064e-11</data>
+      <data key="d12">3.516541968015644e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1368310818330174</data>
+    </edge>
+    <edge source="SYN034" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">3</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.9037377050058045</data>
+      <data key="d11">1.4017527390462622e-12</data>
+      <data key="d12">4.292867763329178e-10</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1065157450674001</data>
+    </edge>
+    <edge source="SYN035" target="SYN036">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">91</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8081544698474062</data>
+      <data key="d11">2.2290833098420405e-08</data>
+      <data key="d12">3.0006890709412084e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2373872041923093</data>
+    </edge>
+    <edge source="SYN035" target="SYN037">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">102</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8002444489378036</data>
+      <data key="d11">3.860660160177109e-08</data>
+      <data key="d12">4.636577153153881e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2496181652085685</data>
+    </edge>
+    <edge source="SYN035" target="SYN038">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">31</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8646920851122571</data>
+      <data key="d11">1.7675921948435958e-10</data>
+      <data key="d12">6.984840124785176e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1564810378369275</data>
+    </edge>
+    <edge source="SYN035" target="SYN039">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">15</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8764960899418873</data>
+      <data key="d11">4.880099057654363e-11</data>
+      <data key="d12">3.516541968015644e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1409064016090489</data>
+    </edge>
+    <edge source="SYN035" target="SYN040">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">111</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7918675204478216</data>
+      <data key="d11">6.730482272623558e-08</data>
+      <data key="d12">7.427784490057529e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.262837500184973</data>
+    </edge>
+    <edge source="SYN035" target="SYN041">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">55</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8380043907373441</data>
+      <data key="d11">2.1810968299552412e-09</data>
+      <data key="d12">4.85789748490031e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1933111700287382</data>
+    </edge>
+    <edge source="SYN035" target="SYN042">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">49</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8419045758397855</data>
+      <data key="d11">1.5555235834409411e-09</data>
+      <data key="d12">3.888808958602353e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1877830679355994</data>
+    </edge>
+    <edge source="SYN035" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">27</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8679132940658348</data>
+      <data key="d11">1.2594415594493324e-10</data>
+      <data key="d12">5.714133001205305e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.152188826737969</data>
+    </edge>
+    <edge source="SYN036" target="SYN037">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">86</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8107322394995258</data>
+      <data key="d11">1.8536212036378053e-08</data>
+      <data key="d12">2.6403325284375716e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2334528606106887</data>
+    </edge>
+    <edge source="SYN036" target="SYN038">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">97</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8032023023476446</data>
+      <data key="d11">3.1529400399467606e-08</data>
+      <data key="d12">3.9411750499334506e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.245016351518346</data>
+    </edge>
+    <edge source="SYN036" target="SYN039">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">119</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7757147581420456</data>
+      <data key="d11">1.8368851410912977e-07</data>
+      <data key="d12">1.8909111746528064e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2891336531937996</data>
+    </edge>
+    <edge source="SYN036" target="SYN040">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">58</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8332733875172816</data>
+      <data key="d11">3.2483435521902298e-09</data>
+      <data key="d12">6.86072560591902e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2000863281851306</data>
+    </edge>
+    <edge source="SYN036" target="SYN041">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">71</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.818501849088748</data>
+      <data key="d11">1.0448860417620871e-08</data>
+      <data key="d12">1.752525253315954e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2217443382850228</data>
+    </edge>
+    <edge source="SYN036" target="SYN042">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">98</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8032115587694396</data>
+      <data key="d11">3.150925849534205e-08</data>
+      <data key="d12">3.9411750499334506e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2450020036216238</data>
+    </edge>
+    <edge source="SYN036" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">72</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8188817696532031</data>
+      <data key="d11">1.015301964650284e-08</data>
+      <data key="d12">1.752525253315954e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2211775094510902</data>
+    </edge>
+    <edge source="SYN037" target="SYN038">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">92</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8078007248490211</data>
+      <data key="d11">2.2857346921712436e-08</data>
+      <data key="d12">3.029627454189704e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.237929069928603</data>
+    </edge>
+    <edge source="SYN037" target="SYN039">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">24</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8695415126789714</data>
+      <data key="d11">1.0575548391289932e-10</data>
+      <data key="d12">5.397936158054236e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1500313503366837</data>
+    </edge>
+    <edge source="SYN037" target="SYN040">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">143</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7356235998445573</data>
+      <data key="d11">1.6121625524417161e-06</data>
+      <data key="d12">1.3714577269035434e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.359390862679375</data>
+    </edge>
+    <edge source="SYN037" target="SYN041">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">139</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7397063566282092</data>
+      <data key="d11">1.315744595981473e-06</data>
+      <data key="d12">1.1595590863865498e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3518878012057147</data>
+    </edge>
+    <edge source="SYN037" target="SYN042">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">93</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8077126504488451</data>
+      <data key="d11">2.3000436999154487e-08</data>
+      <data key="d12">3.029627454189704e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.238064055879651</data>
+    </edge>
+    <edge source="SYN037" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">103</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7993756182570103</data>
+      <data key="d11">4.0946683076382166e-08</data>
+      <data key="d12">4.869872501802734e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2509763584989482</data>
+    </edge>
+    <edge source="SYN038" target="SYN039">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">39</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8579505902999928</data>
+      <data key="d11">3.4966922030507484e-10</data>
+      <data key="d12">1.0983199868556837e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.165568287155485</data>
+    </edge>
+    <edge source="SYN038" target="SYN040">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">61</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8320100504868615</data>
+      <data key="d11">3.605370190094804e-09</data>
+      <data key="d12">7.240292594862516e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2019085579733526</data>
+    </edge>
+    <edge source="SYN038" target="SYN041">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">10</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8832216290263956</data>
+      <data key="d11">2.2074879365371325e-11</data>
+      <data key="d12">2.7041727222579875e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1322186494711788</data>
+    </edge>
+    <edge source="SYN038" target="SYN042">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">48</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8433828018599538</data>
+      <data key="d11">1.3652319194553786e-09</data>
+      <data key="d12">3.497868682778567e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1857011997335616</data>
+    </edge>
+    <edge source="SYN038" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">32</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8639144997583511</data>
+      <data key="d11">1.9158181795590688e-10</data>
+      <data key="d12">7.33399146862456e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1575219541745323</data>
+    </edge>
+    <edge source="SYN039" target="SYN040">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">54</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.838575498026437</data>
+      <data key="d11">2.076925529642364e-09</data>
+      <data key="d12">4.711544025577584e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1924984719366005</data>
+    </edge>
+    <edge source="SYN039" target="SYN041">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">90</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8090983456088333</data>
+      <data key="d11">2.0841753987049442e-08</data>
+      <data key="d12">2.8367942926817296e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2359436963716892</data>
+    </edge>
+    <edge source="SYN039" target="SYN042">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">4</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.905844654306589</data>
+      <data key="d11">1.020404310916523e-12</data>
+      <data key="d12">4.292867763329178e-10</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1039420448592099</data>
+    </edge>
+    <edge source="SYN039" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">16</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8766921556963638</data>
+      <data key="d11">4.7716619594056886e-11</data>
+      <data key="d12">3.516541968015644e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1406512462811895</data>
+    </edge>
+    <edge source="SYN040" target="SYN041">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">79</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8163597861857711</data>
+      <data key="d11">1.2270528461093968e-08</data>
+      <data key="d12">1.903364957106326e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2249500978878933</data>
+    </edge>
+    <edge source="SYN040" target="SYN042">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">83</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8140316213899337</data>
+      <data key="d11">1.457837318265022e-08</data>
+      <data key="d12">2.151627367318858e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2284535068705698</data>
+    </edge>
+    <edge source="SYN040" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">84</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8126959581611154</data>
+      <data key="d11">1.607613968880676e-08</data>
+      <data key="d12">2.344437037950986e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2304724663116289</data>
+    </edge>
+    <edge source="SYN041" target="SYN042">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">67</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8247344579003345</data>
+      <data key="d11">6.467165065363293e-09</data>
+      <data key="d12">1.1824294335925423e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2125114822361958</data>
+    </edge>
+    <edge source="SYN041" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">69</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8217371230596298</data>
+      <data key="d11">8.164218942873056e-09</data>
+      <data key="d12">1.4494446673941294e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2169341897036754</data>
+    </edge>
+    <edge source="SYN042" target="SYN043">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">30</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8655624038212153</data>
+      <data key="d11">1.6142947934255738e-10</data>
+      <data key="d12">6.591703739821093e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.155318201882707</data>
+    </edge>
+    <edge source="SYN046" target="SYN047">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">59</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8330119455201782</data>
+      <data key="d11">3.319439698785636e-09</data>
+      <data key="d12">6.892057001715939e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.200462977005144</data>
+    </edge>
+    <edge source="SYN046" target="SYN048">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">9</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.885590614403535</data>
+      <data key="d11">1.6500710684512337e-11</data>
+      <data key="d12">2.245930065391957e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.129189925610856</data>
+    </edge>
+    <edge source="SYN046" target="SYN049">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">65</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.827024574415173</data>
+      <data key="d11">5.396372626946541e-09</data>
+      <data key="d12">1.0170086873860789e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.209153912635723</data>
+    </edge>
+    <edge source="SYN046" target="SYN050">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">20</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8730418711787129</data>
+      <data key="d11">7.206157940585628e-11</data>
+      <data key="d12">4.413771738608697e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1454204351618076</data>
+    </edge>
+    <edge source="SYN046" target="SYN051">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">128</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7625638444236902</data>
+      <data key="d11">3.9224694991908965e-07</data>
+      <data key="d12">3.7539258878975375e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3113656086799563</data>
+    </edge>
+    <edge source="SYN046" target="SYN052">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">73</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.818150179232165</data>
+      <data key="d11">1.0729746448873188e-08</data>
+      <data key="d12">1.752525253315954e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.222269487172271</data>
+    </edge>
+    <edge source="SYN046" target="SYN053">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">82</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8147410542125816</data>
+      <data key="d11">1.3836059578066907e-08</data>
+      <data key="d12">2.066972315016093e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.227383835427889</data>
+    </edge>
+    <edge source="SYN046" target="SYN054">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">162</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.709135987152201</data>
+      <data key="d11">5.539463820437483e-06</data>
+      <data key="d12">4.210274609173154e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.4101667636638657</data>
+    </edge>
+    <edge source="SYN046" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">17</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8773688427926836</data>
+      <data key="d11">4.414291572516037e-11</data>
+      <data key="d12">3.516541968015644e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1397714977169453</data>
+    </edge>
+    <edge source="SYN047" target="SYN048">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">35</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8610963273583221</data>
+      <data key="d11">2.554646256553526e-10</data>
+      <data key="d12">8.94126189793734e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1613102602211853</data>
+    </edge>
+    <edge source="SYN047" target="SYN049">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">112</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7863817702650331</data>
+      <data key="d11">9.556273625437363e-08</data>
+      <data key="d12">1.0359677160319265e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2716469758231699</data>
+    </edge>
+    <edge source="SYN047" target="SYN050">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">44</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8515443525771001</data>
+      <data key="d11">6.478979099640821e-10</data>
+      <data key="d12">1.803806681150001e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1743369525892762</data>
+    </edge>
+    <edge source="SYN047" target="SYN051">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">124</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7692517764315652</data>
+      <data key="d11">2.6833634150343403e-07</data>
+      <data key="d12">2.650903373723441e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.29996449880017</data>
+    </edge>
+    <edge source="SYN047" target="SYN052">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">36</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8606762375541666</data>
+      <data key="d11">2.6651830382203853e-10</data>
+      <data key="d12">9.06902561616659e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.161877087302605</data>
+    </edge>
+    <edge source="SYN047" target="SYN053">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">108</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7952956733667269</data>
+      <data key="d11">5.377752443164129e-08</data>
+      <data key="d12">6.099765502663017e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.257393990044857</data>
+    </edge>
+    <edge source="SYN047" target="SYN054">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">85</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8111515390305155</data>
+      <data key="d11">1.7983604322285115e-08</data>
+      <data key="d12">2.5917547405646196e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2328152655608535</data>
+    </edge>
+    <edge source="SYN047" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">25</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8686477556536772</data>
+      <data key="d11">1.1643312115367102e-10</data>
+      <data key="d12">5.70522293652988e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.151214624675427</data>
+    </edge>
+    <edge source="SYN048" target="SYN049">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">109</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7944979538242061</data>
+      <data key="d11">5.6681127140505085e-08</data>
+      <data key="d12">6.37012667404759e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2586564826084676</data>
+    </edge>
+    <edge source="SYN048" target="SYN050">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">33</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8634488756295903</data>
+      <data key="d11">2.0099883660873212e-10</data>
+      <data key="d12">7.461320449869602e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1581461603859782</data>
+    </edge>
+    <edge source="SYN048" target="SYN051">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">138</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7410428926372101</data>
+      <data key="d11">1.230083742734015e-06</data>
+      <data key="d12">1.09192216293418e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.349449552698924</data>
+    </edge>
+    <edge source="SYN048" target="SYN052">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">18</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.874122313137531</data>
+      <data key="d11">6.386884447457442e-11</data>
+      <data key="d12">4.117859709544929e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1440046604126257</data>
+    </edge>
+    <edge source="SYN048" target="SYN053">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">133</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7518854812715391</data>
+      <data key="d11">7.015717955787759e-07</data>
+      <data key="d12">6.461845485593989e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3299897722574268</data>
+    </edge>
+    <edge source="SYN048" target="SYN054">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">89</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8095282168808872</data>
+      <data key="d11">2.0210923289154258e-08</data>
+      <data key="d12">2.7818405650802206e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.235287392270279</data>
+    </edge>
+    <edge source="SYN048" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">34</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8628741989983015</data>
+      <data key="d11">2.132105537629652e-10</data>
+      <data key="d12">7.681850834106833e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1589174889698706</data>
+    </edge>
+    <edge source="SYN049" target="SYN050">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">118</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7786003259670919</data>
+      <data key="d11">1.5446991903129964e-07</data>
+      <data key="d12">1.6036072102825597e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2843559996689053</data>
+    </edge>
+    <edge source="SYN049" target="SYN051">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">140</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7395530640232004</data>
+      <data key="d11">1.3259089465440289e-06</data>
+      <data key="d12">1.1601703282260253e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3521680169370904</data>
+    </edge>
+    <edge source="SYN049" target="SYN052">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">144</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7356387617535385</data>
+      <data key="d11">1.6109575620626829e-06</data>
+      <data key="d12">1.3714577269035434e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.359362844905433</data>
+    </edge>
+    <edge source="SYN049" target="SYN053">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">147</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7327942468727568</data>
+      <data key="d11">1.8519428351540514e-06</data>
+      <data key="d12">1.5432856959617093e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3646395345863584</data>
+    </edge>
+    <edge source="SYN049" target="SYN054">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">155</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.723374440371181</data>
+      <data key="d11">2.902978922673983e-06</data>
+      <data key="d12">2.294289793726212e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3824099168984678</data>
+    </edge>
+    <edge source="SYN049" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">96</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8068459958124071</data>
+      <data key="d11">2.4452985535046618e-08</data>
+      <data key="d12">3.120302841711678e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2393938932461424</data>
+    </edge>
+    <edge source="SYN050" target="SYN051">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">99</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8025868553325783</data>
+      <data key="d11">3.289543741510944e-08</data>
+      <data key="d12">4.0703950336877847e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.245971066378376</data>
+    </edge>
+    <edge source="SYN050" target="SYN052">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">87</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8105086811453996</data>
+      <data key="d11">1.883718221796041e-08</data>
+      <data key="d12">2.6523618640231613e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.233793077437263</data>
+    </edge>
+    <edge source="SYN050" target="SYN053">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">63</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8312189181305887</data>
+      <data key="d11">3.846990539939368e-09</data>
+      <data key="d12">7.506782462247126e-08</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2030525030024581</data>
+    </edge>
+    <edge source="SYN050" target="SYN054">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">107</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7961832930083537</data>
+      <data key="d11">5.070747398318379e-08</data>
+      <data key="d12">5.805294918635528e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2559921927293038</data>
+    </edge>
+    <edge source="SYN050" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">19</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8743907909912049</data>
+      <data key="d11">6.197124194483713e-11</data>
+      <data key="d12">4.117859709544929e-09</data>
+      <data key="d13">32</data>
+      <data key="d14">1.1436533988039892</data>
+    </edge>
+    <edge source="SYN051" target="SYN052">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">127</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7636933805542394</data>
+      <data key="d11">3.6820391450956034e-07</data>
+      <data key="d12">3.561205567165562e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3094260412133787</data>
+    </edge>
+    <edge source="SYN051" target="SYN053">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">132</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7522354196720802</data>
+      <data key="d11">6.886474949841581e-07</data>
+      <data key="d12">6.390857434512074e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.329371063696957</data>
+    </edge>
+    <edge source="SYN051" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">113</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7864909960897517</data>
+      <data key="d11">9.490747311850575e-08</data>
+      <data key="d12">1.0359677160319265e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2714703727973553</data>
+    </edge>
+    <edge source="SYN052" target="SYN053">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">74</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8187630323836672</data>
+      <data key="d11">1.0244641176920819e-08</data>
+      <data key="d12">1.752525253315954e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.221354604993214</data>
+    </edge>
+    <edge source="SYN052" target="SYN054">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">110</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7938164260758033</data>
+      <data key="d11">5.927494885690223e-08</data>
+      <data key="d12">6.601073849973202e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2597370968291197</data>
+    </edge>
+    <edge source="SYN052" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">77</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8169472188137983</data>
+      <data key="d11">1.1743913535758659e-08</data>
+      <data key="d12">1.8683498806888774e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2240692874283765</data>
+    </edge>
+    <edge source="SYN053" target="SYN054">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">122</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7734718081537637</data>
+      <data key="d11">2.0980192163940367e-07</data>
+      <data key="d12">2.1066176558054877e-06</data>
+      <data key="d13">32</data>
+      <data key="d14">1.292871943693652</data>
+    </edge>
+    <edge source="SYN053" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">75</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.8182748207355817</data>
+      <data key="d11">1.0629408011057952e-08</data>
+      <data key="d12">1.752525253315954e-07</data>
+      <data key="d13">32</data>
+      <data key="d14">1.2220833082717344</data>
+    </edge>
+    <edge source="SYN054" target="SYN055">
+      <data key="d0">positive_coexpression</data>
+      <data key="d1">pearson correlation, 32 samples</data>
+      <data key="d2">correlation</data>
+      <data key="d3">correlation</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">152</data>
+      <data key="d9">expression</data>
+      <data key="d10">0.7260302993650801</data>
+      <data key="d11">2.5621558211158817e-06</data>
+      <data key="d12">2.064895316359839e-05</data>
+      <data key="d13">32</data>
+      <data key="d14">1.3773529849573893</data>
+    </edge>
+  </graph>
+</graphml>

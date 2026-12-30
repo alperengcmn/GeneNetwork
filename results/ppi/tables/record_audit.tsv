@@ -1,0 +1,115 @@
+record_id	dataset	line	source_gene	target_gene	interaction_type	confidence_score	evidence_source	evidence_class	direction	weight	disposition
+1	control	2	SYN001	SYN002	pathway	0.652	simulated curated database	database	undirected	NA	used
+2	control	3	SYN001	SYN003	physical	0.93	simulated binding assay	experimental	undirected	NA	used
+3	control	4	SYN001	SYN004	predicted	0.578	simulated prediction	predicted	undirected	NA	used
+4	control	5	SYN001	SYN005	physical	0.882	simulated affinity assay	experimental	undirected	NA	used
+5	control	6	SYN001	SYN006	pathway	0.656	simulated curated database	database	undirected	NA	used
+6	control	7	SYN001	SYN006	predicted	0.368	simulated prediction	predicted	undirected	NA	filtered_low_confidence
+7	control	8	SYN001	SYN007	physical	0.625	simulated binding assay	experimental	undirected	NA	used
+8	control	9	SYN001	SYN007	physical	0.718	simulated affinity assay	experimental	undirected	NA	used
+9	control	10	SYN001	SYN008	physical	0.649	simulated affinity assay	experimental	undirected	NA	used
+10	control	11	SYN001	SYN009	predicted	0.419	simulated prediction	predicted	undirected	NA	used
+11	control	12	SYN001	SYN011	physical	0.749	simulated binding assay	experimental	undirected	NA	used
+12	control	13	SYN001	SYN015	physical	0.736	simulated binding assay	experimental	undirected	NA	used
+13	control	14	SYN001	SYN016	physical	0.817	simulated binding assay	experimental	undirected	NA	used
+14	control	15	SYN001	SYN017	pathway	0.867	simulated curated database	database	undirected	NA	used
+15	control	16	SYN001	SYN018	pathway	0.632	simulated curated database	database	undirected	NA	used
+16	control	17	SYN001	SYN019	physical	0.915	simulated binding assay	experimental	undirected	NA	used
+17	control	18	SYN001	SYN046	pathway	0.894	simulated curated database	database	undirected	NA	used
+18	control	19	SYN002	SYN015	pathway	0.769	simulated curated database	database	undirected	NA	used
+19	control	20	SYN003	SYN008	pathway	0.954	simulated curated database	database	undirected	NA	used
+20	control	21	SYN003	SYN015	predicted	0.608	simulated prediction	predicted	undirected	NA	used
+21	control	22	SYN004	SYN012	predicted	0.904	simulated prediction	predicted	undirected	NA	used_secondary
+22	control	23	SYN004	SYN012	physical	0.959	simulated binding assay	experimental	undirected	NA	used
+23	control	24	SYN004	SYN014	pathway	0.76	simulated curated database	database	undirected	NA	used
+24	control	25	SYN004	SYN015	predicted	0.486	simulated prediction	predicted	undirected	NA	used
+25	control	26	SYN004	SYN018	physical	0.768	simulated affinity assay	experimental	undirected	NA	used
+26	control	27	SYN004	SYN022	physical	0.725	simulated binding assay	experimental	undirected	NA	used
+27	control	28	SYN006	SYN015	predicted	0.519	simulated prediction	predicted	undirected	NA	used
+28	control	29	SYN007	SYN050	pathway	0.691	simulated curated database	database	undirected	NA	used
+29	control	30	SYN008	SYN011	physical	0.704	simulated binding assay	experimental	undirected	NA	used
+30	control	31	SYN009	SYN011	predicted	0.606	simulated prediction	predicted	undirected	NA	used
+31	control	32	SYN009	SYN014	pathway	0.863	simulated curated database	database	undirected	NA	used
+32	control	33	SYN009	SYN018	predicted	0.931	simulated prediction	predicted	undirected	NA	used
+33	control	34	SYN010	SYN011	physical	0.766	simulated affinity assay	experimental	undirected	NA	used
+34	control	35	SYN010	SYN014	physical	0.96	simulated binding assay	experimental	undirected	NA	used
+35	control	36	SYN011	SYN051	physical	0.704	simulated binding assay	experimental	undirected	NA	used
+36	control	37	SYN013	SYN017	physical	0.73	simulated affinity assay	experimental	undirected	NA	used
+37	control	38	SYN016	SYN018	predicted	0.883	simulated prediction	predicted	undirected	NA	used
+38	control	39	SYN017	SYN018	predicted	0.567	simulated prediction	predicted	undirected	NA	used
+39	control	40	SYN018	SYN021	physical	0.647	simulated affinity assay	experimental	undirected	NA	used
+40	control	41	SYN018	SYN021	pathway	0.932	simulated curated database	database	undirected	NA	used_secondary
+41	control	42	SYN019	SYN021	physical	0.904	simulated binding assay	experimental	undirected	NA	used
+42	control	43	SYN019	SYN022	pathway	0.843	simulated curated database	database	undirected	NA	used
+43	control	44	SYN019	SYN023	physical	0.81	simulated affinity assay	experimental	undirected	NA	used
+44	control	45	SYN019	SYN024	physical	0.729	simulated binding assay	experimental	undirected	NA	used
+45	control	46	SYN019	SYN024	predicted	0.49	simulated prediction	predicted	undirected	NA	used_secondary
+46	control	47	SYN019	SYN025	physical	0.875	simulated affinity assay	experimental	undirected	NA	used
+47	control	48	SYN019	SYN026	predicted	0.684	simulated prediction	predicted	undirected	NA	used_secondary
+48	control	49	SYN019	SYN026	pathway	0.83	simulated curated database	database	undirected	NA	used
+49	control	50	SYN019	SYN027	physical	0.966	simulated binding assay	experimental	undirected	NA	used
+50	control	51	SYN019	SYN027	physical	0.617	simulated affinity assay	experimental	undirected	NA	used
+51	control	52	SYN019	SYN028	physical	0.985	simulated affinity assay	experimental	undirected	NA	used
+52	control	53	SYN019	SYN029	pathway	0.734	simulated curated database	database	undirected	NA	used
+53	control	54	SYN019	SYN030	predicted	0.513	simulated prediction	predicted	undirected	NA	used
+54	control	55	SYN019	SYN032	pathway	0.614	simulated curated database	database	undirected	NA	used
+55	control	56	SYN019	SYN034	physical	0.787	simulated binding assay	experimental	undirected	NA	used
+56	control	57	SYN020	SYN027	predicted	0.477	simulated prediction	predicted	undirected	NA	used
+57	control	58	SYN020	SYN031	predicted	0.545	simulated prediction	predicted	undirected	NA	used
+58	control	59	SYN021	SYN027	predicted	0.902	simulated prediction	predicted	undirected	NA	used
+59	control	60	SYN022	SYN026	pathway	0.983	simulated curated database	database	undirected	NA	used
+60	control	61	SYN023	SYN026	pathway	0.791	simulated curated database	database	undirected	NA	used
+61	control	62	SYN025	SYN028	pathway	0.671	simulated curated database	database	undirected	NA	used
+62	control	63	SYN025	SYN043	physical	0.896	simulated affinity assay	experimental	undirected	NA	used
+63	control	64	SYN026	SYN029	predicted	0.754	simulated prediction	predicted	undirected	NA	used
+64	control	65	SYN028	SYN033	physical	0.611	simulated affinity assay	experimental	undirected	NA	used
+65	control	66	SYN030	SYN031	predicted	0.675	simulated prediction	predicted	undirected	NA	used
+66	control	67	SYN030	SYN032	physical	0.909	simulated affinity assay	experimental	undirected	NA	used
+67	control	68	SYN030	SYN033	predicted	0.437	simulated prediction	predicted	undirected	NA	used
+68	control	69	SYN031	SYN032	pathway	0.742	simulated curated database	database	undirected	NA	used
+69	control	70	SYN031	SYN041	physical	0.659	simulated affinity assay	experimental	undirected	NA	used
+70	control	71	SYN034	SYN035	physical	0.884	simulated affinity assay	experimental	undirected	NA	used
+71	control	72	SYN034	SYN036	physical	0.938	simulated binding assay	experimental	undirected	NA	used
+72	control	73	SYN034	SYN036	pathway	0.709	simulated curated database	database	undirected	NA	used_secondary
+73	control	74	SYN034	SYN038	physical	0.654	simulated affinity assay	experimental	undirected	NA	used
+74	control	75	SYN034	SYN039	pathway	0.65	simulated curated database	database	undirected	NA	used
+75	control	76	SYN034	SYN040	physical	0.865	simulated binding assay	experimental	undirected	NA	used
+76	control	77	SYN034	SYN040	predicted	0.615	simulated prediction	predicted	undirected	NA	used_secondary
+77	control	78	SYN034	SYN042	physical	0.717	simulated binding assay	experimental	undirected	NA	used
+78	control	79	SYN034	SYN043	physical	0.782	simulated binding assay	experimental	undirected	NA	used
+79	control	80	SYN034	SYN044	physical	0.951	simulated affinity assay	experimental	undirected	NA	used
+80	control	81	SYN034	SYN046	physical	0.603	simulated binding assay	experimental	undirected	NA	used
+81	control	82	SYN034	SYN046	physical	0.637	simulated affinity assay	experimental	undirected	NA	used
+82	control	83	SYN035	SYN056	pathway	0.728	simulated curated database	database	undirected	NA	used
+83	control	84	SYN036	SYN037	physical	0.765	simulated affinity assay	experimental	undirected	NA	used
+84	control	85	SYN036	SYN037	physical	0.769	simulated binding assay	experimental	undirected	NA	used
+85	control	86	SYN036	SYN042	physical	0.694	simulated affinity assay	experimental	undirected	NA	used
+86	control	87	SYN037	SYN042	predicted	0.486	simulated prediction	predicted	undirected	NA	used
+87	control	88	SYN037	SYN044	predicted	0.621	simulated prediction	predicted	undirected	NA	used_secondary
+88	control	89	SYN037	SYN044	pathway	0.934	simulated curated database	database	undirected	NA	used
+89	control	90	SYN037	SYN045	pathway	0.845	simulated curated database	database	undirected	NA	used
+90	control	91	SYN038	SYN042	predicted	0.409	simulated prediction	predicted	undirected	NA	used
+91	control	92	SYN039	SYN043	physical	0.645	simulated affinity assay	experimental	undirected	NA	used
+92	control	93	SYN039	SYN051	physical	0.667	simulated affinity assay	experimental	undirected	NA	used
+93	control	94	SYN039	SYN051	physical	0.85	simulated binding assay	experimental	undirected	NA	used
+94	control	95	SYN041	SYN042	predicted	0.7	simulated prediction	predicted	undirected	NA	used_secondary
+95	control	96	SYN041	SYN042	physical	0.657	simulated binding assay	experimental	undirected	NA	used
+96	control	97	SYN046	SYN047	pathway	0.712	simulated curated database	database	undirected	NA	used
+97	control	98	SYN046	SYN048	physical	0.786	simulated binding assay	experimental	undirected	NA	used
+98	control	99	SYN046	SYN049	pathway	0.928	simulated curated database	database	undirected	NA	used
+99	control	100	SYN046	SYN050	physical	0.642	simulated affinity assay	experimental	undirected	NA	used
+100	control	101	SYN046	SYN052	physical	0.778	simulated affinity assay	experimental	undirected	NA	used
+101	control	102	SYN046	SYN052	predicted	0.739	simulated prediction	predicted	undirected	NA	used_secondary
+102	control	103	SYN046	SYN053	pathway	0.894	simulated curated database	database	undirected	NA	used
+103	control	104	SYN046	SYN054	physical	0.78	simulated binding assay	experimental	undirected	NA	used
+104	control	105	SYN046	SYN056	physical	0.917	simulated binding assay	experimental	undirected	NA	used
+105	control	106	SYN050	SYN055	physical	0.83	simulated binding assay	experimental	undirected	NA	used
+106	control	107	SYN051	SYN056	predicted	0.42	simulated prediction	predicted	undirected	NA	used_secondary
+107	control	108	SYN051	SYN056	pathway	0.912	simulated curated database	database	undirected	NA	used
+108	control	109	SYN001	SYN001	physical	0.91	simulated binding assay	experimental	undirected	NA	used
+109	control	110	SYN002	SYN040	coexpression	0.88	simulated correlation	correlation	undirected	NA	used
+110	control	111	SYN001	SYN002	coexpression	0.88	simulated correlation	correlation	undirected	NA	used_secondary
+111	control	112	SYN003	SYN004	physical	NA	simulated binding assay	experimental	undirected	NA	invalid_confidence
+112	control	113	SYN005	NA	physical	0.8	simulated binding assay	experimental	undirected	NA	missing_identifier
+113	control	114	SYN006	SYN007	physical	NA	simulated binding assay	experimental	undirected	NA	invalid_confidence
+NA	NA	115	NA	NA	NA	NA	NA	NA	NA	NA	not usable: Expected 7 fields, found 3.

@@ -1,0 +1,105 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "genenetwork"
+dynamic = ["version"]
+description = "Gene interaction network and systems biology analysis toolkit"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Alperen Göçmen" }]
+keywords = ["bioinformatics", "systems biology", "network analysis", "co-expression", "gene network"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Typing :: Typed",
+]
+dependencies = [
+    "networkx>=3.4",
+    "numpy>=2.0",
+    "pandas>=2.2.2",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "seaborn>=0.13.2",
+    "jinja2>=3.1",
+    "typer>=0.15.4",
+    "PyYAML>=6.0.1",
+]
+
+[project.optional-dependencies]
+leiden = ["igraph>=0.11.5"]
+interactive = ["plotly>=5.22"]
+all = ["genenetwork[leiden,interactive]"]
+dev = [
+    "genenetwork[all]",
+    "build>=1.2",
+    "mypy>=1.11",
+    "pandas-stubs>=2.2",
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.6",
+    "types-networkx>=3.4",
+    "types-PyYAML>=6.0",
+]
+
+[project.scripts]
+genenetwork = "genenetwork.cli:main"
+
+[tool.hatch.version]
+path = "genenetwork/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["genenetwork"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["results", "docs/images", ".github"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM", "C4", "PT", "RUF", "D", "N", "PTH", "RET", "ARG"]
+ignore = ["D105", "D107", "D203", "D213", "D413", "D416", "D417", "RUF001", "RUF002"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D", "ARG"]
+"genenetwork/cli.py" = ["B008"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+disallow_any_generics = false
+warn_unused_ignores = true
+files = ["genenetwork"]
+
+[[tool.mypy.overrides]]
+module = ["scipy.*", "seaborn.*", "igraph.*", "plotly.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+filterwarnings = ["error::RuntimeWarning"]
+
+[tool.coverage.run]
+source = ["genenetwork"]
+branch = true
+omit = ["genenetwork/__main__.py"]
+
+[tool.coverage.report]
+show_missing = true
+exclude_also = ["if TYPE_CHECKING:"]

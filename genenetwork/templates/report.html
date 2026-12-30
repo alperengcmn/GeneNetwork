@@ -1,0 +1,177 @@
+{% macro pairs(rows) %}
+<table class="pairs"><tbody>
+{% for key, value in rows %}<tr><th scope="row">{{ key }}</th><td>{{ value }}</td></tr>
+{% endfor %}</tbody></table>
+{% endmacro %}
+{% macro grid(table, file) %}
+{% if table.rows %}
+<div class="scroll"><table><thead><tr>
+{% for name in table.columns %}<th scope="col"{% if table.numeric[loop.index0] %} class="num"{% endif %}>{{ name }}</th>{% endfor %}
+</tr></thead><tbody>
+{% for row in table.rows %}<tr>{% for cell in row %}<td{% if table.numeric[loop.index0] %} class="num"{% endif %}>{{ cell }}</td>{% endfor %}</tr>
+{% endfor %}</tbody></table></div>
+{% if table.total > table.rows | length %}<p class="note">Showing {{ table.rows | length }} of {{ table.total }} rows. Full table: <code>tables/{{ file }}.tsv</code></p>{% endif %}
+{% else %}<p>No rows.</p>{% endif %}
+{% endmacro %}
+{% macro notes(items) %}
+{% if items %}<ul class="note">{% for item in items %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+{% endmacro %}
+{% macro figure(name) %}
+{% for item in figures if item.id == name and item.image %}
+<figure><img src="{{ item.image }}" alt="{{ item.title }}"><figcaption>{{ item.title }}. {{ item.caption }}</figcaption></figure>
+{% endfor %}
+{% endmacro %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ doc.analysis.title }}</title>
+<style>
+:root{color-scheme:light;--ink:#191919;--muted:#5d6570;--line:#dfe3e8;--soft:#f5f7f9;--accent:#1b64be}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+header{padding:32px 40px 24px;border-bottom:1px solid var(--line)}
+h1{margin:0 0 6px;font-size:28px;line-height:1.2}
+h2{margin:0 0 14px;font-size:21px}
+h3{margin:26px 0 10px;font-size:16px}
+.meta{color:var(--muted);margin:0}
+.layout{display:grid;grid-template-columns:210px minmax(0,1fr);max-width:1280px}
+nav{position:sticky;top:0;align-self:start;padding:28px 12px 28px 40px;max-height:100vh;overflow:auto}
+nav a{display:block;padding:4px 0;color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover,nav a:focus{color:var(--accent)}
+main{padding:28px 40px 60px;min-width:0}
+section{padding-bottom:34px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+section:last-child{border:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:0 0 22px}
+.tile{background:var(--soft);border-radius:8px;padding:12px 14px}
+.tile span{display:block;color:var(--muted);font-size:13px}
+.tile strong{font-size:23px;font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:13.5px;width:100%}
+th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--soft);font-weight:600;white-space:nowrap}
+td{overflow-wrap:break-word;min-width:60px}td code{overflow-wrap:anywhere}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pairs{max-width:680px}.pairs th{width:46%;font-weight:500;color:var(--muted)}
+.columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:0 32px}
+figure{margin:18px 0}figure img{max-width:100%;height:auto;display:block}
+figcaption,.note{color:var(--muted);font-size:13.5px}
+.caution{background:#fdf6e6;border-radius:8px;padding:12px 16px;margin:0 0 20px}
+code,pre{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace}
+pre{background:var(--soft);padding:12px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:820px){.layout{display:block}nav{display:none}header,main{padding-left:18px;padding-right:18px}}
+@media print{nav{display:none}.layout{display:block}figure,tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<h1>{{ doc.analysis.title }}</h1>
+<p class="meta">{{ doc.software.name }} {{ doc.software.version }} · {{ doc.analysis.timestamp }} · {{ doc.network.organism or "organism not given" }}{% if doc.network.condition %} · {{ doc.network.condition }}{% endif %}</p>
+</header>
+<div class="layout">
+<nav aria-label="Sections">
+<a href="#summary">Summary</a><a href="#data">Data and construction</a><a href="#statistics">Network statistics</a>
+{% if doc.hubs %}<a href="#hubs">Hub candidates</a>{% endif %}
+{% if doc.centrality %}<a href="#centrality">Centrality</a>{% endif %}
+{% if doc.communities %}<a href="#communities">Modules</a>{% endif %}
+{% if doc.coexpression %}<a href="#coexpression">Co-expression</a>{% endif %}
+{% if doc.robustness %}<a href="#robustness">Robustness</a>{% endif %}
+{% if doc.comparisons %}<a href="#comparison">Comparison</a>{% endif %}
+{% if doc.enrichment %}<a href="#enrichment">Enrichment</a>{% endif %}
+<a href="#limitations">Limitations</a><a href="#reproducibility">Reproducibility</a><a href="#references">References</a>
+</nav>
+<main>
+<section id="summary">
+<h2>Summary</h2>
+{% if doc.statistics %}<div class="tiles">
+<div class="tile"><span>Genes</span><strong>{{ doc.statistics.nodes | show }}</strong></div>
+<div class="tile"><span>Edges</span><strong>{{ doc.statistics.edges | show }}</strong></div>
+<div class="tile"><span>Components</span><strong>{{ doc.statistics.connected_components | show }}</strong></div>
+{% if doc.communities %}<div class="tile"><span>Modules</span><strong>{{ doc.communities.count | show }}</strong></div>
+<div class="tile"><span>Modularity</span><strong>{{ doc.communities.modularity | show }}</strong></div>{% endif %}
+</div>{% endif %}
+<p class="caution">Network association and centrality do not establish causality or biological importance. Hub genes are computational network candidates.</p>
+<h3>Interpretation</h3>
+<ul>{% for sentence in interpretation %}<li>{{ sentence }}</li>{% endfor %}</ul>
+{{ figure("network") }}
+</section>
+<section id="data">
+<h2>Data and construction</h2>
+<div class="scroll"><table><thead><tr><th>Input</th><th>Format</th><th class="num">Records</th><th>SHA-256</th></tr></thead><tbody>
+{% for item in doc.inputs %}<tr><td>{{ item.path or item.name }}</td><td>{{ item.format }}</td><td class="num">{{ item.records | show }}</td><td><code>{{ item.sha256 or "" }}</code></td></tr>
+{% endfor %}</tbody></table></div>
+<div class="columns">
+<div><h3>Construction parameters</h3>
+{{ pairs(tables.parameters) }}</div>
+<div><h3>What happened to each record</h3>{{ pairs(tables.dispositions) }}
+<p class="note">Every input line is listed in <code>tables/record_audit.tsv</code>.</p></div>
+</div>
+{% if doc.network.issues %}<h3>Data checks</h3>
+<div class="scroll"><table><thead><tr><th>Severity</th><th>Check</th><th class="num">Count</th><th>Example</th></tr></thead><tbody>
+{% for issue in doc.network.issues %}<tr><td>{{ issue.severity }}</td><td>{{ issue.code | replace("_", " ") }}</td><td class="num">{{ issue.count }}</td><td>{{ issue.example }}</td></tr>
+{% endfor %}</tbody></table></div>{% endif %}
+{{ figure("evidence") }}
+</section>
+<section id="statistics">
+<h2>Network statistics</h2>
+{{ pairs(tables.statistics) }}
+{% if doc.statistics and doc.statistics.path_note %}<p class="note">{{ doc.statistics.path_note }}</p>{% endif %}
+{{ figure("degree_distribution") }}
+</section>
+{% if doc.hubs %}<section id="hubs">
+<h2>Hub gene candidates</h2>
+<p>Criterion: {{ doc.hubs.criterion }}. Each gene is a {{ doc.hubs.label }}, not a proven key gene.</p>
+{{ grid(tables.hubs, "hub_ranking") }}{{ notes(doc.hubs.notes) }}{{ figure("hubs") }}
+</section>{% endif %}
+{% if doc.centrality %}<section id="centrality">
+<h2>Centrality</h2>
+{{ grid(tables.centrality, "centrality") }}{{ notes(doc.centrality.notes) }}{{ figure("centrality") }}
+</section>{% endif %}
+{% if doc.communities %}<section id="communities">
+<h2>Modules</h2>
+<p>Algorithm: {{ doc.communities.algorithm }}. Modularity: {{ doc.communities.modularity | show }}.{% if doc.communities.stability %} Mean adjusted Rand index over {{ doc.communities.stability.runs }} runs: {{ doc.communities.stability.mean_pairwise_ari | show }}.{% endif %}</p>
+{{ grid(tables.modules, "modules") }}{{ notes(doc.communities.notes) }}{{ figure("communities") }}{{ figure("modularity") }}
+</section>{% endif %}
+{% if doc.coexpression %}<section id="coexpression">
+<h2>Co-expression</h2>
+{{ pairs(tables.coexpression) }}<h3>Strongest associations</h3>
+{{ grid(tables.associations, "coexpression") }}{{ notes(doc.coexpression.notes) }}{{ figure("coexpression_heatmap") }}{{ figure("correlation_distribution") }}
+</section>{% endif %}
+{% if doc.robustness %}<section id="robustness">
+<h2>Robustness</h2>
+<p>Computational perturbation simulation. The robustness index is the mean share of genes in the largest component over the removal range.</p>
+{{ grid(tables.robustness, "robustness_summary") }}{{ notes(doc.robustness.notes) }}{{ figure("robustness") }}
+</section>{% endif %}
+{% if doc.comparisons %}<section id="comparison">
+<h2>Network comparison</h2>
+{{ figure("comparison") }}
+{% for item in doc.comparisons %}<h3>{{ item.first }} and {{ item.second }}</h3>
+{{ pairs(tables.comparisons[loop.index0]) }}
+{% if item.differences %}<p>Differences in definition: {{ item.differences | join("; ") }}.</p>{% endif %}{{ notes(item.notes) }}{% endfor %}
+</section>{% endif %}
+{% if doc.enrichment %}<section id="enrichment">
+<h2>Enrichment</h2>
+<p>Annotation: {{ doc.enrichment.annotation.source }}, version {{ doc.enrichment.annotation.version or "not given" }}, retrieved {{ doc.enrichment.annotation.retrieved or "not given" }}, organism {{ doc.enrichment.annotation.organism or "not given" }}. Background: {{ doc.enrichment.parameters.background or "not given" }}.</p>
+{{ grid(tables.enrichment, "enrichment") }}{{ notes(doc.enrichment.notes) }}{{ figure("enrichment") }}
+</section>{% endif %}
+<section id="limitations">
+<h2>Limitations</h2>
+<ul>{% for item in doc.limitations %}<li>{{ item }}</li>{% endfor %}</ul>
+{% if doc.skipped %}<h3>Not included</h3><ul>{% for name, reason in doc.skipped.items() %}<li>{{ name | replace("_", " ") | replace(":", ": ") }}: {{ reason }}</li>{% endfor %}</ul>{% endif %}
+</section>
+<section id="reproducibility">
+<h2>Reproducibility</h2>
+{% if doc.analysis.command %}<pre>{{ doc.analysis.command }}</pre>{% endif %}
+<p>Random seed {{ doc.analysis.seed }}. Python {{ doc.software.python }} with {% for name, version in doc.software.dependencies.items() if version %}{{ name }} {{ version }}{{ ", " if not loop.last }}{% endfor %}.</p>
+<p class="note">The complete configuration and all results are stored in <code>results.json</code>.</p>
+{% for item in figures if not item.image %}<p>{{ item.title }}: {% for file in item.files %}<a href="{{ file }}">{{ file }}</a> {% endfor %}</p>{% endfor %}
+</section>
+<section id="references">
+<h2>References</h2>
+<ol>{% for item in references %}<li>{{ item }}</li>{% endfor %}</ol>
+</section>
+</main>
+</div>
+</body>
+</html>

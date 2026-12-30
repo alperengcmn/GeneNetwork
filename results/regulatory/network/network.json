@@ -1,0 +1,633 @@
+{
+ "directed": true,
+ "multigraph": false,
+ "graph": {},
+ "nodes": [
+  {
+   "id": "SYN001"
+  },
+  {
+   "id": "SYN002"
+  },
+  {
+   "id": "SYN003"
+  },
+  {
+   "id": "SYN004"
+  },
+  {
+   "id": "SYN005"
+  },
+  {
+   "id": "SYN007"
+  },
+  {
+   "id": "SYN010"
+  },
+  {
+   "id": "SYN012"
+  },
+  {
+   "id": "SYN013"
+  },
+  {
+   "id": "SYN014"
+  },
+  {
+   "id": "SYN015"
+  },
+  {
+   "id": "SYN016"
+  },
+  {
+   "id": "SYN017"
+  },
+  {
+   "id": "SYN018"
+  },
+  {
+   "id": "SYN019"
+  },
+  {
+   "id": "SYN020"
+  },
+  {
+   "id": "SYN022"
+  },
+  {
+   "id": "SYN023"
+  },
+  {
+   "id": "SYN024"
+  },
+  {
+   "id": "TFA"
+  },
+  {
+   "id": "TFB"
+  },
+  {
+   "id": "TFC"
+  },
+  {
+   "id": "TFD"
+  }
+ ],
+ "edges": [
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "6",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "SYN002"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "12",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "SYN004"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "8",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "SYN012"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "11",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "SYN015"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "13",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "SYN017"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "10",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "SYN018"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "9",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "SYN020"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "7",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "SYN023"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "1",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFA",
+   "target": "TFB"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "21",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "SYN002"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "16",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "SYN003"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "14",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "SYN004"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "20",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "SYN013"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "19",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "SYN019"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "18",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "SYN022"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "15",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "SYN023"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "17",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "SYN024"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "2",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFB",
+   "target": "TFC"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "26",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "SYN002"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "29",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "SYN005"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "25",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "SYN007"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "28",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "SYN010"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "27",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "SYN014"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "24",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "SYN015"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "22",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "SYN018"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "23",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "SYN022"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "3",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "TFA"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "4",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFC",
+   "target": "TFD"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "37",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "SYN001"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "30",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "SYN003"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "36",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "SYN005"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "33",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "SYN014"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "31",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "SYN015"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "34",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "SYN016"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "32",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "SYN019"
+  },
+  {
+   "interaction_type": "activation",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": 1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "35",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "SYN023"
+  },
+  {
+   "interaction_type": "repression",
+   "evidence_source": "simulated binding assay",
+   "evidence_class": "experimental",
+   "evidence_classes": "experimental",
+   "mixed_evidence": false,
+   "sign": -1,
+   "sign_conflict": false,
+   "n_records": 1,
+   "record_ids": "5",
+   "datasets": "regulatory",
+   "direction_assumed": false,
+   "source": "TFD",
+   "target": "TFD"
+  }
+ ]
+}

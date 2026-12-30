@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.idea/
+.vscode/
+# Your own analyses; the examples below are tracked.
+results/*
+!results/README.md
+!results/ppi/
+!results/regulatory/
+!results/coexpression/

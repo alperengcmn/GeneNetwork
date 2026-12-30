@@ -1,0 +1,61 @@
+query	category	term_id	term_name	overlap	query_size	term_size	background_size	enrichment_ratio	p_value	p_adjusted	significant	overlap_genes
+M1	simulated	SIM:0001	simulated process 1	13	17	16	53	2.533088235	1.173931348e-06	7.043588085e-05	True	SYN001;SYN002;SYN003;SYN004;SYN005;SYN006;SYN008;SYN009;SYN010;SYN011;SYN012;SYN016;SYN018
+M2	simulated	SIM:0003	simulated process 3	8	12	11	53	3.212121212	7.162882672e-05	0.002148864802	True	SYN035;SYN037;SYN038;SYN039;SYN040;SYN042;SYN044;SYN045
+M3	simulated	SIM:0002	simulated process 2	7	10	13	53	2.853846154	0.0009224439256	0.01844887851	True	SYN021;SYN022;SYN023;SYN025;SYN026;SYN028;SYN029
+M5	simulated	SIM:0002	simulated process 2	3	5	13	53	2.446153846	0.08815148701	1	False	SYN020;SYN031;SYN032
+M2	simulated	SIM:0006	simulated background term 6	5	12	13	53	1.698717949	0.1193290302	1	False	SYN034;SYN035;SYN036;SYN042;SYN045
+M2	simulated	SIM:0008	simulated background term 8	3	12	6	53	2.208333333	0.1212892704	1	False	SYN039;SYN042;SYN043
+M4	simulated	SIM:0012	simulated background term 12	3	9	8	53	2.208333333	0.1241975386	1	False	SYN049;SYN052;SYN054
+M5	simulated	SIM:0004	simulated background term 4	2	5	9	53	2.355555556	0.1958117354	1	False	SYN032;SYN041
+M2	simulated	SIM:0005	simulated background term 5	4	12	11	53	1.606060606	0.2029263633	1	False	SYN035;SYN037;SYN040;SYN044
+M5	simulated	SIM:0010	simulated background term 10	2	5	10	53	2.12	0.2345159835	1	False	SYN030;SYN031
+M2	simulated	SIM:0011	simulated background term 11	3	12	8	53	1.65625	0.25298864	1	False	SYN039;SYN042;SYN045
+M4	simulated	SIM:0005	simulated background term 5	3	9	11	53	1.606060606	0.2715899415	1	False	SYN046;SYN048;SYN050
+M4	simulated	SIM:0007	simulated background term 7	3	9	11	53	1.606060606	0.2715899415	1	False	SYN049;SYN052;SYN053
+M5	simulated	SIM:0007	simulated background term 7	2	5	11	53	1.927272727	0.2745203742	1	False	SYN030;SYN041
+M4	simulated	SIM:0009	simulated background term 9	3	9	13	53	1.358974359	0.3845588217	1	False	SYN046;SYN053;SYN055
+M1	simulated	SIM:0010	simulated background term 10	4	17	10	53	1.247058824	0.402718511	1	False	SYN001;SYN003;SYN008;SYN014
+M1	simulated	SIM:0009	simulated background term 9	5	17	13	53	1.199095023	0.4031244386	1	False	SYN008;SYN014;SYN015;SYN016;SYN017
+M5	simulated	SIM:0008	simulated background term 8	1	5	6	53	1.766666667	0.4654678127	1	False	SYN031
+M3	simulated	SIM:0006	simulated background term 6	3	10	13	53	1.223076923	0.4665942735	1	False	SYN022;SYN024;SYN028
+M3	simulated	SIM:0009	simulated background term 9	3	10	13	53	1.223076923	0.4665942735	1	False	SYN023;SYN026;SYN028
+M3	simulated	SIM:0012	simulated background term 12	2	10	8	53	1.325	0.4728222038	1	False	SYN019;SYN028
+M4	simulated	SIM:0004	simulated background term 4	2	9	9	53	1.308641975	0.4800936217	1	False	SYN007;SYN054
+M3	simulated	SIM:0004	simulated background term 4	2	10	9	53	1.177777778	0.5455363826	1	False	SYN021;SYN027
+M5	simulated	SIM:0011	simulated background term 11	1	5	8	53	1.325	0.5742532717	1	False	SYN020
+M5	simulated	SIM:0012	simulated background term 12	1	5	8	53	1.325	0.5742532717	1	False	SYN020
+M2	simulated	SIM:0012	simulated background term 12	2	12	8	53	1.104166667	0.5878120679	1	False	SYN036;SYN051
+M1	simulated	SIM:0008	simulated background term 8	2	17	6	53	1.039215686	0.6359941945	1	False	SYN003;SYN010
+M3	simulated	SIM:0007	simulated background term 7	2	10	11	53	0.9636363636	0.6729975739	1	False	SYN026;SYN028
+M5	simulated	SIM:0005	simulated background term 5	1	5	11	53	0.9636363636	0.7035674647	1	False	SYN032
+M2	simulated	SIM:0010	simulated background term 10	2	12	10	53	0.8833333333	0.7268990727	1	False	SYN034;SYN044
+M5	simulated	SIM:0006	simulated background term 6	1	5	13	53	0.8153846154	0.7707037532	1	False	SYN041
+M2	simulated	SIM:0007	simulated background term 7	2	12	11	53	0.803030303	0.7820540947	1	False	SYN035;SYN042
+M4	simulated	SIM:0011	simulated background term 11	1	9	8	53	0.7361111111	0.8000360083	1	False	SYN052
+M1	simulated	SIM:0011	simulated background term 11	2	17	8	53	0.7794117647	0.8057469384	1	False	SYN009;SYN013
+M3	simulated	SIM:0011	simulated background term 11	1	10	8	53	0.6625	0.8363930977	1	False	SYN026
+M1	simulated	SIM:0004	simulated background term 4	2	17	9	53	0.6928104575	0.8626755124	1	False	SYN002;SYN017
+M2	simulated	SIM:0009	simulated background term 9	2	12	13	53	0.6794871795	0.866407327	1	False	SYN042;SYN051
+M4	simulated	SIM:0010	simulated background term 10	1	9	10	53	0.5888888889	0.8727501871	1	False	SYN048
+M1	simulated	SIM:0006	simulated background term 6	3	17	13	53	0.7194570136	0.8748517816	1	False	SYN004;SYN013;SYN017
+M3	simulated	SIM:0010	simulated background term 10	1	10	10	53	0.53	0.9016705991	1	False	SYN023
+M2	simulated	SIM:0004	simulated background term 4	1	12	9	53	0.4907407407	0.9209444684	1	False	SYN034
+M3	simulated	SIM:0003	simulated process 3	1	10	11	53	0.4818181818	0.9245379017	1	False	SYN021
+M3	simulated	SIM:0005	simulated background term 5	1	10	11	53	0.4818181818	0.9245379017	1	False	SYN023
+M1	simulated	SIM:0003	simulated process 3	2	17	11	53	0.5668449198	0.935427191	1	False	SYN001;SYN002
+M1	simulated	SIM:0005	simulated background term 5	2	17	11	53	0.5668449198	0.935427191	1	False	SYN003;SYN015
+M1	simulated	SIM:0007	simulated background term 7	2	17	11	53	0.5668449198	0.935427191	1	False	SYN002;SYN006
+M4	simulated	SIM:0006	simulated background term 6	1	9	13	53	0.452991453	0.9382981217	1	False	SYN053
+M4	simulated	SIM:0001	simulated process 1	1	9	16	53	0.3680555556	0.9719281434	1	False	SYN048
+M1	simulated	SIM:0002	simulated process 2	2	17	13	53	0.479638009	0.9719639794	1	False	SYN004;SYN009
+M2	simulated	SIM:0002	simulated process 2	1	12	13	53	0.3397435897	0.9790584459	1	False	SYN035
+M3	simulated	SIM:0001	simulated process 1	1	10	16	53	0.33125	0.9821360913	1	False	SYN025
+M2	simulated	SIM:0001	simulated process 1	1	12	16	53	0.2760416667	0.9930562215	1	False	SYN044
+M1	simulated	SIM:0012	simulated background term 12	0	17	8	53	0	1	1	False	
+M3	simulated	SIM:0008	simulated background term 8	0	10	6	53	0	1	1	False	
+M4	simulated	SIM:0002	simulated process 2	0	9	13	53	0	1	1	False	
+M4	simulated	SIM:0003	simulated process 3	0	9	11	53	0	1	1	False	
+M4	simulated	SIM:0008	simulated background term 8	0	9	6	53	0	1	1	False	
+M5	simulated	SIM:0001	simulated process 1	0	5	16	53	0	1	1	False	
+M5	simulated	SIM:0003	simulated process 3	0	5	11	53	0	1	1	False	
+M5	simulated	SIM:0009	simulated background term 9	0	5	13	53	0	1	1	False	

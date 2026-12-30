@@ -1,0 +1,520 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d10" for="edge" attr.name="direction_assumed" attr.type="boolean" />
+  <key id="d9" for="edge" attr.name="datasets" attr.type="string" />
+  <key id="d8" for="edge" attr.name="record_ids" attr.type="string" />
+  <key id="d7" for="edge" attr.name="n_records" attr.type="long" />
+  <key id="d6" for="edge" attr.name="sign_conflict" attr.type="boolean" />
+  <key id="d5" for="edge" attr.name="sign" attr.type="long" />
+  <key id="d4" for="edge" attr.name="mixed_evidence" attr.type="boolean" />
+  <key id="d3" for="edge" attr.name="evidence_classes" attr.type="string" />
+  <key id="d2" for="edge" attr.name="evidence_class" attr.type="string" />
+  <key id="d1" for="edge" attr.name="evidence_source" attr.type="string" />
+  <key id="d0" for="edge" attr.name="interaction_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="SYN001" />
+    <node id="SYN002" />
+    <node id="SYN003" />
+    <node id="SYN004" />
+    <node id="SYN005" />
+    <node id="SYN007" />
+    <node id="SYN010" />
+    <node id="SYN012" />
+    <node id="SYN013" />
+    <node id="SYN014" />
+    <node id="SYN015" />
+    <node id="SYN016" />
+    <node id="SYN017" />
+    <node id="SYN018" />
+    <node id="SYN019" />
+    <node id="SYN020" />
+    <node id="SYN022" />
+    <node id="SYN023" />
+    <node id="SYN024" />
+    <node id="TFA" />
+    <node id="TFB" />
+    <node id="TFC" />
+    <node id="TFD" />
+    <edge source="TFA" target="SYN002">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">6</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFA" target="SYN004">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">12</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFA" target="SYN012">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">8</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFA" target="SYN015">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">11</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFA" target="SYN017">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">13</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFA" target="SYN018">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">10</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFA" target="SYN020">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">9</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFA" target="SYN023">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">7</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFA" target="TFB">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">1</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="SYN002">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">21</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="SYN003">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">16</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="SYN004">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">14</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="SYN013">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">20</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="SYN019">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">19</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="SYN022">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">18</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="SYN023">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">15</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="SYN024">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">17</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFB" target="TFC">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">2</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="SYN002">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">26</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="SYN005">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">29</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="SYN007">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">25</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="SYN010">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">28</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="SYN014">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">27</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="SYN015">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">24</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="SYN018">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">22</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="SYN022">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">23</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="TFA">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">3</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFC" target="TFD">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">4</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="SYN001">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">37</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="SYN003">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">30</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="SYN005">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">36</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="SYN014">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">33</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="SYN015">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">31</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="SYN016">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">34</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="SYN019">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">32</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="SYN023">
+      <data key="d0">activation</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">35</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+    <edge source="TFD" target="TFD">
+      <data key="d0">repression</data>
+      <data key="d1">simulated binding assay</data>
+      <data key="d2">experimental</data>
+      <data key="d3">experimental</data>
+      <data key="d4">False</data>
+      <data key="d5">-1</data>
+      <data key="d6">False</data>
+      <data key="d7">1</data>
+      <data key="d8">5</data>
+      <data key="d9">regulatory</data>
+      <data key="d10">False</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,23 @@
+statistic	value
+directed	False
+weighted	True
+nodes	56
+edges	93
+edges_without_self_loops	92
+self_loops	1
+isolated_nodes	0
+density	0.05974025974025974
+average_degree	3.2857142857142856
+median_degree	3.0
+max_degree	15
+connected_components	1
+largest_component_nodes	56
+largest_component_fraction	1.0
+average_clustering	0.24491104133961275
+transitivity	0.15456674473067916
+degree_assortativity	-0.2146295860547051
+path_scope	whole network
+path_nodes	56
+diameter	7
+average_shortest_path_length	3.1545454545454548
+path_note	None

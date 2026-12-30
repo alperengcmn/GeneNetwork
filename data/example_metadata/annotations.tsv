@@ -1,0 +1,130 @@
+term_id	term_name	category	gene
+SIM:0001	simulated process 1	simulated	SYN001
+SIM:0001	simulated process 1	simulated	SYN002
+SIM:0001	simulated process 1	simulated	SYN003
+SIM:0001	simulated process 1	simulated	SYN004
+SIM:0001	simulated process 1	simulated	SYN005
+SIM:0001	simulated process 1	simulated	SYN006
+SIM:0001	simulated process 1	simulated	SYN008
+SIM:0001	simulated process 1	simulated	SYN009
+SIM:0001	simulated process 1	simulated	SYN010
+SIM:0001	simulated process 1	simulated	SYN011
+SIM:0001	simulated process 1	simulated	SYN012
+SIM:0001	simulated process 1	simulated	SYN016
+SIM:0001	simulated process 1	simulated	SYN018
+SIM:0001	simulated process 1	simulated	SYN025
+SIM:0001	simulated process 1	simulated	SYN044
+SIM:0001	simulated process 1	simulated	SYN048
+SIM:0002	simulated process 2	simulated	SYN004
+SIM:0002	simulated process 2	simulated	SYN009
+SIM:0002	simulated process 2	simulated	SYN020
+SIM:0002	simulated process 2	simulated	SYN021
+SIM:0002	simulated process 2	simulated	SYN022
+SIM:0002	simulated process 2	simulated	SYN023
+SIM:0002	simulated process 2	simulated	SYN025
+SIM:0002	simulated process 2	simulated	SYN026
+SIM:0002	simulated process 2	simulated	SYN028
+SIM:0002	simulated process 2	simulated	SYN029
+SIM:0002	simulated process 2	simulated	SYN031
+SIM:0002	simulated process 2	simulated	SYN032
+SIM:0002	simulated process 2	simulated	SYN035
+SIM:0003	simulated process 3	simulated	SYN001
+SIM:0003	simulated process 3	simulated	SYN002
+SIM:0003	simulated process 3	simulated	SYN021
+SIM:0003	simulated process 3	simulated	SYN035
+SIM:0003	simulated process 3	simulated	SYN037
+SIM:0003	simulated process 3	simulated	SYN038
+SIM:0003	simulated process 3	simulated	SYN039
+SIM:0003	simulated process 3	simulated	SYN040
+SIM:0003	simulated process 3	simulated	SYN042
+SIM:0003	simulated process 3	simulated	SYN044
+SIM:0003	simulated process 3	simulated	SYN045
+SIM:0004	simulated background term 4	simulated	SYN002
+SIM:0004	simulated background term 4	simulated	SYN007
+SIM:0004	simulated background term 4	simulated	SYN017
+SIM:0004	simulated background term 4	simulated	SYN021
+SIM:0004	simulated background term 4	simulated	SYN027
+SIM:0004	simulated background term 4	simulated	SYN032
+SIM:0004	simulated background term 4	simulated	SYN034
+SIM:0004	simulated background term 4	simulated	SYN041
+SIM:0004	simulated background term 4	simulated	SYN054
+SIM:0005	simulated background term 5	simulated	SYN003
+SIM:0005	simulated background term 5	simulated	SYN015
+SIM:0005	simulated background term 5	simulated	SYN023
+SIM:0005	simulated background term 5	simulated	SYN032
+SIM:0005	simulated background term 5	simulated	SYN035
+SIM:0005	simulated background term 5	simulated	SYN037
+SIM:0005	simulated background term 5	simulated	SYN040
+SIM:0005	simulated background term 5	simulated	SYN044
+SIM:0005	simulated background term 5	simulated	SYN046
+SIM:0005	simulated background term 5	simulated	SYN048
+SIM:0005	simulated background term 5	simulated	SYN050
+SIM:0006	simulated background term 6	simulated	SYN004
+SIM:0006	simulated background term 6	simulated	SYN013
+SIM:0006	simulated background term 6	simulated	SYN017
+SIM:0006	simulated background term 6	simulated	SYN022
+SIM:0006	simulated background term 6	simulated	SYN024
+SIM:0006	simulated background term 6	simulated	SYN028
+SIM:0006	simulated background term 6	simulated	SYN034
+SIM:0006	simulated background term 6	simulated	SYN035
+SIM:0006	simulated background term 6	simulated	SYN036
+SIM:0006	simulated background term 6	simulated	SYN041
+SIM:0006	simulated background term 6	simulated	SYN042
+SIM:0006	simulated background term 6	simulated	SYN045
+SIM:0006	simulated background term 6	simulated	SYN053
+SIM:0007	simulated background term 7	simulated	SYN002
+SIM:0007	simulated background term 7	simulated	SYN006
+SIM:0007	simulated background term 7	simulated	SYN026
+SIM:0007	simulated background term 7	simulated	SYN028
+SIM:0007	simulated background term 7	simulated	SYN030
+SIM:0007	simulated background term 7	simulated	SYN035
+SIM:0007	simulated background term 7	simulated	SYN041
+SIM:0007	simulated background term 7	simulated	SYN042
+SIM:0007	simulated background term 7	simulated	SYN049
+SIM:0007	simulated background term 7	simulated	SYN052
+SIM:0007	simulated background term 7	simulated	SYN053
+SIM:0008	simulated background term 8	simulated	SYN003
+SIM:0008	simulated background term 8	simulated	SYN010
+SIM:0008	simulated background term 8	simulated	SYN031
+SIM:0008	simulated background term 8	simulated	SYN039
+SIM:0008	simulated background term 8	simulated	SYN042
+SIM:0008	simulated background term 8	simulated	SYN043
+SIM:0009	simulated background term 9	simulated	SYN008
+SIM:0009	simulated background term 9	simulated	SYN014
+SIM:0009	simulated background term 9	simulated	SYN015
+SIM:0009	simulated background term 9	simulated	SYN016
+SIM:0009	simulated background term 9	simulated	SYN017
+SIM:0009	simulated background term 9	simulated	SYN023
+SIM:0009	simulated background term 9	simulated	SYN026
+SIM:0009	simulated background term 9	simulated	SYN028
+SIM:0009	simulated background term 9	simulated	SYN042
+SIM:0009	simulated background term 9	simulated	SYN046
+SIM:0009	simulated background term 9	simulated	SYN051
+SIM:0009	simulated background term 9	simulated	SYN053
+SIM:0009	simulated background term 9	simulated	SYN055
+SIM:0010	simulated background term 10	simulated	SYN001
+SIM:0010	simulated background term 10	simulated	SYN003
+SIM:0010	simulated background term 10	simulated	SYN008
+SIM:0010	simulated background term 10	simulated	SYN014
+SIM:0010	simulated background term 10	simulated	SYN023
+SIM:0010	simulated background term 10	simulated	SYN030
+SIM:0010	simulated background term 10	simulated	SYN031
+SIM:0010	simulated background term 10	simulated	SYN034
+SIM:0010	simulated background term 10	simulated	SYN044
+SIM:0010	simulated background term 10	simulated	SYN048
+SIM:0011	simulated background term 11	simulated	SYN009
+SIM:0011	simulated background term 11	simulated	SYN013
+SIM:0011	simulated background term 11	simulated	SYN020
+SIM:0011	simulated background term 11	simulated	SYN026
+SIM:0011	simulated background term 11	simulated	SYN039
+SIM:0011	simulated background term 11	simulated	SYN042
+SIM:0011	simulated background term 11	simulated	SYN045
+SIM:0011	simulated background term 11	simulated	SYN052
+SIM:0012	simulated background term 12	simulated	SYN019
+SIM:0012	simulated background term 12	simulated	SYN020
+SIM:0012	simulated background term 12	simulated	SYN028
+SIM:0012	simulated background term 12	simulated	SYN036
+SIM:0012	simulated background term 12	simulated	SYN049
+SIM:0012	simulated background term 12	simulated	SYN051
+SIM:0012	simulated background term 12	simulated	SYN052
+SIM:0012	simulated background term 12	simulated	SYN054

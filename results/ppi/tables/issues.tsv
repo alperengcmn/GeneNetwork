@@ -1,0 +1,25 @@
+severity	code	message	line	record_id	raw
+error	field_count	Expected 7 fields, found 3.	115	NA	"SYN008	SYN009	physical"
+info	self_loop	SYN001 interacts with itself.	109	108	NA
+error	invalid_confidence	Confidence '1.700' is not within 0-1.	112	111	NA
+error	missing_identifier	Source or target gene is missing.	113	112	NA
+error	invalid_confidence	Confidence 'high' is not within 0-1.	114	113	NA
+warning	confidence_scale	1 confidence values exceed 1. If scores run from 0 to 1000 (for example STRING), set the confidence scale to 1000.	NA	NA	NA
+warning	duplicate_interaction	SYN001 - SYN006 repeats the gene pair of record 5.	7	6	NA
+warning	duplicate_interaction	SYN001 - SYN007 repeats the gene pair of record 7.	9	8	NA
+warning	duplicate_interaction	SYN004 - SYN012 repeats the gene pair of record 21.	23	22	NA
+warning	duplicate_interaction	SYN018 - SYN021 repeats the gene pair of record 39.	41	40	NA
+warning	duplicate_interaction	SYN019 - SYN024 repeats the gene pair of record 44.	46	45	NA
+warning	duplicate_interaction	SYN019 - SYN026 repeats the gene pair of record 47.	49	48	NA
+warning	duplicate_interaction	SYN019 - SYN027 repeats the gene pair of record 49.	51	50	NA
+warning	duplicate_interaction	SYN034 - SYN036 repeats the gene pair of record 71.	73	72	NA
+warning	duplicate_interaction	SYN034 - SYN040 repeats the gene pair of record 75.	77	76	NA
+warning	duplicate_interaction	SYN034 - SYN046 repeats the gene pair of record 80.	82	81	NA
+warning	duplicate_interaction	SYN036 - SYN037 repeats the gene pair of record 83.	85	84	NA
+warning	duplicate_interaction	SYN037 - SYN044 repeats the gene pair of record 87.	89	88	NA
+warning	duplicate_interaction	SYN039 - SYN051 repeats the gene pair of record 92.	94	93	NA
+warning	duplicate_interaction	SYN041 - SYN042 repeats the gene pair of record 94.	96	95	NA
+warning	duplicate_interaction	SYN046 - SYN052 repeats the gene pair of record 100.	102	101	NA
+warning	duplicate_interaction	SYN051 - SYN056 repeats the gene pair of record 106.	108	107	NA
+warning	duplicate_interaction	SYN001 - SYN002 repeats the gene pair of record 1.	111	110	NA
+warning	mixed_evidence	SYN001 - SYN002 has both correlation and other evidence; scored from database records only.	NA	NA	NA

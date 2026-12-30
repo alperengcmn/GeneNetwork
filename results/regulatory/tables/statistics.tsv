@@ -1,0 +1,27 @@
+statistic	value
+directed	True
+weighted	False
+nodes	23
+edges	37
+edges_without_self_loops	36
+self_loops	1
+isolated_nodes	0
+density	0.07114624505928854
+average_degree	3.130434782608696
+median_degree	2.0
+max_degree	11
+connected_components	1
+largest_component_nodes	23
+largest_component_fraction	1.0
+average_clustering	0.3276460254721124
+transitivity	0.18274111675126903
+degree_assortativity	-0.7547037676828989
+strongly_connected_components	21
+largest_strong_component_nodes	3
+reciprocity	0.0
+is_acyclic	False
+path_scope	largest strongly connected component
+path_nodes	3
+diameter	2
+average_shortest_path_length	1.5
+path_note	The network has 21 strongly connected components, so distances between them are infinite. Values describe only the largest one (3 of 23 nodes).

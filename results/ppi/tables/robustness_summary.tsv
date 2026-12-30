@@ -1,0 +1,5 @@
+strategy	initial_lcc_fraction	robustness_index	fraction_removed_to_halve_lcc	final_lcc_fraction
+random_nodes	1	0.380440051	0.3571428571	0
+degree	1	0.1404655612	0.1428571429	0
+betweenness	1	0.1315369898	0.1071428571	0
+random_edges	1	0.5614227484	0.597826087	0.01785714286

@@ -1,0 +1,4063 @@
+{
+ "data": {
+  "name": "expression",
+  "shared_name": "expression",
+  "directed": false
+ },
+ "directed": false,
+ "elements": {
+  "nodes": [
+   {
+    "data": {
+     "id": "NOISE01",
+     "name": "NOISE01"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE02",
+     "name": "NOISE02"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE03",
+     "name": "NOISE03"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE04",
+     "name": "NOISE04"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE05",
+     "name": "NOISE05"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE06",
+     "name": "NOISE06"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE07",
+     "name": "NOISE07"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE08",
+     "name": "NOISE08"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE09",
+     "name": "NOISE09"
+    }
+   },
+   {
+    "data": {
+     "id": "NOISE10",
+     "name": "NOISE10"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN001",
+     "name": "SYN001"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN002",
+     "name": "SYN002"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN003",
+     "name": "SYN003"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN004",
+     "name": "SYN004"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN005",
+     "name": "SYN005"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN006",
+     "name": "SYN006"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN007",
+     "name": "SYN007"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN008",
+     "name": "SYN008"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN009",
+     "name": "SYN009"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN010",
+     "name": "SYN010"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN019",
+     "name": "SYN019"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN020",
+     "name": "SYN020"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN021",
+     "name": "SYN021"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN022",
+     "name": "SYN022"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN023",
+     "name": "SYN023"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN024",
+     "name": "SYN024"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN025",
+     "name": "SYN025"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN026",
+     "name": "SYN026"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN027",
+     "name": "SYN027"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN028",
+     "name": "SYN028"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN034",
+     "name": "SYN034"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN035",
+     "name": "SYN035"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN036",
+     "name": "SYN036"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN037",
+     "name": "SYN037"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN038",
+     "name": "SYN038"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN039",
+     "name": "SYN039"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN040",
+     "name": "SYN040"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN041",
+     "name": "SYN041"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN042",
+     "name": "SYN042"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN043",
+     "name": "SYN043"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN046",
+     "name": "SYN046"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN047",
+     "name": "SYN047"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN048",
+     "name": "SYN048"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN049",
+     "name": "SYN049"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN050",
+     "name": "SYN050"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN051",
+     "name": "SYN051"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN052",
+     "name": "SYN052"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN053",
+     "name": "SYN053"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN054",
+     "name": "SYN054"
+    }
+   },
+   {
+    "data": {
+     "id": "SYN055",
+     "name": "SYN055"
+    }
+   }
+  ],
+  "edges": [
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "148",
+     "datasets": "expression",
+     "weight": 0.7566136846099344,
+     "p_value": 2.046008872006687e-06,
+     "q_value": 1.6934870731136428e-05,
+     "n_samples": 29,
+     "distance": 1.3216784474570287,
+     "id": "e1",
+     "source": "SYN001",
+     "target": "SYN003",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "157",
+     "datasets": "expression",
+     "weight": 0.720711036976536,
+     "p_value": 3.285655244450032e-06,
+     "q_value": 2.5636482002874455e-05,
+     "n_samples": 32,
+     "distance": 1.387518642971131,
+     "id": "e2",
+     "source": "SYN001",
+     "target": "SYN004",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "146",
+     "datasets": "expression",
+     "weight": 0.7329908814237099,
+     "p_value": 1.8342844927837046e-06,
+     "q_value": 1.5390400710000263e-05,
+     "n_samples": 32,
+     "distance": 1.3642734518847905,
+     "id": "e3",
+     "source": "SYN001",
+     "target": "SYN005",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "153",
+     "datasets": "expression",
+     "weight": 0.7248953643043654,
+     "p_value": 2.703080250444794e-06,
+     "q_value": 2.1619053969967768e-05,
+     "n_samples": 32,
+     "distance": 1.3795094426623,
+     "id": "e4",
+     "source": "SYN001",
+     "target": "SYN006",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "158",
+     "datasets": "expression",
+     "weight": 0.7184457172009073,
+     "p_value": 3.6465873541001566e-06,
+     "q_value": 2.8272591827675266e-05,
+     "n_samples": 32,
+     "distance": 1.3918936059582054,
+     "id": "e5",
+     "source": "SYN001",
+     "target": "SYN007",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "161",
+     "datasets": "expression",
+     "weight": 0.7090198311200747,
+     "p_value": 5.567873360702457e-06,
+     "q_value": 4.210274609173154e-05,
+     "n_samples": 32,
+     "distance": 1.4103977859409786,
+     "id": "e6",
+     "source": "SYN001",
+     "target": "SYN008",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "163",
+     "datasets": "expression",
+     "weight": 0.7030272381461069,
+     "p_value": 7.225794177095281e-06,
+     "q_value": 5.430428139228048e-05,
+     "n_samples": 32,
+     "distance": 1.422419994191142,
+     "id": "e7",
+     "source": "SYN001",
+     "target": "SYN009",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "120",
+     "datasets": "expression",
+     "weight": 0.7989457360875263,
+     "p_value": 2.0373323814651264e-07,
+     "q_value": 2.0797768060789836e-06,
+     "n_samples": 29,
+     "distance": 1.2516494610723448,
+     "id": "e8",
+     "source": "SYN002",
+     "target": "SYN003",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "149",
+     "datasets": "expression",
+     "weight": 0.7295498259527033,
+     "p_value": 2.166540549225274e-06,
+     "q_value": 1.7812162233563492e-05,
+     "n_samples": 32,
+     "distance": 1.3707082976740097,
+     "id": "e9",
+     "source": "SYN002",
+     "target": "SYN005",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "160",
+     "datasets": "expression",
+     "weight": 0.7127224953810838,
+     "p_value": 4.7243882207005175e-06,
+     "q_value": 3.6171097314738336e-05,
+     "n_samples": 32,
+     "distance": 1.4030706291448154,
+     "id": "e10",
+     "source": "SYN002",
+     "target": "SYN009",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "150",
+     "datasets": "expression",
+     "weight": 0.7524825099296604,
+     "p_value": 2.4997918258027993e-06,
+     "q_value": 2.0414966577389526e-05,
+     "n_samples": 29,
+     "distance": 1.3289345424034862,
+     "id": "e11",
+     "source": "SYN003",
+     "target": "SYN004",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "131",
+     "datasets": "expression",
+     "weight": 0.7785833127783235,
+     "p_value": 6.576661896980045e-07,
+     "q_value": 6.149931926565309e-06,
+     "n_samples": 29,
+     "distance": 1.2843840647336322,
+     "id": "e12",
+     "source": "SYN003",
+     "target": "SYN005",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "123",
+     "datasets": "expression",
+     "weight": 0.7948821461281569,
+     "p_value": 2.60084322276005e-07,
+     "q_value": 2.5902706893341963e-06,
+     "n_samples": 29,
+     "distance": 1.2580481331364215,
+     "id": "e13",
+     "source": "SYN003",
+     "target": "SYN006",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "114",
+     "datasets": "expression",
+     "weight": 0.8091323533291199,
+     "p_value": 1.0773668201686184e-07,
+     "q_value": 1.1576968023741732e-06,
+     "n_samples": 29,
+     "distance": 1.2358917498300102,
+     "id": "e14",
+     "source": "SYN003",
+     "target": "SYN008",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "80",
+     "datasets": "expression",
+     "weight": 0.8388340546113289,
+     "p_value": 1.3242412980883293e-08,
+     "q_value": 2.0277444876977541e-07,
+     "n_samples": 29,
+     "distance": 1.192130904202914,
+     "id": "e15",
+     "source": "SYN003",
+     "target": "SYN009",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "134",
+     "datasets": "expression",
+     "weight": 0.7709755982809713,
+     "p_value": 9.880009222414536e-07,
+     "q_value": 8.999712979455889e-06,
+     "n_samples": 29,
+     "distance": 1.297057912377097,
+     "id": "e16",
+     "source": "SYN003",
+     "target": "SYN010",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "125",
+     "datasets": "expression",
+     "weight": 0.7678793292232634,
+     "p_value": 2.9037328275753727e-07,
+     "q_value": 2.8456581710238653e-06,
+     "n_samples": 32,
+     "distance": 1.302287953253716,
+     "id": "e17",
+     "source": "SYN004",
+     "target": "SYN005",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "51",
+     "datasets": "expression",
+     "weight": 0.8398853207980004,
+     "p_value": 1.8550882679055417e-09,
+     "q_value": 4.41524349655622e-08,
+     "n_samples": 32,
+     "distance": 1.1906387398816185,
+     "id": "e18",
+     "source": "SYN004",
+     "target": "SYN006",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "126",
+     "datasets": "expression",
+     "weight": 0.7636451418419193,
+     "p_value": 3.6920253635104194e-07,
+     "q_value": 3.561205567165562e-06,
+     "n_samples": 32,
+     "distance": 1.3095087563681613,
+     "id": "e19",
+     "source": "SYN004",
+     "target": "SYN007",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "130",
+     "datasets": "expression",
+     "weight": 0.7596205768691492,
+     "p_value": 4.6178917292885635e-07,
+     "q_value": 4.3514748987526845e-06,
+     "n_samples": 32,
+     "distance": 1.3164466977995755,
+     "id": "e20",
+     "source": "SYN004",
+     "target": "SYN010",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "116",
+     "datasets": "expression",
+     "weight": 0.7806022330526128,
+     "p_value": 1.3676987187157979e-07,
+     "q_value": 1.4443370089886658e-06,
+     "n_samples": 32,
+     "distance": 1.2810621820660353,
+     "id": "e21",
+     "source": "SYN005",
+     "target": "SYN006",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "136",
+     "datasets": "expression",
+     "weight": 0.7441517133920734,
+     "p_value": 1.0501313141899012e-06,
+     "q_value": 9.458903381489918e-06,
+     "n_samples": 32,
+     "distance": 1.34381199694037,
+     "id": "e22",
+     "source": "SYN005",
+     "target": "SYN007",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "129",
+     "datasets": "expression",
+     "weight": 0.7623815522557018,
+     "p_value": 3.962588926679866e-07,
+     "q_value": 3.762923593164989e-06,
+     "n_samples": 32,
+     "distance": 1.3116791677884163,
+     "id": "e23",
+     "source": "SYN005",
+     "target": "SYN008",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "135",
+     "datasets": "expression",
+     "weight": 0.7452642059655838,
+     "p_value": 9.91805103858404e-07,
+     "q_value": 8.999712979455889e-06,
+     "n_samples": 32,
+     "distance": 1.3418060226096244,
+     "id": "e24",
+     "source": "SYN005",
+     "target": "SYN009",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "151",
+     "datasets": "expression",
+     "weight": 0.7262338700199952,
+     "p_value": 2.5375967922238025e-06,
+     "q_value": 2.0586464042875217e-05,
+     "n_samples": 32,
+     "distance": 1.3769668990685704,
+     "id": "e25",
+     "source": "SYN005",
+     "target": "SYN010",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "106",
+     "datasets": "expression",
+     "weight": 0.797692933643987,
+     "p_value": 4.585283019935791e-08,
+     "q_value": 5.299029905114475e-07,
+     "n_samples": 32,
+     "distance": 1.2536152168627626,
+     "id": "e26",
+     "source": "SYN006",
+     "target": "SYN007",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "115",
+     "datasets": "expression",
+     "weight": 0.7819792235554961,
+     "p_value": 1.256949876927164e-07,
+     "q_value": 1.3389248689006747e-06,
+     "n_samples": 32,
+     "distance": 1.2788063542829298,
+     "id": "e27",
+     "source": "SYN006",
+     "target": "SYN009",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "159",
+     "datasets": "expression",
+     "weight": 0.7152225552263536,
+     "p_value": 4.222319332309276e-06,
+     "q_value": 3.253044768603058e-05,
+     "n_samples": 32,
+     "distance": 1.398166196930856,
+     "id": "e28",
+     "source": "SYN006",
+     "target": "SYN010",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "142",
+     "datasets": "expression",
+     "weight": 0.7362613935126768,
+     "p_value": 1.5621764043148612e-06,
+     "q_value": 1.3476521797786655e-05,
+     "n_samples": 32,
+     "distance": 1.358213276984463,
+     "id": "e29",
+     "source": "SYN008",
+     "target": "SYN009",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "156",
+     "datasets": "expression",
+     "weight": 0.747607904851076,
+     "p_value": 3.1508610983029806e-06,
+     "q_value": 2.4742338752699687e-05,
+     "n_samples": 29,
+     "distance": 1.337599553872027,
+     "id": "e30",
+     "source": "SYN019",
+     "target": "SYN020",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "101",
+     "datasets": "expression",
+     "weight": 0.8010371521559332,
+     "p_value": 3.657929098010644e-08,
+     "q_value": 4.4365971733297413e-07,
+     "n_samples": 32,
+     "distance": 1.2483815479826033,
+     "id": "e31",
+     "source": "SYN019",
+     "target": "SYN021",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "66",
+     "datasets": "expression",
+     "weight": 0.8257783583561673,
+     "p_value": 5.956909609408433e-09,
+     "q_value": 1.1056385259886863e-07,
+     "n_samples": 32,
+     "distance": 1.2109786964999256,
+     "id": "e32",
+     "source": "SYN019",
+     "target": "SYN022",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "81",
+     "datasets": "expression",
+     "weight": 0.8150276587209669,
+     "p_value": 1.3546151314530946e-08,
+     "q_value": 2.0486463407778282e-07,
+     "n_samples": 32,
+     "distance": 1.2269522258536754,
+     "id": "e33",
+     "source": "SYN019",
+     "target": "SYN023",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "28",
+     "datasets": "expression",
+     "weight": 0.8663275427273893,
+     "p_value": 1.489768557482379e-10,
+     "q_value": 6.5177374389854084e-09,
+     "n_samples": 32,
+     "distance": 1.1542978269532795,
+     "id": "e34",
+     "source": "SYN019",
+     "target": "SYN024",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "42",
+     "datasets": "expression",
+     "weight": 0.8557819817874086,
+     "p_value": 4.3227569638801613e-10,
+     "q_value": 1.2608041144650471e-08,
+     "n_samples": 32,
+     "distance": 1.1685219147888273,
+     "id": "e35",
+     "source": "SYN019",
+     "target": "SYN025",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "37",
+     "datasets": "expression",
+     "weight": 0.8599706989110204,
+     "p_value": 2.860815383265022e-10,
+     "q_value": 9.471618498647708e-09,
+     "n_samples": 32,
+     "distance": 1.1628303165053164,
+     "id": "e36",
+     "source": "SYN019",
+     "target": "SYN026",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "52",
+     "datasets": "expression",
+     "weight": 0.8397667871892791,
+     "p_value": 1.8742258107830487e-09,
+     "q_value": 4.41524349655622e-08,
+     "n_samples": 32,
+     "distance": 1.1908067992865323,
+     "id": "e37",
+     "source": "SYN019",
+     "target": "SYN027",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "121",
+     "datasets": "expression",
+     "weight": 0.7737950082493084,
+     "p_value": 2.0584073420329237e-07,
+     "q_value": 2.0839247884217616e-06,
+     "n_samples": 32,
+     "distance": 1.292331934606912,
+     "id": "e38",
+     "source": "SYN019",
+     "target": "SYN028",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "95",
+     "datasets": "expression",
+     "weight": 0.8308640050512152,
+     "p_value": 2.4169022831606777e-08,
+     "q_value": 3.1165318914440317e-07,
+     "n_samples": 29,
+     "distance": 1.2035664006630775,
+     "id": "e39",
+     "source": "SYN020",
+     "target": "SYN021",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "137",
+     "datasets": "expression",
+     "weight": 0.7682845183185046,
+     "p_value": 1.136814455206685e-06,
+     "q_value": 1.016494677100868e-05,
+     "n_samples": 29,
+     "distance": 1.3016011336381426,
+     "id": "e40",
+     "source": "SYN020",
+     "target": "SYN022",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "41",
+     "datasets": "expression",
+     "weight": 0.8783453035221237,
+     "p_value": 3.797041097808303e-10,
+     "q_value": 1.1344817914183343e-08,
+     "n_samples": 29,
+     "distance": 1.138504408220829,
+     "id": "e41",
+     "source": "SYN020",
+     "target": "SYN023",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "88",
+     "datasets": "expression",
+     "weight": 0.8339729255876925,
+     "p_value": 1.918510468825392e-08,
+     "q_value": 2.670653777626256e-07,
+     "n_samples": 29,
+     "distance": 1.1990796934988146,
+     "id": "e42",
+     "source": "SYN020",
+     "target": "SYN024",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "145",
+     "datasets": "expression",
+     "weight": 0.7611961022657902,
+     "p_value": 1.6308085329216222e-06,
+     "q_value": 1.3777520364337842e-05,
+     "n_samples": 29,
+     "distance": 1.3137219134771996,
+     "id": "e43",
+     "source": "SYN020",
+     "target": "SYN025",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "105",
+     "datasets": "expression",
+     "weight": 0.8222464809893132,
+     "p_value": 4.4777386484756825e-08,
+     "q_value": 5.22402842322163e-07,
+     "n_samples": 29,
+     "distance": 1.216180334146054,
+     "id": "e44",
+     "source": "SYN020",
+     "target": "SYN026",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "154",
+     "datasets": "expression",
+     "weight": 0.7507340690161612,
+     "p_value": 2.717823927653091e-06,
+     "q_value": 2.1619053969967768e-05,
+     "n_samples": 29,
+     "distance": 1.3320295977915353,
+     "id": "e45",
+     "source": "SYN020",
+     "target": "SYN027",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "141",
+     "datasets": "expression",
+     "weight": 0.7650673979716061,
+     "p_value": 1.3411692710382717e-06,
+     "q_value": 1.1652002532070092e-05,
+     "n_samples": 29,
+     "distance": 1.3070743867158132,
+     "id": "e46",
+     "source": "SYN020",
+     "target": "SYN028",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "78",
+     "datasets": "expression",
+     "weight": 0.8163551586166549,
+     "p_value": 1.2274761764195897e-08,
+     "q_value": 1.903364957106326e-07,
+     "n_samples": 32,
+     "distance": 1.2249570416074034,
+     "id": "e47",
+     "source": "SYN021",
+     "target": "SYN022",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "11",
+     "datasets": "expression",
+     "weight": 0.8785706487514248,
+     "p_value": 3.8399395987792577e-11,
+     "q_value": 3.516541968015644e-09,
+     "n_samples": 32,
+     "distance": 1.1382123923911456,
+     "id": "e48",
+     "source": "SYN021",
+     "target": "SYN023",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "50",
+     "datasets": "expression",
+     "weight": 0.8410843628693925,
+     "p_value": 1.671371734901775e-09,
+     "q_value": 4.0948607505093484e-08,
+     "n_samples": 32,
+     "distance": 1.1889413763305035,
+     "id": "e49",
+     "source": "SYN021",
+     "target": "SYN024",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "94",
+     "datasets": "expression",
+     "weight": 0.8075286598443712,
+     "p_value": 2.3302015621468567e-08,
+     "q_value": 3.036698844287127e-07,
+     "n_samples": 32,
+     "distance": 1.2383461414146246,
+     "id": "e50",
+     "source": "SYN021",
+     "target": "SYN025",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "21",
+     "datasets": "expression",
+     "weight": 0.8715837115398066,
+     "p_value": 8.466292108797105e-11,
+     "q_value": 4.938670396798312e-09,
+     "n_samples": 32,
+     "distance": 1.1473367236674528,
+     "id": "e51",
+     "source": "SYN021",
+     "target": "SYN026",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "22",
+     "datasets": "expression",
+     "weight": 0.8703940630534021,
+     "p_value": 9.642048223760642e-11,
+     "q_value": 5.3254185497161265e-09,
+     "n_samples": 32,
+     "distance": 1.148904895435444,
+     "id": "e52",
+     "source": "SYN021",
+     "target": "SYN027",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "46",
+     "datasets": "expression",
+     "weight": 0.8433386192534672,
+     "p_value": 1.3705934430479283e-09,
+     "q_value": 3.497868682778567e-08,
+     "n_samples": 32,
+     "distance": 1.1857633187547028,
+     "id": "e53",
+     "source": "SYN021",
+     "target": "SYN028",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "7",
+     "datasets": "expression",
+     "weight": 0.8973170963727225,
+     "p_value": 3.533116947856323e-12,
+     "q_value": 6.182954658748566e-10,
+     "n_samples": 32,
+     "distance": 1.114433241094323,
+     "id": "e54",
+     "source": "SYN022",
+     "target": "SYN023",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "60",
+     "datasets": "expression",
+     "weight": 0.8321322371430896,
+     "p_value": 3.5693243849134594e-09,
+     "q_value": 7.240292594862516e-08,
+     "n_samples": 32,
+     "distance": 1.201732074980343,
+     "id": "e55",
+     "source": "SYN022",
+     "target": "SYN024",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "26",
+     "datasets": "expression",
+     "weight": 0.8682107160820501,
+     "p_value": 1.2200932603762083e-10,
+     "q_value": 5.714133001205305e-09,
+     "n_samples": 32,
+     "distance": 1.1517941226441797,
+     "id": "e56",
+     "source": "SYN022",
+     "target": "SYN025",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "64",
+     "datasets": "expression",
+     "weight": 0.8307476443229125,
+     "p_value": 3.997919612375308e-09,
+     "q_value": 7.652268008062113e-08,
+     "n_samples": 32,
+     "distance": 1.2037349811747393,
+     "id": "e57",
+     "source": "SYN022",
+     "target": "SYN026",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "53",
+     "datasets": "expression",
+     "weight": 0.8389709086580813,
+     "p_value": 2.0075090989211922e-09,
+     "q_value": 4.639997445619737e-08,
+     "n_samples": 32,
+     "distance": 1.1919364422295426,
+     "id": "e58",
+     "source": "SYN022",
+     "target": "SYN027",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "62",
+     "datasets": "expression",
+     "weight": 0.8311756326953915,
+     "p_value": 3.860630980584236e-09,
+     "q_value": 7.506782462247126e-08,
+     "n_samples": 32,
+     "distance": 1.2031151548044468,
+     "id": "e59",
+     "source": "SYN022",
+     "target": "SYN028",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "5",
+     "datasets": "expression",
+     "weight": 0.8996631953330846,
+     "p_value": 2.538581443785445e-12,
+     "q_value": 5.182937114395283e-10,
+     "n_samples": 32,
+     "distance": 1.1115270750069612,
+     "id": "e60",
+     "source": "SYN023",
+     "target": "SYN024",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "47",
+     "datasets": "expression",
+     "weight": 0.8436750741615818,
+     "p_value": 1.3302490668123657e-09,
+     "q_value": 3.497868682778567e-08,
+     "n_samples": 32,
+     "distance": 1.1852904401540711,
+     "id": "e61",
+     "source": "SYN023",
+     "target": "SYN025",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "29",
+     "datasets": "expression",
+     "weight": 0.8656004726704747,
+     "p_value": 1.6078785534406676e-10,
+     "q_value": 6.591703739821093e-09,
+     "n_samples": 32,
+     "distance": 1.1552673913345815,
+     "id": "e62",
+     "source": "SYN023",
+     "target": "SYN026",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "12",
+     "datasets": "expression",
+     "weight": 0.8776973947311268,
+     "p_value": 4.249856501366443e-11,
+     "q_value": 3.516541968015644e-09,
+     "n_samples": 32,
+     "distance": 1.139344842542616,
+     "id": "e63",
+     "source": "SYN023",
+     "target": "SYN027",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "45",
+     "datasets": "expression",
+     "weight": 0.8492472279420956,
+     "p_value": 8.02648063776261e-10,
+     "q_value": 2.1849863958353772e-08,
+     "n_samples": 32,
+     "distance": 1.177513410815847,
+     "id": "e64",
+     "source": "SYN023",
+     "target": "SYN028",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "56",
+     "datasets": "expression",
+     "weight": 0.8376132510572565,
+     "p_value": 2.2551963941829432e-09,
+     "q_value": 4.933242112275188e-08,
+     "n_samples": 32,
+     "distance": 1.1938684097198498,
+     "id": "e65",
+     "source": "SYN024",
+     "target": "SYN025",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "6",
+     "datasets": "expression",
+     "weight": 0.8998835020074024,
+     "p_value": 2.459964854731174e-12,
+     "q_value": 5.182937114395283e-10,
+     "n_samples": 32,
+     "distance": 1.1112549544127257,
+     "id": "e66",
+     "source": "SYN024",
+     "target": "SYN026",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "38",
+     "datasets": "expression",
+     "weight": 0.8588225001774336,
+     "p_value": 3.2077394122143314e-10,
+     "q_value": 1.0340738894638306e-08,
+     "n_samples": 32,
+     "distance": 1.1643849570701734,
+     "id": "e67",
+     "source": "SYN024",
+     "target": "SYN027",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "13",
+     "datasets": "expression",
+     "weight": 0.878894379974458,
+     "p_value": 3.6975042857088134e-11,
+     "q_value": 3.516541968015644e-09,
+     "n_samples": 32,
+     "distance": 1.1377931441876572,
+     "id": "e68",
+     "source": "SYN024",
+     "target": "SYN028",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "43",
+     "datasets": "expression",
+     "weight": 0.8540041644775977,
+     "p_value": 5.130515717830113e-10,
+     "q_value": 1.4616004079864857e-08,
+     "n_samples": 32,
+     "distance": 1.1709544772673437,
+     "id": "e69",
+     "source": "SYN025",
+     "target": "SYN026",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "68",
+     "datasets": "expression",
+     "weight": 0.8236550724997899,
+     "p_value": 7.036804972743821e-09,
+     "q_value": 1.2676597193545854e-07,
+     "n_samples": 32,
+     "distance": 1.2141004570821181,
+     "id": "e70",
+     "source": "SYN025",
+     "target": "SYN027",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "negative_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": -1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "104",
+     "datasets": "expression",
+     "weight": 0.79850573879183,
+     "p_value": 4.341933885283872e-08,
+     "q_value": 5.114297124493022e-07,
+     "n_samples": 32,
+     "distance": 1.252339152268384,
+     "id": "e71",
+     "source": "SYN025",
+     "target": "SYN028",
+     "interaction": "negative_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "8",
+     "datasets": "expression",
+     "weight": 0.8874167683875668,
+     "p_value": 1.3126936399517702e-11,
+     "q_value": 2.010062136176148e-09,
+     "n_samples": 32,
+     "distance": 1.126866243261322,
+     "id": "e72",
+     "source": "SYN026",
+     "target": "SYN027",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "57",
+     "datasets": "expression",
+     "weight": 0.8371581030528245,
+     "p_value": 2.3443386604433986e-09,
+     "q_value": 5.038271682531865e-08,
+     "n_samples": 32,
+     "distance": 1.1945174947878396,
+     "id": "e73",
+     "source": "SYN026",
+     "target": "SYN028",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "70",
+     "datasets": "expression",
+     "weight": 0.8184705845333219,
+     "p_value": 1.0473555432089693e-08,
+     "q_value": 1.752525253315954e-07,
+     "n_samples": 32,
+     "distance": 1.2217910073948266,
+     "id": "e74",
+     "source": "SYN027",
+     "target": "SYN028",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "40",
+     "datasets": "expression",
+     "weight": 0.8575171514966162,
+     "p_value": 3.649106579791439e-10,
+     "q_value": 1.1175388900611282e-08,
+     "n_samples": 32,
+     "distance": 1.1661574328335123,
+     "id": "e75",
+     "source": "SYN034",
+     "target": "SYN035",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "100",
+     "datasets": "expression",
+     "weight": 0.8013349168760479,
+     "p_value": 3.584335909306475e-08,
+     "q_value": 4.3908114889004324e-07,
+     "n_samples": 32,
+     "distance": 1.2479176670579077,
+     "id": "e76",
+     "source": "SYN034",
+     "target": "SYN036",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "117",
+     "datasets": "expression",
+     "weight": 0.7793686066132133,
+     "p_value": 1.4744305982137077e-07,
+     "q_value": 1.543741438300677e-06,
+     "n_samples": 32,
+     "distance": 1.2830899160097708,
+     "id": "e77",
+     "source": "SYN034",
+     "target": "SYN037",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "1",
+     "datasets": "expression",
+     "weight": 0.9052699563910905,
+     "p_value": 1.1135357803953384e-12,
+     "q_value": 4.292867763329178e-10,
+     "n_samples": 32,
+     "distance": 1.104642866959328,
+     "id": "e78",
+     "source": "SYN034",
+     "target": "SYN038",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "2",
+     "datasets": "expression",
+     "weight": 0.9074944018986032,
+     "p_value": 7.916303404817332e-13,
+     "q_value": 4.292867763329178e-10,
+     "n_samples": 32,
+     "distance": 1.1019351721706077,
+     "id": "e79",
+     "source": "SYN034",
+     "target": "SYN039",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "76",
+     "datasets": "expression",
+     "weight": 0.8179358264057035,
+     "p_value": 1.0904343080053355e-08,
+     "q_value": 1.7576079306664947e-07,
+     "n_samples": 32,
+     "distance": 1.2225898019339123,
+     "id": "e80",
+     "source": "SYN034",
+     "target": "SYN040",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "23",
+     "datasets": "expression",
+     "weight": 0.8700596443469173,
+     "p_value": 9.998745032120076e-11,
+     "q_value": 5.3254185497161265e-09,
+     "n_samples": 32,
+     "distance": 1.1493464919300083,
+     "id": "e81",
+     "source": "SYN034",
+     "target": "SYN041",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "14",
+     "datasets": "expression",
+     "weight": 0.8796381590725053,
+     "p_value": 3.3885661295593064e-11,
+     "q_value": 3.516541968015644e-09,
+     "n_samples": 32,
+     "distance": 1.1368310818330174,
+     "id": "e82",
+     "source": "SYN034",
+     "target": "SYN042",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "3",
+     "datasets": "expression",
+     "weight": 0.9037377050058045,
+     "p_value": 1.4017527390462622e-12,
+     "q_value": 4.292867763329178e-10,
+     "n_samples": 32,
+     "distance": 1.1065157450674001,
+     "id": "e83",
+     "source": "SYN034",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "91",
+     "datasets": "expression",
+     "weight": 0.8081544698474062,
+     "p_value": 2.2290833098420405e-08,
+     "q_value": 3.0006890709412084e-07,
+     "n_samples": 32,
+     "distance": 1.2373872041923093,
+     "id": "e84",
+     "source": "SYN035",
+     "target": "SYN036",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "102",
+     "datasets": "expression",
+     "weight": 0.8002444489378036,
+     "p_value": 3.860660160177109e-08,
+     "q_value": 4.636577153153881e-07,
+     "n_samples": 32,
+     "distance": 1.2496181652085685,
+     "id": "e85",
+     "source": "SYN035",
+     "target": "SYN037",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "31",
+     "datasets": "expression",
+     "weight": 0.8646920851122571,
+     "p_value": 1.7675921948435958e-10,
+     "q_value": 6.984840124785176e-09,
+     "n_samples": 32,
+     "distance": 1.1564810378369275,
+     "id": "e86",
+     "source": "SYN035",
+     "target": "SYN038",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "15",
+     "datasets": "expression",
+     "weight": 0.8764960899418873,
+     "p_value": 4.880099057654363e-11,
+     "q_value": 3.516541968015644e-09,
+     "n_samples": 32,
+     "distance": 1.1409064016090489,
+     "id": "e87",
+     "source": "SYN035",
+     "target": "SYN039",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "111",
+     "datasets": "expression",
+     "weight": 0.7918675204478216,
+     "p_value": 6.730482272623558e-08,
+     "q_value": 7.427784490057529e-07,
+     "n_samples": 32,
+     "distance": 1.262837500184973,
+     "id": "e88",
+     "source": "SYN035",
+     "target": "SYN040",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "55",
+     "datasets": "expression",
+     "weight": 0.8380043907373441,
+     "p_value": 2.1810968299552412e-09,
+     "q_value": 4.85789748490031e-08,
+     "n_samples": 32,
+     "distance": 1.1933111700287382,
+     "id": "e89",
+     "source": "SYN035",
+     "target": "SYN041",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "49",
+     "datasets": "expression",
+     "weight": 0.8419045758397855,
+     "p_value": 1.5555235834409411e-09,
+     "q_value": 3.888808958602353e-08,
+     "n_samples": 32,
+     "distance": 1.1877830679355994,
+     "id": "e90",
+     "source": "SYN035",
+     "target": "SYN042",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "27",
+     "datasets": "expression",
+     "weight": 0.8679132940658348,
+     "p_value": 1.2594415594493324e-10,
+     "q_value": 5.714133001205305e-09,
+     "n_samples": 32,
+     "distance": 1.152188826737969,
+     "id": "e91",
+     "source": "SYN035",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "86",
+     "datasets": "expression",
+     "weight": 0.8107322394995258,
+     "p_value": 1.8536212036378053e-08,
+     "q_value": 2.6403325284375716e-07,
+     "n_samples": 32,
+     "distance": 1.2334528606106887,
+     "id": "e92",
+     "source": "SYN036",
+     "target": "SYN037",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "97",
+     "datasets": "expression",
+     "weight": 0.8032023023476446,
+     "p_value": 3.1529400399467606e-08,
+     "q_value": 3.9411750499334506e-07,
+     "n_samples": 32,
+     "distance": 1.245016351518346,
+     "id": "e93",
+     "source": "SYN036",
+     "target": "SYN038",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "119",
+     "datasets": "expression",
+     "weight": 0.7757147581420456,
+     "p_value": 1.8368851410912977e-07,
+     "q_value": 1.8909111746528064e-06,
+     "n_samples": 32,
+     "distance": 1.2891336531937996,
+     "id": "e94",
+     "source": "SYN036",
+     "target": "SYN039",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "58",
+     "datasets": "expression",
+     "weight": 0.8332733875172816,
+     "p_value": 3.2483435521902298e-09,
+     "q_value": 6.86072560591902e-08,
+     "n_samples": 32,
+     "distance": 1.2000863281851306,
+     "id": "e95",
+     "source": "SYN036",
+     "target": "SYN040",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "71",
+     "datasets": "expression",
+     "weight": 0.818501849088748,
+     "p_value": 1.0448860417620871e-08,
+     "q_value": 1.752525253315954e-07,
+     "n_samples": 32,
+     "distance": 1.2217443382850228,
+     "id": "e96",
+     "source": "SYN036",
+     "target": "SYN041",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "98",
+     "datasets": "expression",
+     "weight": 0.8032115587694396,
+     "p_value": 3.150925849534205e-08,
+     "q_value": 3.9411750499334506e-07,
+     "n_samples": 32,
+     "distance": 1.2450020036216238,
+     "id": "e97",
+     "source": "SYN036",
+     "target": "SYN042",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "72",
+     "datasets": "expression",
+     "weight": 0.8188817696532031,
+     "p_value": 1.015301964650284e-08,
+     "q_value": 1.752525253315954e-07,
+     "n_samples": 32,
+     "distance": 1.2211775094510902,
+     "id": "e98",
+     "source": "SYN036",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "92",
+     "datasets": "expression",
+     "weight": 0.8078007248490211,
+     "p_value": 2.2857346921712436e-08,
+     "q_value": 3.029627454189704e-07,
+     "n_samples": 32,
+     "distance": 1.237929069928603,
+     "id": "e99",
+     "source": "SYN037",
+     "target": "SYN038",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "24",
+     "datasets": "expression",
+     "weight": 0.8695415126789714,
+     "p_value": 1.0575548391289932e-10,
+     "q_value": 5.397936158054236e-09,
+     "n_samples": 32,
+     "distance": 1.1500313503366837,
+     "id": "e100",
+     "source": "SYN037",
+     "target": "SYN039",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "143",
+     "datasets": "expression",
+     "weight": 0.7356235998445573,
+     "p_value": 1.6121625524417161e-06,
+     "q_value": 1.3714577269035434e-05,
+     "n_samples": 32,
+     "distance": 1.359390862679375,
+     "id": "e101",
+     "source": "SYN037",
+     "target": "SYN040",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "139",
+     "datasets": "expression",
+     "weight": 0.7397063566282092,
+     "p_value": 1.315744595981473e-06,
+     "q_value": 1.1595590863865498e-05,
+     "n_samples": 32,
+     "distance": 1.3518878012057147,
+     "id": "e102",
+     "source": "SYN037",
+     "target": "SYN041",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "93",
+     "datasets": "expression",
+     "weight": 0.8077126504488451,
+     "p_value": 2.3000436999154487e-08,
+     "q_value": 3.029627454189704e-07,
+     "n_samples": 32,
+     "distance": 1.238064055879651,
+     "id": "e103",
+     "source": "SYN037",
+     "target": "SYN042",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "103",
+     "datasets": "expression",
+     "weight": 0.7993756182570103,
+     "p_value": 4.0946683076382166e-08,
+     "q_value": 4.869872501802734e-07,
+     "n_samples": 32,
+     "distance": 1.2509763584989482,
+     "id": "e104",
+     "source": "SYN037",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "39",
+     "datasets": "expression",
+     "weight": 0.8579505902999928,
+     "p_value": 3.4966922030507484e-10,
+     "q_value": 1.0983199868556837e-08,
+     "n_samples": 32,
+     "distance": 1.165568287155485,
+     "id": "e105",
+     "source": "SYN038",
+     "target": "SYN039",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "61",
+     "datasets": "expression",
+     "weight": 0.8320100504868615,
+     "p_value": 3.605370190094804e-09,
+     "q_value": 7.240292594862516e-08,
+     "n_samples": 32,
+     "distance": 1.2019085579733526,
+     "id": "e106",
+     "source": "SYN038",
+     "target": "SYN040",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "10",
+     "datasets": "expression",
+     "weight": 0.8832216290263956,
+     "p_value": 2.2074879365371325e-11,
+     "q_value": 2.7041727222579875e-09,
+     "n_samples": 32,
+     "distance": 1.1322186494711788,
+     "id": "e107",
+     "source": "SYN038",
+     "target": "SYN041",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "48",
+     "datasets": "expression",
+     "weight": 0.8433828018599538,
+     "p_value": 1.3652319194553786e-09,
+     "q_value": 3.497868682778567e-08,
+     "n_samples": 32,
+     "distance": 1.1857011997335616,
+     "id": "e108",
+     "source": "SYN038",
+     "target": "SYN042",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "32",
+     "datasets": "expression",
+     "weight": 0.8639144997583511,
+     "p_value": 1.9158181795590688e-10,
+     "q_value": 7.33399146862456e-09,
+     "n_samples": 32,
+     "distance": 1.1575219541745323,
+     "id": "e109",
+     "source": "SYN038",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "54",
+     "datasets": "expression",
+     "weight": 0.838575498026437,
+     "p_value": 2.076925529642364e-09,
+     "q_value": 4.711544025577584e-08,
+     "n_samples": 32,
+     "distance": 1.1924984719366005,
+     "id": "e110",
+     "source": "SYN039",
+     "target": "SYN040",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "90",
+     "datasets": "expression",
+     "weight": 0.8090983456088333,
+     "p_value": 2.0841753987049442e-08,
+     "q_value": 2.8367942926817296e-07,
+     "n_samples": 32,
+     "distance": 1.2359436963716892,
+     "id": "e111",
+     "source": "SYN039",
+     "target": "SYN041",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "4",
+     "datasets": "expression",
+     "weight": 0.905844654306589,
+     "p_value": 1.020404310916523e-12,
+     "q_value": 4.292867763329178e-10,
+     "n_samples": 32,
+     "distance": 1.1039420448592099,
+     "id": "e112",
+     "source": "SYN039",
+     "target": "SYN042",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "16",
+     "datasets": "expression",
+     "weight": 0.8766921556963638,
+     "p_value": 4.7716619594056886e-11,
+     "q_value": 3.516541968015644e-09,
+     "n_samples": 32,
+     "distance": 1.1406512462811895,
+     "id": "e113",
+     "source": "SYN039",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "79",
+     "datasets": "expression",
+     "weight": 0.8163597861857711,
+     "p_value": 1.2270528461093968e-08,
+     "q_value": 1.903364957106326e-07,
+     "n_samples": 32,
+     "distance": 1.2249500978878933,
+     "id": "e114",
+     "source": "SYN040",
+     "target": "SYN041",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "83",
+     "datasets": "expression",
+     "weight": 0.8140316213899337,
+     "p_value": 1.457837318265022e-08,
+     "q_value": 2.151627367318858e-07,
+     "n_samples": 32,
+     "distance": 1.2284535068705698,
+     "id": "e115",
+     "source": "SYN040",
+     "target": "SYN042",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "84",
+     "datasets": "expression",
+     "weight": 0.8126959581611154,
+     "p_value": 1.607613968880676e-08,
+     "q_value": 2.344437037950986e-07,
+     "n_samples": 32,
+     "distance": 1.2304724663116289,
+     "id": "e116",
+     "source": "SYN040",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "67",
+     "datasets": "expression",
+     "weight": 0.8247344579003345,
+     "p_value": 6.467165065363293e-09,
+     "q_value": 1.1824294335925423e-07,
+     "n_samples": 32,
+     "distance": 1.2125114822361958,
+     "id": "e117",
+     "source": "SYN041",
+     "target": "SYN042",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "69",
+     "datasets": "expression",
+     "weight": 0.8217371230596298,
+     "p_value": 8.164218942873056e-09,
+     "q_value": 1.4494446673941294e-07,
+     "n_samples": 32,
+     "distance": 1.2169341897036754,
+     "id": "e118",
+     "source": "SYN041",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "30",
+     "datasets": "expression",
+     "weight": 0.8655624038212153,
+     "p_value": 1.6142947934255738e-10,
+     "q_value": 6.591703739821093e-09,
+     "n_samples": 32,
+     "distance": 1.155318201882707,
+     "id": "e119",
+     "source": "SYN042",
+     "target": "SYN043",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "59",
+     "datasets": "expression",
+     "weight": 0.8330119455201782,
+     "p_value": 3.319439698785636e-09,
+     "q_value": 6.892057001715939e-08,
+     "n_samples": 32,
+     "distance": 1.200462977005144,
+     "id": "e120",
+     "source": "SYN046",
+     "target": "SYN047",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "9",
+     "datasets": "expression",
+     "weight": 0.885590614403535,
+     "p_value": 1.6500710684512337e-11,
+     "q_value": 2.245930065391957e-09,
+     "n_samples": 32,
+     "distance": 1.129189925610856,
+     "id": "e121",
+     "source": "SYN046",
+     "target": "SYN048",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "65",
+     "datasets": "expression",
+     "weight": 0.827024574415173,
+     "p_value": 5.396372626946541e-09,
+     "q_value": 1.0170086873860789e-07,
+     "n_samples": 32,
+     "distance": 1.209153912635723,
+     "id": "e122",
+     "source": "SYN046",
+     "target": "SYN049",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "20",
+     "datasets": "expression",
+     "weight": 0.8730418711787129,
+     "p_value": 7.206157940585628e-11,
+     "q_value": 4.413771738608697e-09,
+     "n_samples": 32,
+     "distance": 1.1454204351618076,
+     "id": "e123",
+     "source": "SYN046",
+     "target": "SYN050",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "128",
+     "datasets": "expression",
+     "weight": 0.7625638444236902,
+     "p_value": 3.9224694991908965e-07,
+     "q_value": 3.7539258878975375e-06,
+     "n_samples": 32,
+     "distance": 1.3113656086799563,
+     "id": "e124",
+     "source": "SYN046",
+     "target": "SYN051",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "73",
+     "datasets": "expression",
+     "weight": 0.818150179232165,
+     "p_value": 1.0729746448873188e-08,
+     "q_value": 1.752525253315954e-07,
+     "n_samples": 32,
+     "distance": 1.222269487172271,
+     "id": "e125",
+     "source": "SYN046",
+     "target": "SYN052",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "82",
+     "datasets": "expression",
+     "weight": 0.8147410542125816,
+     "p_value": 1.3836059578066907e-08,
+     "q_value": 2.066972315016093e-07,
+     "n_samples": 32,
+     "distance": 1.227383835427889,
+     "id": "e126",
+     "source": "SYN046",
+     "target": "SYN053",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "162",
+     "datasets": "expression",
+     "weight": 0.709135987152201,
+     "p_value": 5.539463820437483e-06,
+     "q_value": 4.210274609173154e-05,
+     "n_samples": 32,
+     "distance": 1.4101667636638657,
+     "id": "e127",
+     "source": "SYN046",
+     "target": "SYN054",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "17",
+     "datasets": "expression",
+     "weight": 0.8773688427926836,
+     "p_value": 4.414291572516037e-11,
+     "q_value": 3.516541968015644e-09,
+     "n_samples": 32,
+     "distance": 1.1397714977169453,
+     "id": "e128",
+     "source": "SYN046",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "35",
+     "datasets": "expression",
+     "weight": 0.8610963273583221,
+     "p_value": 2.554646256553526e-10,
+     "q_value": 8.94126189793734e-09,
+     "n_samples": 32,
+     "distance": 1.1613102602211853,
+     "id": "e129",
+     "source": "SYN047",
+     "target": "SYN048",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "112",
+     "datasets": "expression",
+     "weight": 0.7863817702650331,
+     "p_value": 9.556273625437363e-08,
+     "q_value": 1.0359677160319265e-06,
+     "n_samples": 32,
+     "distance": 1.2716469758231699,
+     "id": "e130",
+     "source": "SYN047",
+     "target": "SYN049",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "44",
+     "datasets": "expression",
+     "weight": 0.8515443525771001,
+     "p_value": 6.478979099640821e-10,
+     "q_value": 1.803806681150001e-08,
+     "n_samples": 32,
+     "distance": 1.1743369525892762,
+     "id": "e131",
+     "source": "SYN047",
+     "target": "SYN050",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "124",
+     "datasets": "expression",
+     "weight": 0.7692517764315652,
+     "p_value": 2.6833634150343403e-07,
+     "q_value": 2.650903373723441e-06,
+     "n_samples": 32,
+     "distance": 1.29996449880017,
+     "id": "e132",
+     "source": "SYN047",
+     "target": "SYN051",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "36",
+     "datasets": "expression",
+     "weight": 0.8606762375541666,
+     "p_value": 2.6651830382203853e-10,
+     "q_value": 9.06902561616659e-09,
+     "n_samples": 32,
+     "distance": 1.161877087302605,
+     "id": "e133",
+     "source": "SYN047",
+     "target": "SYN052",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "108",
+     "datasets": "expression",
+     "weight": 0.7952956733667269,
+     "p_value": 5.377752443164129e-08,
+     "q_value": 6.099765502663017e-07,
+     "n_samples": 32,
+     "distance": 1.257393990044857,
+     "id": "e134",
+     "source": "SYN047",
+     "target": "SYN053",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "85",
+     "datasets": "expression",
+     "weight": 0.8111515390305155,
+     "p_value": 1.7983604322285115e-08,
+     "q_value": 2.5917547405646196e-07,
+     "n_samples": 32,
+     "distance": 1.2328152655608535,
+     "id": "e135",
+     "source": "SYN047",
+     "target": "SYN054",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "25",
+     "datasets": "expression",
+     "weight": 0.8686477556536772,
+     "p_value": 1.1643312115367102e-10,
+     "q_value": 5.70522293652988e-09,
+     "n_samples": 32,
+     "distance": 1.151214624675427,
+     "id": "e136",
+     "source": "SYN047",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "109",
+     "datasets": "expression",
+     "weight": 0.7944979538242061,
+     "p_value": 5.6681127140505085e-08,
+     "q_value": 6.37012667404759e-07,
+     "n_samples": 32,
+     "distance": 1.2586564826084676,
+     "id": "e137",
+     "source": "SYN048",
+     "target": "SYN049",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "33",
+     "datasets": "expression",
+     "weight": 0.8634488756295903,
+     "p_value": 2.0099883660873212e-10,
+     "q_value": 7.461320449869602e-09,
+     "n_samples": 32,
+     "distance": 1.1581461603859782,
+     "id": "e138",
+     "source": "SYN048",
+     "target": "SYN050",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "138",
+     "datasets": "expression",
+     "weight": 0.7410428926372101,
+     "p_value": 1.230083742734015e-06,
+     "q_value": 1.09192216293418e-05,
+     "n_samples": 32,
+     "distance": 1.349449552698924,
+     "id": "e139",
+     "source": "SYN048",
+     "target": "SYN051",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "18",
+     "datasets": "expression",
+     "weight": 0.874122313137531,
+     "p_value": 6.386884447457442e-11,
+     "q_value": 4.117859709544929e-09,
+     "n_samples": 32,
+     "distance": 1.1440046604126257,
+     "id": "e140",
+     "source": "SYN048",
+     "target": "SYN052",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "133",
+     "datasets": "expression",
+     "weight": 0.7518854812715391,
+     "p_value": 7.015717955787759e-07,
+     "q_value": 6.461845485593989e-06,
+     "n_samples": 32,
+     "distance": 1.3299897722574268,
+     "id": "e141",
+     "source": "SYN048",
+     "target": "SYN053",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "89",
+     "datasets": "expression",
+     "weight": 0.8095282168808872,
+     "p_value": 2.0210923289154258e-08,
+     "q_value": 2.7818405650802206e-07,
+     "n_samples": 32,
+     "distance": 1.235287392270279,
+     "id": "e142",
+     "source": "SYN048",
+     "target": "SYN054",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "34",
+     "datasets": "expression",
+     "weight": 0.8628741989983015,
+     "p_value": 2.132105537629652e-10,
+     "q_value": 7.681850834106833e-09,
+     "n_samples": 32,
+     "distance": 1.1589174889698706,
+     "id": "e143",
+     "source": "SYN048",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "118",
+     "datasets": "expression",
+     "weight": 0.7786003259670919,
+     "p_value": 1.5446991903129964e-07,
+     "q_value": 1.6036072102825597e-06,
+     "n_samples": 32,
+     "distance": 1.2843559996689053,
+     "id": "e144",
+     "source": "SYN049",
+     "target": "SYN050",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "140",
+     "datasets": "expression",
+     "weight": 0.7395530640232004,
+     "p_value": 1.3259089465440289e-06,
+     "q_value": 1.1601703282260253e-05,
+     "n_samples": 32,
+     "distance": 1.3521680169370904,
+     "id": "e145",
+     "source": "SYN049",
+     "target": "SYN051",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "144",
+     "datasets": "expression",
+     "weight": 0.7356387617535385,
+     "p_value": 1.6109575620626829e-06,
+     "q_value": 1.3714577269035434e-05,
+     "n_samples": 32,
+     "distance": 1.359362844905433,
+     "id": "e146",
+     "source": "SYN049",
+     "target": "SYN052",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "147",
+     "datasets": "expression",
+     "weight": 0.7327942468727568,
+     "p_value": 1.8519428351540514e-06,
+     "q_value": 1.5432856959617093e-05,
+     "n_samples": 32,
+     "distance": 1.3646395345863584,
+     "id": "e147",
+     "source": "SYN049",
+     "target": "SYN053",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "155",
+     "datasets": "expression",
+     "weight": 0.723374440371181,
+     "p_value": 2.902978922673983e-06,
+     "q_value": 2.294289793726212e-05,
+     "n_samples": 32,
+     "distance": 1.3824099168984678,
+     "id": "e148",
+     "source": "SYN049",
+     "target": "SYN054",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "96",
+     "datasets": "expression",
+     "weight": 0.8068459958124071,
+     "p_value": 2.4452985535046618e-08,
+     "q_value": 3.120302841711678e-07,
+     "n_samples": 32,
+     "distance": 1.2393938932461424,
+     "id": "e149",
+     "source": "SYN049",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "99",
+     "datasets": "expression",
+     "weight": 0.8025868553325783,
+     "p_value": 3.289543741510944e-08,
+     "q_value": 4.0703950336877847e-07,
+     "n_samples": 32,
+     "distance": 1.245971066378376,
+     "id": "e150",
+     "source": "SYN050",
+     "target": "SYN051",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "87",
+     "datasets": "expression",
+     "weight": 0.8105086811453996,
+     "p_value": 1.883718221796041e-08,
+     "q_value": 2.6523618640231613e-07,
+     "n_samples": 32,
+     "distance": 1.233793077437263,
+     "id": "e151",
+     "source": "SYN050",
+     "target": "SYN052",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "63",
+     "datasets": "expression",
+     "weight": 0.8312189181305887,
+     "p_value": 3.846990539939368e-09,
+     "q_value": 7.506782462247126e-08,
+     "n_samples": 32,
+     "distance": 1.2030525030024581,
+     "id": "e152",
+     "source": "SYN050",
+     "target": "SYN053",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "107",
+     "datasets": "expression",
+     "weight": 0.7961832930083537,
+     "p_value": 5.070747398318379e-08,
+     "q_value": 5.805294918635528e-07,
+     "n_samples": 32,
+     "distance": 1.2559921927293038,
+     "id": "e153",
+     "source": "SYN050",
+     "target": "SYN054",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "19",
+     "datasets": "expression",
+     "weight": 0.8743907909912049,
+     "p_value": 6.197124194483713e-11,
+     "q_value": 4.117859709544929e-09,
+     "n_samples": 32,
+     "distance": 1.1436533988039892,
+     "id": "e154",
+     "source": "SYN050",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "127",
+     "datasets": "expression",
+     "weight": 0.7636933805542394,
+     "p_value": 3.6820391450956034e-07,
+     "q_value": 3.561205567165562e-06,
+     "n_samples": 32,
+     "distance": 1.3094260412133787,
+     "id": "e155",
+     "source": "SYN051",
+     "target": "SYN052",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "132",
+     "datasets": "expression",
+     "weight": 0.7522354196720802,
+     "p_value": 6.886474949841581e-07,
+     "q_value": 6.390857434512074e-06,
+     "n_samples": 32,
+     "distance": 1.329371063696957,
+     "id": "e156",
+     "source": "SYN051",
+     "target": "SYN053",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "113",
+     "datasets": "expression",
+     "weight": 0.7864909960897517,
+     "p_value": 9.490747311850575e-08,
+     "q_value": 1.0359677160319265e-06,
+     "n_samples": 32,
+     "distance": 1.2714703727973553,
+     "id": "e157",
+     "source": "SYN051",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "74",
+     "datasets": "expression",
+     "weight": 0.8187630323836672,
+     "p_value": 1.0244641176920819e-08,
+     "q_value": 1.752525253315954e-07,
+     "n_samples": 32,
+     "distance": 1.221354604993214,
+     "id": "e158",
+     "source": "SYN052",
+     "target": "SYN053",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "110",
+     "datasets": "expression",
+     "weight": 0.7938164260758033,
+     "p_value": 5.927494885690223e-08,
+     "q_value": 6.601073849973202e-07,
+     "n_samples": 32,
+     "distance": 1.2597370968291197,
+     "id": "e159",
+     "source": "SYN052",
+     "target": "SYN054",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "77",
+     "datasets": "expression",
+     "weight": 0.8169472188137983,
+     "p_value": 1.1743913535758659e-08,
+     "q_value": 1.8683498806888774e-07,
+     "n_samples": 32,
+     "distance": 1.2240692874283765,
+     "id": "e160",
+     "source": "SYN052",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "122",
+     "datasets": "expression",
+     "weight": 0.7734718081537637,
+     "p_value": 2.0980192163940367e-07,
+     "q_value": 2.1066176558054877e-06,
+     "n_samples": 32,
+     "distance": 1.292871943693652,
+     "id": "e161",
+     "source": "SYN053",
+     "target": "SYN054",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "75",
+     "datasets": "expression",
+     "weight": 0.8182748207355817,
+     "p_value": 1.0629408011057952e-08,
+     "q_value": 1.752525253315954e-07,
+     "n_samples": 32,
+     "distance": 1.2220833082717344,
+     "id": "e162",
+     "source": "SYN053",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   },
+   {
+    "data": {
+     "interaction_type": "positive_coexpression",
+     "evidence_source": "pearson correlation, 32 samples",
+     "evidence_class": "correlation",
+     "evidence_classes": "correlation",
+     "mixed_evidence": false,
+     "sign": 1,
+     "sign_conflict": false,
+     "n_records": 1,
+     "record_ids": "152",
+     "datasets": "expression",
+     "weight": 0.7260302993650801,
+     "p_value": 2.5621558211158817e-06,
+     "q_value": 2.064895316359839e-05,
+     "n_samples": 32,
+     "distance": 1.3773529849573893,
+     "id": "e163",
+     "source": "SYN054",
+     "target": "SYN055",
+     "interaction": "positive_coexpression"
+    }
+   }
+  ]
+ }
+}
